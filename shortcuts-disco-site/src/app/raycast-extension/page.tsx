@@ -4,9 +4,11 @@ import Link from "next/link";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Kbd } from "@/components/ui/kbd";
+import { JsonLd } from "@/components/seo/json-ld";
 import {
   createCanonical,
   createOpenGraph,
+  createRaycastExtensionJsonLd,
   DEFAULT_OG_IMAGE,
 } from "@/lib/seo-utils";
 
@@ -26,6 +28,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <div className="mx-auto max-w-6xl">
+      <JsonLd data={createRaycastExtensionJsonLd()} />
       <section
         aria-labelledby="raycast-title"
         className="hero-enter grid items-center gap-8 pb-12 lg:grid-cols-[0.95fr_1.1fr] lg:gap-12"

@@ -23,6 +23,17 @@ describe("GitHub Pages production configuration", () => {
     expect(deployWorkflow).toContain("NEXT_PUBLIC_SUPABASE_ANON_KEY");
   });
 
+  it("checks out full history so sitemap lastmod uses real commit dates", () => {
+    const checkoutStep = deployWorkflow.slice(
+      deployWorkflow.indexOf("uses: actions/checkout@"),
+      deployWorkflow.indexOf(
+        "- name:",
+        deployWorkflow.indexOf("uses: actions/checkout@"),
+      ),
+    );
+    expect(checkoutStep).toContain("fetch-depth: 0");
+  });
+
   it("runs validation, lint, type checks and tests before deploying", () => {
     for (const command of [
       "npm run validate-data",

@@ -10,6 +10,8 @@ import {
   createCanonical,
   createOpenGraph,
   createKeymapJsonLd,
+  keymapHeading,
+  keymapPageTitle,
 } from "@/lib/seo-utils";
 import { JsonLd } from "@/components/seo/json-ld";
 import { FavoriteButton } from "@/components/favorites/favorite-button";
@@ -17,6 +19,11 @@ import { AppIcon } from "@/components/ui/app-icon";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { appDescriptions } from "@/lib/app-descriptions";
+import {
+  findLegacyKeymapRedirect,
+  LEGACY_KEYMAP_REDIRECTS,
+} from "@/lib/legacy-redirects";
+import { RedirectPage } from "@/components/seo/redirect-page";
 
 interface Props {
   params: Promise<{ slug: string; keymap: string }>;
@@ -24,6 +31,13 @@ interface Props {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const resolvedParams = await params;
+  const legacyTarget = findLegacyKeymapRedirect(
+    resolvedParams.slug,
+    resolvedParams.keymap,
+  );
+  if (legacyTarget) {
+    return { title: "Redirecting", alternates: createCanonical(legacyTarget) };
+  }
   const app = getAppShortcutsBySlug(resolvedParams.slug);
   const appName = app?.name ?? "App";
   const keymap = app?.keymaps.find((km) =>
@@ -33,32 +47,49 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     app && keymap
       ? generateKeymapDescription(app, keymap)
       : `Keyboard shortcuts cheat sheet for ${appName}`;
+  const title =
+    app && keymap
+      ? keymapPageTitle(app, keymap)
+      : `${appName} Keyboard Shortcuts`;
   const path = `/apps/${resolvedParams.slug}/${resolvedParams.keymap}`;
 
   return {
-    title: `${appName} Shortcuts`,
+    title,
     description,
     alternates: createCanonical(path),
-    openGraph: createOpenGraph(path, `${appName} Shortcuts`, description),
+    openGraph: createOpenGraph(path, title, description),
     twitter: {
       card: "summary_large_image",
-      title: `${appName} Shortcuts`,
+      title,
       description,
     },
   };
 }
 
 export async function generateStaticParams() {
-  return getAllShortcuts().applications.flatMap((app) =>
-    app.keymaps.map((keymap) => ({
-      slug: app.slug,
-      keymap: serializeKeymap(keymap),
-    })),
-  );
+  return [
+    ...getAllShortcuts().applications.flatMap((app) =>
+      app.keymaps.map((keymap) => ({
+        slug: app.slug,
+        keymap: serializeKeymap(keymap),
+      })),
+    ),
+    ...Object.keys(LEGACY_KEYMAP_REDIRECTS).map((path) => {
+      const [slug, keymap] = path.split("/");
+      return { slug, keymap };
+    }),
+  ];
 }
 
 export default async function SingleApplicationPage({ params }: Props) {
   const resolvedParams = await params;
+  const legacyTarget = findLegacyKeymapRedirect(
+    resolvedParams.slug,
+    resolvedParams.keymap,
+  );
+  if (legacyTarget) {
+    return <RedirectPage to={legacyTarget} label="the new page" />;
+  }
   const appShortcuts = getAppShortcutsBySlug(resolvedParams.slug) || notFound();
   const keymap = findKeymap(appShortcuts, resolvedParams.keymap) || notFound();
   const otherKeymaps = appShortcuts.keymaps.filter((k) => k !== keymap);
@@ -90,8 +121,10 @@ export default async function SingleApplicationPage({ params }: Props) {
             />
             <div className="min-w-0">
               <h1 className="text-4xl font-semibold leading-[1.1] tracking-[-0.045em] sm:text-5xl">
-                {appShortcuts.name}
-                <span className="sr-only"> Keyboard Shortcuts</span>
+                {appShortcuts.name}{" "}
+                <span className="mt-2 block text-lg font-medium tracking-[-0.02em] text-muted-foreground sm:text-xl">
+                  {keymapHeading(keymap)}
+                </span>
               </h1>
               <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted-foreground sm:text-base">
                 {appDescriptions[appShortcuts.slug] ??

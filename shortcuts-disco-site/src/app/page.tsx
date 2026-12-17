@@ -12,16 +12,16 @@ import Link from "next/link";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
+/** "70+" for 74 apps: stays true as the catalog grows between edits. */
+const APP_COUNT_LABEL = `${Math.floor(getAppSummaries().length / 10) * 10}+`;
+const TITLE = `Hotkys: Keyboard Shortcut Cheat Sheets for ${APP_COUNT_LABEL} Apps`;
+const DESCRIPTION = `Free keyboard shortcuts and hotkeys for ${APP_COUNT_LABEL} apps, including Figma, VS Code, Slack, and Chrome. Searchable cheat sheets for Mac, Windows, and Linux.`;
+
 export const metadata: Metadata = {
-  title: "Keyboard Shortcuts Cheat Sheets for Popular Apps",
-  description:
-    "Browse keyboard shortcuts for 60+ popular applications including Figma, VS Code, Slack, and more. Search and master shortcuts for macOS, Windows, and Linux.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
   alternates: createCanonical(""),
-  openGraph: createOpenGraph(
-    "",
-    "Keyboard Shortcuts Cheat Sheets for Popular Apps",
-    "Browse keyboard shortcuts for 60+ popular applications including Figma, VS Code, Slack, and more. Search and master shortcuts for macOS, Windows, and Linux.",
-  ),
+  openGraph: createOpenGraph("", TITLE, DESCRIPTION),
 };
 
 const AllApplicationsPage = () => {
@@ -33,22 +33,22 @@ const AllApplicationsPage = () => {
         className="hero-enter grid items-center gap-4 pb-10 md:grid-cols-[1.05fr_1fr] md:gap-8"
       >
         <div className="py-4 md:py-6">
-          <p className="mb-5 flex items-center gap-2 text-sm font-medium text-muted-foreground">
+          <h1
+            id="hero-title"
+            className="mb-5 flex items-center gap-2 text-sm font-medium text-muted-foreground"
+          >
             <span
               className="inline-flex size-6 items-center justify-center rounded-md border bg-card font-mono text-xs"
               aria-hidden="true"
             >
               ⌘
             </span>
-            A little shortcut to better work
-          </p>
-          <h1
-            id="hero-title"
-            className="max-w-xl text-[clamp(2.75rem,5.5vw,4.25rem)] leading-[1.06] font-semibold tracking-[-0.065em]"
-          >
+            Keyboard shortcut cheat sheets for {APP_COUNT_LABEL} apps
+          </h1>
+          <p className="max-w-xl text-[clamp(2.75rem,5.5vw,4.25rem)] leading-[1.06] font-semibold tracking-[-0.065em]">
             Less clicking.
             <span className="block text-brand">More clacking.</span>
-          </h1>
+          </p>
           <p className="mt-6 max-w-md text-base leading-relaxed text-muted-foreground">
             Find the right keyboard shortcuts for your favorite apps. Keep them
             close. Make them second nature.
