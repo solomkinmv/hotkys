@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     default: "Hotkys",
   },
   description:
-    "Master keyboard shortcuts for 60+ popular apps. Free, searchable cheat sheets for macOS, Windows, and Linux productivity tools, design apps, and dev software.",
+    "Free, searchable keyboard shortcut cheat sheets for popular macOS, Windows, and Linux apps: productivity tools, design apps, and dev software.",
   metadataBase: new URL("https://hotkys.com"),
   openGraph: {
     type: "website",
