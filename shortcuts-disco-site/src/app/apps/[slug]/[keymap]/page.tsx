@@ -1,6 +1,11 @@
 import { getAllShortcuts, getAppShortcutsBySlug } from "@/lib/shortcuts";
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { LegacyRedirect } from "@/components/seo/legacy-redirect";
+import {
+  findLegacyKeymapRedirect,
+  legacyKeymapParams,
+} from "@/lib/legacy-redirects";
 import { keymapMatchesTitle, serializeKeymap } from "@/lib/model/keymap-utils";
 import { AppDetails } from "@/app/apps/[slug]/[keymap]/app-details";
 import { AppShortcuts, Keymap } from "@/lib/model/internal/internal-models";
@@ -24,6 +29,13 @@ interface Props {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const resolvedParams = await params;
+  const legacyTarget = findLegacyKeymapRedirect(
+    resolvedParams.slug,
+    resolvedParams.keymap,
+  );
+  if (legacyTarget) {
+    return { alternates: createCanonical(legacyTarget) };
+  }
   const app = getAppShortcutsBySlug(resolvedParams.slug);
   const appName = app?.name ?? "App";
   const keymap = app?.keymaps.find((km) =>
@@ -49,16 +61,26 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export async function generateStaticParams() {
-  return getAllShortcuts().applications.flatMap((app) =>
-    app.keymaps.map((keymap) => ({
-      slug: app.slug,
-      keymap: serializeKeymap(keymap),
-    })),
-  );
+  return [
+    ...getAllShortcuts().applications.flatMap((app) =>
+      app.keymaps.map((keymap) => ({
+        slug: app.slug,
+        keymap: serializeKeymap(keymap),
+      })),
+    ),
+    ...legacyKeymapParams(),
+  ];
 }
 
 export default async function SingleApplicationPage({ params }: Props) {
   const resolvedParams = await params;
+  const legacyTarget = findLegacyKeymapRedirect(
+    resolvedParams.slug,
+    resolvedParams.keymap,
+  );
+  if (legacyTarget) {
+    return <LegacyRedirect to={legacyTarget} />;
+  }
   const appShortcuts = getAppShortcutsBySlug(resolvedParams.slug) || notFound();
   const keymap = findKeymap(appShortcuts, resolvedParams.keymap) || notFound();
   const otherKeymaps = appShortcuts.keymaps.filter((k) => k !== keymap);

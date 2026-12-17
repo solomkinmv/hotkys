@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { getAllShortcuts } from "@/lib/shortcuts";
 import { serializeKeymap } from "@/lib/model/keymap-utils";
+import { JsonLd } from "@/components/seo/json-ld";
 import {
+  createAppListJsonLd,
   createCanonical,
   createOpenGraph,
   DEFAULT_OG_IMAGE,
@@ -26,6 +28,7 @@ export default function AllAppsPage() {
 
   return (
     <div className="mx-auto max-w-6xl">
+      <JsonLd data={createAppListJsonLd(applications)} />
       <h1 className="text-4xl font-semibold tracking-[-0.055em] md:text-5xl">
         All apps
       </h1>

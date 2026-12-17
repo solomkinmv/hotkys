@@ -1,4 +1,5 @@
 import { AppShortcuts, Keymap } from "@/lib/model/internal/internal-models";
+import { serializeKeymap } from "@/lib/model/keymap-utils";
 import { getPlatformDisplay } from "@/lib/utils";
 import { Metadata } from "next";
 
@@ -115,5 +116,30 @@ export function createKeymapJsonLd(
         })),
       },
     ],
+  };
+}
+
+export function createAppListJsonLd(apps: readonly AppShortcuts[]) {
+  const items = apps.flatMap((app) => {
+    const keymap = app.keymaps[0];
+    return keymap
+      ? [
+          {
+            name: `${app.name} Shortcuts`,
+            url: `${SITE_URL}/apps/${app.slug}/${serializeKeymap(keymap)}`,
+          },
+        ]
+      : [];
+  });
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "Hotkys app catalog",
+    numberOfItems: items.length,
+    itemListElement: items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      ...item,
+    })),
   };
 }
