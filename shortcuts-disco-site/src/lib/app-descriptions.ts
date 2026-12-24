@@ -1,5 +1,6 @@
 export const appDescriptions: Record<string, string> = {
   "1password": "Keep passwords and secure information in one place.",
+  "adobe-acrobat": "View, edit, and sign PDF documents.",
   "adobe-after-effects": "Create motion graphics and visual effects.",
   "adobe-animate": "Create vector animations and interactive graphics.",
   "adobe-audition": "Record, edit, and mix audio.",
@@ -11,6 +12,7 @@ export const appDescriptions: Record<string, string> = {
   "adobe-lightroom-classic": "Manage and edit photos in a desktop catalog.",
   "adobe-media-encoder": "Encode and export video in many formats.",
   "adobe-photoshop": "Edit images and create digital artwork.",
+  "adobe-premiere-pro": "Edit video on a multitrack timeline.",
   "adobe-xd": "Design and prototype app and web interfaces.",
   "affinity-photo": "Retouch photos and compose layered images.",
   "android-studio": "Build and debug Android apps.",

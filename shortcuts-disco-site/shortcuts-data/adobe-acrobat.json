@@ -1,0 +1,1430 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.adobe.Acrobat.Pro",
+  "name": "Adobe Acrobat",
+  "slug": "adobe-acrobat",
+  "source": "https://helpx.adobe.com/acrobat/desktop/get-started/preferences-and-settings/keyboard-shortcuts.html",
+  "windowsProcessName": "Acrobat",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "Tools",
+          "shortcuts": [
+            {
+              "title": "Turn on single-key shortcuts",
+              "comment": "Preferences > General"
+            },
+            {
+              "title": "Hand tool, temporarily",
+              "key": "space"
+            },
+            {
+              "title": "Hand tool",
+              "key": "h"
+            },
+            {
+              "title": "Select tool",
+              "key": "v"
+            },
+            {
+              "title": "Marquee Zoom tool",
+              "key": "z"
+            },
+            {
+              "title": "Cycle through zoom tools",
+              "key": "shift+z"
+            },
+            {
+              "title": "Dynamic Zoom, while Marquee Zoom is selected",
+              "comment": "Hold Shift"
+            },
+            {
+              "title": "Zoom out, while Marquee Zoom is selected",
+              "comment": "Hold Option"
+            },
+            {
+              "title": "Zoom In tool, temporarily",
+              "key": "cmd+space"
+            },
+            {
+              "title": "Select Object tool",
+              "key": "r"
+            },
+            {
+              "title": "Edit Object tool",
+              "key": "o"
+            },
+            {
+              "title": "Enter or exit forms editing",
+              "key": "a"
+            },
+            {
+              "title": "Crop tool",
+              "key": "c"
+            },
+            {
+              "title": "Link tool",
+              "key": "l"
+            },
+            {
+              "title": "Text Field tool",
+              "key": "f"
+            },
+            {
+              "title": "Cycle through form field tools",
+              "key": "shift+f"
+            },
+            {
+              "title": "3D tool",
+              "key": "m"
+            },
+            {
+              "title": "Cycle through multimedia tools",
+              "key": "shift+m"
+            },
+            {
+              "title": "Edit text",
+              "key": "t"
+            },
+            {
+              "title": "Redact",
+              "key": "shift+y"
+            },
+            {
+              "title": "Cycle through Touch Up tools",
+              "key": "shift+t"
+            },
+            {
+              "title": "JavaScript Debugger",
+              "key": "cmd+j"
+            },
+            {
+              "title": "Insert blank pages",
+              "key": "shift+cmd+t"
+            },
+            {
+              "title": "Insert files",
+              "key": "shift+cmd+i"
+            },
+            {
+              "title": "Delete pages",
+              "key": "shift+cmd+d"
+            },
+            {
+              "title": "Open Output Preview",
+              "key": "shift+`"
+            },
+            {
+              "title": "Touch Up Reading Order tool",
+              "key": "shift+cmd+u"
+            }
+          ]
+        },
+        {
+          "title": "Comments",
+          "shortcuts": [
+            {
+              "title": "Add a comment tool",
+              "key": "s"
+            },
+            {
+              "title": "Add a stamp tool",
+              "key": "k"
+            },
+            {
+              "title": "Add a stamp tool",
+              "key": "j"
+            },
+            {
+              "title": "Current highlighting tool",
+              "key": "u"
+            },
+            {
+              "title": "Cycle through text markup tools",
+              "key": "shift+u"
+            },
+            {
+              "title": "Current drawing markup tool",
+              "key": "d"
+            },
+            {
+              "title": "Cycle through drawing markup tools",
+              "key": "shift+d"
+            },
+            {
+              "title": "Cloud tool",
+              "key": "q"
+            },
+            {
+              "title": "Add text comment tool",
+              "key": "x"
+            },
+            {
+              "title": "Cycle through stamp, attach file and sound",
+              "key": "shift+j"
+            },
+            {
+              "title": "Next comment or form field",
+              "key": "tab"
+            },
+            {
+              "title": "Previous comment or form field",
+              "key": "shift+tab"
+            },
+            {
+              "title": "Add checkmark to selected comment",
+              "key": "shift+k"
+            },
+            {
+              "title": "Open pop-up note",
+              "key": "enter"
+            },
+            {
+              "title": "Reply to comment",
+              "key": "r"
+            },
+            {
+              "title": "Close pop-up note",
+              "key": "esc"
+            }
+          ]
+        },
+        {
+          "title": "Page navigation",
+          "shortcuts": [
+            {
+              "title": "Previous screen",
+              "key": "pageup"
+            },
+            {
+              "title": "Previous screen",
+              "key": "shift+enter"
+            },
+            {
+              "title": "Next screen",
+              "key": "pagedown"
+            },
+            {
+              "title": "Next screen",
+              "key": "enter"
+            },
+            {
+              "title": "First page",
+              "key": "home"
+            },
+            {
+              "title": "First page",
+              "key": "shift+cmd+up"
+            },
+            {
+              "title": "Last page",
+              "key": "end"
+            },
+            {
+              "title": "Last page",
+              "key": "shift+cmd+down"
+            },
+            {
+              "title": "Previous page",
+              "key": "left"
+            },
+            {
+              "title": "Previous page",
+              "key": "cmd+pageup"
+            },
+            {
+              "title": "Next page",
+              "key": "right"
+            },
+            {
+              "title": "Next page",
+              "key": "cmd+pagedown"
+            },
+            {
+              "title": "Go to page",
+              "key": "shift+cmd+n"
+            },
+            {
+              "title": "Scroll up",
+              "key": "up"
+            },
+            {
+              "title": "Scroll down",
+              "key": "down"
+            },
+            {
+              "title": "Zoom in",
+              "key": "cmd+="
+            },
+            {
+              "title": "Zoom out",
+              "key": "cmd+-"
+            }
+          ]
+        },
+        {
+          "title": "General",
+          "shortcuts": [
+            {
+              "title": "Hide others",
+              "key": "opt+cmd+t"
+            },
+            {
+              "title": "Focus the toolbar",
+              "key": "shift+f8"
+            },
+            {
+              "title": "Next document tab",
+              "key": "ctrl+tab"
+            },
+            {
+              "title": "Previous document tab",
+              "key": "ctrl+shift+tab"
+            },
+            {
+              "title": "Next document window",
+              "key": "cmd+f6"
+            },
+            {
+              "title": "Previous document window",
+              "key": "shift+cmd+f6"
+            },
+            {
+              "title": "Close current document",
+              "key": "cmd+f4"
+            },
+            {
+              "title": "Close all documents",
+              "key": "opt+cmd+w"
+            },
+            {
+              "title": "Focus the document pane",
+              "key": "f5"
+            },
+            {
+              "title": "Activate selected tool, item or command",
+              "key": "space"
+            },
+            {
+              "title": "Activate selected tool, item or command",
+              "key": "enter"
+            },
+            {
+              "title": "Open context menu",
+              "comment": "Control-click"
+            },
+            {
+              "title": "Close context menu",
+              "key": "esc"
+            },
+            {
+              "title": "Return to Hand tool or Select tool",
+              "key": "esc"
+            },
+            {
+              "title": "Find in document",
+              "key": "cmd+f"
+            },
+            {
+              "title": "Next search result",
+              "key": "cmd+g"
+            },
+            {
+              "title": "Search previous document",
+              "key": "shift+cmd+left"
+            },
+            {
+              "title": "Search next document",
+              "key": "shift+cmd+right"
+            },
+            {
+              "title": "Select text with Select tool",
+              "comment": "Shift+Arrow keys"
+            },
+            {
+              "title": "Increase slider value",
+              "key": "ctrl+opt+right"
+            },
+            {
+              "title": "Decrease slider value",
+              "key": "ctrl+opt+left"
+            }
+          ]
+        },
+        {
+          "title": "All tools pane",
+          "shortcuts": [
+            {
+              "title": "Next tool in global toolbar",
+              "key": "tab"
+            },
+            {
+              "title": "Previous tool in global toolbar",
+              "key": "shift+tab"
+            },
+            {
+              "title": "Expand or close tool",
+              "key": "space"
+            },
+            {
+              "title": "Expand or close tool",
+              "key": "enter"
+            },
+            {
+              "title": "Next item in All tools pane",
+              "key": "down"
+            },
+            {
+              "title": "Previous item in All tools pane",
+              "key": "up"
+            },
+            {
+              "title": "Close All tools pane",
+              "key": "esc"
+            }
+          ]
+        },
+        {
+          "title": "Task panes",
+          "shortcuts": [
+            {
+              "title": "Next pane or bar",
+              "key": "f6"
+            },
+            {
+              "title": "Previous pane or bar",
+              "key": "shift+f6"
+            },
+            {
+              "title": "Next panel in Task pane",
+              "key": "opt+tab"
+            },
+            {
+              "title": "Previous panel in Task pane",
+              "key": "shift+cmd+tab"
+            },
+            {
+              "title": "Next command button in panel",
+              "key": "down"
+            },
+            {
+              "title": "Previous command button in panel",
+              "key": "up"
+            },
+            {
+              "title": "Open or close Task pane",
+              "key": "shift+f4"
+            },
+            {
+              "title": "Close pane listing tasks of an action",
+              "key": "ctrl+shift+f4"
+            }
+          ]
+        },
+        {
+          "title": "Navigation panels",
+          "shortcuts": [
+            {
+              "title": "Open and focus navigation pane",
+              "key": "shift+cmd+f5"
+            },
+            {
+              "title": "Next element of navigation panel",
+              "key": "tab"
+            },
+            {
+              "title": "Next navigation panel, with button focused",
+              "key": "down"
+            },
+            {
+              "title": "Previous navigation panel, with button focused",
+              "key": "up"
+            },
+            {
+              "title": "Select or deselect file or To Do card",
+              "key": "space"
+            },
+            {
+              "title": "Open selected file or To Do card",
+              "key": "enter"
+            },
+            {
+              "title": "Expand current bookmark",
+              "key": "right"
+            },
+            {
+              "title": "Expand current bookmark",
+              "key": "shift+plus"
+            },
+            {
+              "title": "Collapse current bookmark",
+              "key": "left"
+            },
+            {
+              "title": "Collapse current bookmark",
+              "key": "-"
+            },
+            {
+              "title": "Expand all bookmarks",
+              "key": "shift+8"
+            },
+            {
+              "title": "Collapse selected bookmark",
+              "key": "/"
+            }
+          ]
+        },
+        {
+          "title": "Prepare forms",
+          "shortcuts": [
+            {
+              "title": "Toggle form editing and preview",
+              "key": "p"
+            },
+            {
+              "title": "Toggle guides",
+              "key": "g"
+            },
+            {
+              "title": "Align fields left",
+              "key": "l"
+            },
+            {
+              "title": "Align fields right",
+              "key": "r"
+            },
+            {
+              "title": "Align fields top",
+              "key": "t"
+            },
+            {
+              "title": "Align fields bottom",
+              "key": "b"
+            },
+            {
+              "title": "Align fields horizontally",
+              "key": "h"
+            },
+            {
+              "title": "Align fields vertically",
+              "key": "v"
+            },
+            {
+              "title": "Center fields horizontally",
+              "key": "shift+h"
+            },
+            {
+              "title": "Center fields vertically",
+              "key": "shift+v"
+            },
+            {
+              "title": "Highlight fields",
+              "key": "shift+l"
+            },
+            {
+              "title": "Show tab order",
+              "key": "shift+n"
+            },
+            {
+              "title": "Document JavaScripts",
+              "key": "shift+d"
+            }
+          ]
+        },
+        {
+          "title": "Fill in forms",
+          "shortcuts": [
+            {
+              "title": "Accept typing and move to next field",
+              "key": "tab"
+            },
+            {
+              "title": "Accept typing and move to previous field",
+              "key": "shift+tab"
+            },
+            {
+              "title": "Previous radio button",
+              "key": "up"
+            },
+            {
+              "title": "Previous radio button",
+              "key": "left"
+            },
+            {
+              "title": "Next radio button",
+              "key": "down"
+            },
+            {
+              "title": "Next radio button",
+              "key": "right"
+            },
+            {
+              "title": "Reject and deselect form field",
+              "key": "esc"
+            },
+            {
+              "title": "Exit full screen",
+              "key": "esc esc"
+            },
+            {
+              "title": "Accept single-line text or toggle checkbox",
+              "key": "enter"
+            },
+            {
+              "title": "Insert tab into text field",
+              "key": "cmd+tab"
+            }
+          ]
+        },
+        {
+          "title": "PDF portfolios",
+          "shortcuts": [
+            {
+              "title": "Go up one folder level",
+              "key": "backspace"
+            },
+            {
+              "title": "Open subfolder or attachment",
+              "key": "enter"
+            },
+            {
+              "title": "First row",
+              "key": "home"
+            },
+            {
+              "title": "Last row",
+              "key": "end"
+            },
+            {
+              "title": "Next set of rows",
+              "key": "pagedown"
+            },
+            {
+              "title": "Previous set of rows",
+              "key": "pageup"
+            },
+            {
+              "title": "Select all files",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Deselect all files",
+              "key": "shift+cmd+a"
+            },
+            {
+              "title": "Extend selection up",
+              "key": "shift+up"
+            },
+            {
+              "title": "Extend selection down",
+              "key": "shift+down"
+            },
+            {
+              "title": "Toggle focused row in selection",
+              "key": "cmd+space"
+            },
+            {
+              "title": "Move focus up without changing selection",
+              "key": "cmd+up"
+            },
+            {
+              "title": "Move focus down without changing selection",
+              "key": "cmd+down"
+            }
+          ]
+        },
+        {
+          "title": "Accessibility",
+          "shortcuts": [
+            {
+              "title": "Edit tag",
+              "key": "f2"
+            },
+            {
+              "title": "Change reading settings",
+              "key": "shift+cmd+5"
+            },
+            {
+              "title": "Reflow tagged PDF or return to normal view",
+              "key": "cmd+4"
+            },
+            {
+              "title": "Toggle Read Out Loud",
+              "key": "shift+cmd+y"
+            },
+            {
+              "title": "Read current page out loud",
+              "key": "shift+cmd+v"
+            },
+            {
+              "title": "Read whole document out loud",
+              "key": "shift+cmd+b"
+            },
+            {
+              "title": "Pause reading out loud",
+              "key": "shift+cmd+c"
+            },
+            {
+              "title": "Stop reading out loud",
+              "key": "shift+cmd+e"
+            }
+          ]
+        },
+        {
+          "title": "Help",
+          "shortcuts": [
+            {
+              "title": "Open user guide",
+              "key": "f1"
+            },
+            {
+              "title": "Open user guide",
+              "key": "shift+cmd+/"
+            },
+            {
+              "title": "Close user guide",
+              "key": "cmd+w"
+            },
+            {
+              "title": "Previous topic",
+              "key": "cmd+left"
+            },
+            {
+              "title": "Next topic",
+              "key": "cmd+right"
+            },
+            {
+              "title": "Print help topic",
+              "key": "cmd+p"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Default (Windows)",
+      "platforms": [
+        "windows"
+      ],
+      "sections": [
+        {
+          "title": "Tools",
+          "shortcuts": [
+            {
+              "title": "Turn on single-key shortcuts",
+              "comment": "Preferences > General"
+            },
+            {
+              "title": "Hand tool, temporarily",
+              "key": "space"
+            },
+            {
+              "title": "Hand tool",
+              "key": "h"
+            },
+            {
+              "title": "Select tool",
+              "key": "v"
+            },
+            {
+              "title": "Marquee Zoom tool",
+              "key": "z"
+            },
+            {
+              "title": "Cycle through zoom tools",
+              "key": "shift+z"
+            },
+            {
+              "title": "Dynamic Zoom, while Marquee Zoom is selected",
+              "comment": "Hold Shift"
+            },
+            {
+              "title": "Zoom out, while Marquee Zoom is selected",
+              "comment": "Hold Ctrl"
+            },
+            {
+              "title": "Zoom In tool, temporarily",
+              "key": "ctrl+space"
+            },
+            {
+              "title": "Select Object tool",
+              "key": "r"
+            },
+            {
+              "title": "Edit Object tool",
+              "key": "o"
+            },
+            {
+              "title": "Enter or exit forms editing",
+              "key": "a"
+            },
+            {
+              "title": "Crop tool",
+              "key": "c"
+            },
+            {
+              "title": "Link tool",
+              "key": "l"
+            },
+            {
+              "title": "Text Field tool",
+              "key": "f"
+            },
+            {
+              "title": "Cycle through form field tools",
+              "key": "shift+f"
+            },
+            {
+              "title": "3D tool",
+              "key": "m"
+            },
+            {
+              "title": "Cycle through multimedia tools",
+              "key": "shift+m"
+            },
+            {
+              "title": "Edit text",
+              "key": "t"
+            },
+            {
+              "title": "Redact",
+              "key": "shift+y"
+            },
+            {
+              "title": "Cycle through Touch Up tools",
+              "key": "shift+t"
+            },
+            {
+              "title": "JavaScript Debugger",
+              "key": "ctrl+j"
+            },
+            {
+              "title": "Insert blank pages",
+              "key": "ctrl+shift+t"
+            },
+            {
+              "title": "Insert files",
+              "key": "ctrl+shift+i"
+            },
+            {
+              "title": "Delete pages",
+              "key": "ctrl+shift+d"
+            },
+            {
+              "title": "Open Output Preview",
+              "key": "shift+`"
+            },
+            {
+              "title": "Touch Up Reading Order tool",
+              "key": "ctrl+shift+u"
+            }
+          ]
+        },
+        {
+          "title": "Comments",
+          "shortcuts": [
+            {
+              "title": "Add a comment tool",
+              "key": "s"
+            },
+            {
+              "title": "Add a stamp tool",
+              "key": "k"
+            },
+            {
+              "title": "Add a stamp tool",
+              "key": "j"
+            },
+            {
+              "title": "Current highlighting tool",
+              "key": "u"
+            },
+            {
+              "title": "Cycle through text markup tools",
+              "key": "shift+u"
+            },
+            {
+              "title": "Current drawing markup tool",
+              "key": "d"
+            },
+            {
+              "title": "Cycle through drawing markup tools",
+              "key": "shift+d"
+            },
+            {
+              "title": "Cloud tool",
+              "key": "q"
+            },
+            {
+              "title": "Add text comment tool",
+              "key": "x"
+            },
+            {
+              "title": "Cycle through stamp, attach file and sound",
+              "key": "shift+j"
+            },
+            {
+              "title": "Next comment or form field",
+              "key": "tab"
+            },
+            {
+              "title": "Previous comment or form field",
+              "key": "shift+tab"
+            },
+            {
+              "title": "Add checkmark to selected comment",
+              "key": "shift+k"
+            },
+            {
+              "title": "Open pop-up note",
+              "key": "enter"
+            },
+            {
+              "title": "Reply to comment",
+              "key": "r"
+            },
+            {
+              "title": "Close pop-up note",
+              "key": "esc"
+            }
+          ]
+        },
+        {
+          "title": "Page navigation",
+          "shortcuts": [
+            {
+              "title": "Previous screen",
+              "key": "pageup"
+            },
+            {
+              "title": "Previous screen",
+              "key": "shift+enter"
+            },
+            {
+              "title": "Next screen",
+              "key": "pagedown"
+            },
+            {
+              "title": "Next screen",
+              "key": "enter"
+            },
+            {
+              "title": "First page",
+              "key": "home"
+            },
+            {
+              "title": "First page",
+              "key": "ctrl+shift+pageup"
+            },
+            {
+              "title": "First page",
+              "key": "ctrl+shift+up"
+            },
+            {
+              "title": "Last page",
+              "key": "end"
+            },
+            {
+              "title": "Last page",
+              "key": "ctrl+shift+pagedown"
+            },
+            {
+              "title": "Last page",
+              "key": "ctrl+shift+down"
+            },
+            {
+              "title": "Previous page",
+              "key": "left"
+            },
+            {
+              "title": "Previous page",
+              "key": "ctrl+pageup"
+            },
+            {
+              "title": "Next page",
+              "key": "right"
+            },
+            {
+              "title": "Next page",
+              "key": "ctrl+pagedown"
+            },
+            {
+              "title": "Go to page",
+              "key": "ctrl+shift+n"
+            },
+            {
+              "title": "Scroll up",
+              "key": "up"
+            },
+            {
+              "title": "Scroll down",
+              "key": "down"
+            },
+            {
+              "title": "Zoom in",
+              "key": "ctrl+="
+            },
+            {
+              "title": "Zoom out",
+              "key": "ctrl+-"
+            }
+          ]
+        },
+        {
+          "title": "General",
+          "shortcuts": [
+            {
+              "title": "Focus the toolbar",
+              "key": "shift+f8"
+            },
+            {
+              "title": "Next document tab",
+              "key": "ctrl+tab"
+            },
+            {
+              "title": "Previous document tab",
+              "key": "ctrl+shift+tab"
+            },
+            {
+              "title": "Next document window",
+              "key": "ctrl+f6"
+            },
+            {
+              "title": "Previous document window",
+              "key": "ctrl+shift+f6"
+            },
+            {
+              "title": "Close current document",
+              "key": "ctrl+f4"
+            },
+            {
+              "title": "Focus the document pane",
+              "key": "f5"
+            },
+            {
+              "title": "Activate selected tool, item or command",
+              "key": "space"
+            },
+            {
+              "title": "Activate selected tool, item or command",
+              "key": "enter"
+            },
+            {
+              "title": "Open context menu",
+              "key": "shift+f10"
+            },
+            {
+              "title": "Close context menu",
+              "key": "f10"
+            },
+            {
+              "title": "Return to Hand tool or Select tool",
+              "key": "esc"
+            },
+            {
+              "title": "Next tab in dialog box",
+              "key": "ctrl+tab"
+            },
+            {
+              "title": "Find in document",
+              "key": "ctrl+f"
+            },
+            {
+              "title": "Next search result",
+              "key": "f3"
+            },
+            {
+              "title": "Next search result",
+              "key": "ctrl+g"
+            },
+            {
+              "title": "Search previous document",
+              "key": "shift+alt+left"
+            },
+            {
+              "title": "Search next document",
+              "key": "shift+alt+right"
+            },
+            {
+              "title": "Select text with Select tool",
+              "comment": "Shift+Arrow keys"
+            },
+            {
+              "title": "Select next word",
+              "key": "ctrl+shift+right"
+            },
+            {
+              "title": "Deselect previous word",
+              "key": "ctrl+shift+left"
+            },
+            {
+              "title": "Increase slider value",
+              "key": "right"
+            },
+            {
+              "title": "Decrease slider value",
+              "key": "left"
+            }
+          ]
+        },
+        {
+          "title": "All tools pane",
+          "shortcuts": [
+            {
+              "title": "Next tool in global toolbar",
+              "key": "tab"
+            },
+            {
+              "title": "Previous tool in global toolbar",
+              "key": "shift+tab"
+            },
+            {
+              "title": "Expand or close tool",
+              "key": "space"
+            },
+            {
+              "title": "Expand or close tool",
+              "key": "enter"
+            },
+            {
+              "title": "Next item in All tools pane",
+              "key": "down"
+            },
+            {
+              "title": "Previous item in All tools pane",
+              "key": "up"
+            },
+            {
+              "title": "Close All tools pane",
+              "key": "esc"
+            }
+          ]
+        },
+        {
+          "title": "Task panes",
+          "shortcuts": [
+            {
+              "title": "Next pane or bar",
+              "key": "f6"
+            },
+            {
+              "title": "Previous pane or bar",
+              "key": "shift+f6"
+            },
+            {
+              "title": "Next panel in Task pane",
+              "key": "ctrl+tab"
+            },
+            {
+              "title": "Previous panel in Task pane",
+              "key": "ctrl+shift+tab"
+            },
+            {
+              "title": "Next command button in panel",
+              "key": "down"
+            },
+            {
+              "title": "Previous command button in panel",
+              "key": "up"
+            },
+            {
+              "title": "Open or close Task pane",
+              "key": "shift+f4"
+            },
+            {
+              "title": "Close pane listing tasks of an action",
+              "key": "ctrl+shift+f4"
+            }
+          ]
+        },
+        {
+          "title": "Navigation panels",
+          "shortcuts": [
+            {
+              "title": "Open and focus navigation pane",
+              "key": "ctrl+shift+f5"
+            },
+            {
+              "title": "Next element of navigation panel",
+              "key": "tab"
+            },
+            {
+              "title": "Next navigation panel",
+              "key": "ctrl+tab"
+            },
+            {
+              "title": "Next navigation panel, with button focused",
+              "key": "down"
+            },
+            {
+              "title": "Previous navigation panel, with button focused",
+              "key": "up"
+            },
+            {
+              "title": "Select or deselect file or To Do card",
+              "key": "space"
+            },
+            {
+              "title": "Open selected file or To Do card",
+              "key": "enter"
+            },
+            {
+              "title": "Expand current bookmark",
+              "key": "right"
+            },
+            {
+              "title": "Expand current bookmark",
+              "key": "shift+plus"
+            },
+            {
+              "title": "Collapse current bookmark",
+              "key": "left"
+            },
+            {
+              "title": "Collapse current bookmark",
+              "key": "-"
+            },
+            {
+              "title": "Expand all bookmarks",
+              "key": "shift+8"
+            },
+            {
+              "title": "Collapse selected bookmark",
+              "key": "/"
+            }
+          ]
+        },
+        {
+          "title": "Prepare forms",
+          "shortcuts": [
+            {
+              "title": "Toggle form editing and preview",
+              "key": "p"
+            },
+            {
+              "title": "Toggle guides",
+              "key": "g"
+            },
+            {
+              "title": "Align fields left",
+              "key": "l"
+            },
+            {
+              "title": "Align fields right",
+              "key": "r"
+            },
+            {
+              "title": "Align fields top",
+              "key": "t"
+            },
+            {
+              "title": "Align fields bottom",
+              "key": "b"
+            },
+            {
+              "title": "Align fields horizontally",
+              "key": "h"
+            },
+            {
+              "title": "Align fields vertically",
+              "key": "v"
+            },
+            {
+              "title": "Center fields horizontally",
+              "key": "shift+h"
+            },
+            {
+              "title": "Center fields vertically",
+              "key": "shift+v"
+            },
+            {
+              "title": "Highlight fields",
+              "key": "shift+l"
+            },
+            {
+              "title": "Show tab order",
+              "key": "shift+n"
+            },
+            {
+              "title": "Document JavaScripts",
+              "key": "shift+d"
+            }
+          ]
+        },
+        {
+          "title": "Fill in forms",
+          "shortcuts": [
+            {
+              "title": "Accept typing and move to next field",
+              "key": "tab"
+            },
+            {
+              "title": "Accept typing and move to previous field",
+              "key": "shift+tab"
+            },
+            {
+              "title": "Previous radio button",
+              "key": "up"
+            },
+            {
+              "title": "Previous radio button",
+              "key": "left"
+            },
+            {
+              "title": "Next radio button",
+              "key": "down"
+            },
+            {
+              "title": "Next radio button",
+              "key": "right"
+            },
+            {
+              "title": "Reject and deselect form field",
+              "key": "esc"
+            },
+            {
+              "title": "Exit full screen",
+              "key": "esc esc"
+            },
+            {
+              "title": "Accept single-line text or toggle checkbox",
+              "key": "enter"
+            },
+            {
+              "title": "Insert tab into text field",
+              "key": "ctrl+tab"
+            }
+          ]
+        },
+        {
+          "title": "PDF portfolios",
+          "shortcuts": [
+            {
+              "title": "Go up one folder level",
+              "key": "backspace"
+            },
+            {
+              "title": "Open subfolder or attachment",
+              "key": "enter"
+            },
+            {
+              "title": "First row",
+              "key": "home"
+            },
+            {
+              "title": "Last row",
+              "key": "end"
+            },
+            {
+              "title": "Next set of rows",
+              "key": "pagedown"
+            },
+            {
+              "title": "Previous set of rows",
+              "key": "pageup"
+            },
+            {
+              "title": "Select all files",
+              "key": "ctrl+a"
+            },
+            {
+              "title": "Deselect all files",
+              "key": "ctrl+shift+a"
+            },
+            {
+              "title": "Extend selection up",
+              "key": "shift+up"
+            },
+            {
+              "title": "Extend selection down",
+              "key": "shift+down"
+            },
+            {
+              "title": "Toggle focused row in selection",
+              "key": "ctrl+space"
+            },
+            {
+              "title": "Move focus up without changing selection",
+              "key": "ctrl+up"
+            },
+            {
+              "title": "Move focus down without changing selection",
+              "key": "ctrl+down"
+            }
+          ]
+        },
+        {
+          "title": "Accessibility",
+          "shortcuts": [
+            {
+              "title": "Edit tag",
+              "key": "f2"
+            },
+            {
+              "title": "Change reading settings",
+              "key": "ctrl+shift+5"
+            },
+            {
+              "title": "Reflow tagged PDF or return to normal view",
+              "key": "ctrl+4"
+            },
+            {
+              "title": "Toggle Read Out Loud",
+              "key": "ctrl+shift+y"
+            },
+            {
+              "title": "Read current page out loud",
+              "key": "ctrl+shift+v"
+            },
+            {
+              "title": "Read whole document out loud",
+              "key": "ctrl+shift+b"
+            },
+            {
+              "title": "Pause reading out loud",
+              "key": "ctrl+shift+c"
+            },
+            {
+              "title": "Stop reading out loud",
+              "key": "ctrl+shift+e"
+            }
+          ]
+        },
+        {
+          "title": "Help",
+          "shortcuts": [
+            {
+              "title": "Open user guide",
+              "key": "f1"
+            },
+            {
+              "title": "Close user guide",
+              "key": "ctrl+w"
+            },
+            {
+              "title": "Close user guide",
+              "key": "alt+f4"
+            },
+            {
+              "title": "Previous topic",
+              "key": "alt+left"
+            },
+            {
+              "title": "Next topic",
+              "key": "alt+right"
+            },
+            {
+              "title": "Print help topic",
+              "key": "ctrl+p"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
