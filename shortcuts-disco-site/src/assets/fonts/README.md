@@ -12,6 +12,12 @@ Taken from the `@fontsource-variable` 5.3.1 npm packages. SHA-256:
 - Geist-latin.woff2: `19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1`
 - GeistMono-latin.woff2: `684ad5b531f81d43c1e8c7038262d5db7cdc1f68006e04d6c7769efa8d33c8cc`
 
+# Key symbols
+
+KeySymbols.woff2 holds only the symbols on keys: ⌘ ⌃ ⌥ ⇧ ⇪ ⌫ ⇥ ⎋ ↩ ← → ↑ ↓. It is a subset of Inter 4.1 (Copyright 2016 The Inter Project Authors, https://github.com/rsms/inter) at weight 600 and optical size 20, made with `subset-font` from the `inter-ui` 4.1.1 npm package, under the SIL Open Font License. When a key gets a new symbol, add it here too; a test checks this.
+
+- KeySymbols.woff2: `b4c04f56097c84d2682f2744b448f7a172771fcd70967d79712800cdb09f8bf6`
+
 # Social-card fonts
 
 Noto Sans Regular/Bold, Noto Sans Symbols Regular, Noto Sans Symbols 2 Regular, and Noto Sans Math Regular are distributed under the SIL Open Font License in `OFL.txt`. Downloaded from the [Noto font repository](https://github.com/notofonts/noto-fonts/tree/main/hinted/ttf) on 2026-09-07. Build-time rendering loads these local bytes only.

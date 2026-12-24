@@ -28,6 +28,17 @@ const fontDisplay = localFont({
   weight: "200 800",
   variable: "--font-national-park",
 });
+/**
+ * Only the key symbols, such as ⌘ and ↩. The other fonts lack most of them, and
+ * then every device picks its own: iPhones draw ↩ as an emoji.
+ */
+const fontKeySymbols = localFont({
+  src: "../assets/fonts/KeySymbols.woff2",
+  weight: "100 900",
+  variable: "--font-key-symbols",
+  display: "block",
+  adjustFontFallback: false,
+});
 
 export const viewport: Viewport = {
   themeColor: [
@@ -69,6 +80,7 @@ const RootLayout = ({ children }: React.PropsWithChildren) => {
           fontSans.variable,
           fontMono.variable,
           fontDisplay.variable,
+          fontKeySymbols.variable,
         )}
       >
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
