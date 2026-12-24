@@ -3,6 +3,7 @@
   "bundleId": "com.apple.freeform",
   "name": "Freeform",
   "slug": "freeform",
+  "source": "https://support.apple.com/guide/freeform/keyboard-shortcuts-and-gestures-frfm46c25187e/mac",
   "icon": "icons/freeform.png",
   "keymaps": [
     {
@@ -29,6 +30,18 @@
             {
               "title": "Close",
               "key": "cmd+w"
+            },
+            {
+              "title": "Duplicate board",
+              "key": "shift+cmd+d"
+            },
+            {
+              "title": "Print board",
+              "key": "cmd+p"
+            },
+            {
+              "title": "Delete board",
+              "key": "backspace"
             }
           ]
         },
@@ -58,6 +71,128 @@
             {
               "title": "Zoom to fit content",
               "key": "shift+opt+cmd+o"
+            },
+            {
+              "title": "Show boards as icons",
+              "key": "cmd+1"
+            },
+            {
+              "title": "Show boards as list",
+              "key": "cmd+2"
+            },
+            {
+              "title": "Search boards",
+              "key": "cmd+f"
+            }
+          ]
+        },
+        {
+          "title": "Format",
+          "shortcuts": [
+            {
+              "title": "Show Colors window",
+              "key": "shift+cmd+c"
+            },
+            {
+              "title": "Bold",
+              "key": "cmd+b"
+            },
+            {
+              "title": "Italic",
+              "key": "cmd+i"
+            },
+            {
+              "title": "Underline",
+              "key": "cmd+u"
+            },
+            {
+              "title": "Increase font size",
+              "key": "opt+cmd+plus"
+            },
+            {
+              "title": "Decrease font size",
+              "key": "opt+cmd+-"
+            },
+            {
+              "title": "Align left",
+              "key": "shift+cmd+["
+            },
+            {
+              "title": "Center text",
+              "key": "shift+cmd+\\"
+            },
+            {
+              "title": "Align right",
+              "key": "shift+cmd+]"
+            },
+            {
+              "title": "Increase indent level",
+              "key": "cmd+]"
+            },
+            {
+              "title": "Decrease indent level",
+              "key": "cmd+["
+            },
+            {
+              "title": "Mask photo",
+              "key": "shift+cmd+m"
+            }
+          ]
+        },
+        {
+          "title": "Arrange items",
+          "shortcuts": [
+            {
+              "title": "Bring to front",
+              "key": "shift+cmd+f"
+            },
+            {
+              "title": "Bring forward",
+              "key": "shift+opt+cmd+f"
+            },
+            {
+              "title": "Send to back",
+              "key": "shift+cmd+b"
+            },
+            {
+              "title": "Send backward",
+              "key": "shift+opt+cmd+b"
+            },
+            {
+              "title": "Group",
+              "key": "opt+cmd+g"
+            },
+            {
+              "title": "Ungroup",
+              "key": "shift+opt+cmd+g"
+            },
+            {
+              "title": "Lock",
+              "key": "cmd+l"
+            },
+            {
+              "title": "Unlock",
+              "key": "opt+cmd+l"
+            },
+            {
+              "title": "Duplicate object to the right",
+              "key": "opt+right"
+            },
+            {
+              "title": "Duplicate object to the left",
+              "key": "opt+left"
+            },
+            {
+              "title": "Duplicate object above",
+              "key": "opt+up"
+            },
+            {
+              "title": "Duplicate object below",
+              "key": "opt+down"
+            },
+            {
+              "title": "Move between items",
+              "key": "tab"
             }
           ]
         }

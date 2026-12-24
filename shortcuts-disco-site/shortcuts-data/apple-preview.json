@@ -1,0 +1,141 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.apple.Preview",
+  "name": "Apple Preview",
+  "slug": "apple-preview",
+  "source": "https://support.apple.com/guide/preview/keyboard-shortcuts-cpprvw0003/mac",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "General",
+          "shortcuts": [
+            {
+              "title": "Save",
+              "key": "cmd+s"
+            },
+            {
+              "title": "Print",
+              "key": "cmd+p"
+            },
+            {
+              "title": "Next tab",
+              "key": "ctrl+tab"
+            },
+            {
+              "title": "Previous tab",
+              "key": "ctrl+shift+tab"
+            },
+            {
+              "title": "Enter full screen",
+              "key": "ctrl+cmd+f"
+            },
+            {
+              "title": "Copy",
+              "key": "cmd+c"
+            },
+            {
+              "title": "Cut",
+              "key": "cmd+x"
+            },
+            {
+              "title": "Paste",
+              "key": "cmd+v"
+            },
+            {
+              "title": "Remove background",
+              "key": "shift+cmd+k"
+            }
+          ]
+        },
+        {
+          "title": "Navigate",
+          "shortcuts": [
+            {
+              "title": "Scroll down a line or go to next item",
+              "key": "down"
+            },
+            {
+              "title": "Scroll up a line or go to previous item",
+              "key": "up"
+            },
+            {
+              "title": "Scroll down a screen or go to next image",
+              "key": "pagedown"
+            },
+            {
+              "title": "Scroll up a screen or go to previous image",
+              "key": "pageup"
+            },
+            {
+              "title": "Next document in window",
+              "key": "opt+pagedown"
+            },
+            {
+              "title": "Previous document in window",
+              "key": "opt+pageup"
+            },
+            {
+              "title": "Next page",
+              "key": "opt+down"
+            },
+            {
+              "title": "Previous page",
+              "key": "opt+up"
+            }
+          ]
+        },
+        {
+          "title": "Zoom",
+          "shortcuts": [
+            {
+              "title": "Zoom all images to actual size",
+              "key": "opt+cmd+0"
+            },
+            {
+              "title": "Zoom all images to fit",
+              "key": "opt+cmd+9"
+            },
+            {
+              "title": "Zoom all images in",
+              "key": "opt+cmd+plus"
+            },
+            {
+              "title": "Zoom all images out",
+              "key": "opt+cmd+-"
+            }
+          ]
+        },
+        {
+          "title": "3D files",
+          "shortcuts": [
+            {
+              "title": "Zoom to selection or fit scene",
+              "key": "shift+cmd+8"
+            },
+            {
+              "title": "Move tool",
+              "key": "opt+w"
+            },
+            {
+              "title": "Rotate tool",
+              "key": "opt+e"
+            },
+            {
+              "title": "Scale tool",
+              "key": "opt+r"
+            },
+            {
+              "title": "Play or pause animation",
+              "key": "space"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,820 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.microsoft.Word",
+  "name": "Microsoft Word",
+  "slug": "microsoft-word",
+  "source": "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word",
+  "windowsProcessName": "WINWORD",
+  "keymaps": [
+    {
+      "title": "Windows",
+      "platforms": [
+        "windows"
+      ],
+      "sections": [
+        {
+          "title": "Frequently used",
+          "shortcuts": [
+            {
+              "title": "New document",
+              "key": "ctrl+n"
+            },
+            {
+              "title": "Open document",
+              "key": "ctrl+o"
+            },
+            {
+              "title": "Save document",
+              "key": "ctrl+s"
+            },
+            {
+              "title": "Close document",
+              "key": "ctrl+w"
+            },
+            {
+              "title": "Print document",
+              "key": "ctrl+p"
+            },
+            {
+              "title": "Cut",
+              "key": "ctrl+x"
+            },
+            {
+              "title": "Copy",
+              "key": "ctrl+c"
+            },
+            {
+              "title": "Paste",
+              "key": "ctrl+v"
+            },
+            {
+              "title": "Paste text only",
+              "key": "ctrl+shift+v"
+            },
+            {
+              "title": "Select all",
+              "key": "ctrl+a"
+            },
+            {
+              "title": "Undo",
+              "key": "ctrl+z"
+            },
+            {
+              "title": "Redo",
+              "key": "ctrl+y"
+            },
+            {
+              "title": "Cancel command",
+              "key": "esc"
+            },
+            {
+              "title": "Find in document",
+              "key": "ctrl+f"
+            },
+            {
+              "title": "Replace",
+              "key": "ctrl+h"
+            },
+            {
+              "title": "Go to page or location",
+              "key": "ctrl+g"
+            },
+            {
+              "title": "Zoom in",
+              "key": "ctrl+plus"
+            },
+            {
+              "title": "Zoom out",
+              "key": "ctrl+-"
+            },
+            {
+              "title": "Zoom to 100%",
+              "key": "ctrl+0"
+            },
+            {
+              "title": "Split document window",
+              "key": "ctrl+alt+s"
+            },
+            {
+              "title": "Remove document window split",
+              "key": "shift+alt+c"
+            }
+          ]
+        },
+        {
+          "title": "Navigate the document",
+          "shortcuts": [
+            {
+              "title": "Move one word left",
+              "key": "ctrl+left"
+            },
+            {
+              "title": "Move one word right",
+              "key": "ctrl+right"
+            },
+            {
+              "title": "Move up one paragraph",
+              "key": "ctrl+up"
+            },
+            {
+              "title": "Move down one paragraph",
+              "key": "ctrl+down"
+            },
+            {
+              "title": "Move to beginning of line",
+              "key": "home"
+            },
+            {
+              "title": "Move to end of line",
+              "key": "end"
+            },
+            {
+              "title": "Move to top of screen",
+              "key": "ctrl+alt+pageup"
+            },
+            {
+              "title": "Move to bottom of screen",
+              "key": "ctrl+alt+pagedown"
+            },
+            {
+              "title": "Scroll up one screen",
+              "key": "pageup"
+            },
+            {
+              "title": "Scroll down one screen",
+              "key": "pagedown"
+            },
+            {
+              "title": "Move to top of next page",
+              "key": "ctrl+pagedown"
+            },
+            {
+              "title": "Move to top of previous page",
+              "key": "ctrl+pageup"
+            },
+            {
+              "title": "Move to beginning of document",
+              "key": "ctrl+home"
+            },
+            {
+              "title": "Move to end of document",
+              "key": "ctrl+end"
+            },
+            {
+              "title": "Move to previous revision",
+              "key": "shift+f5"
+            },
+            {
+              "title": "Cycle through last four changes",
+              "key": "ctrl+alt+z"
+            },
+            {
+              "title": "Switch to print preview",
+              "key": "ctrl+alt+i"
+            }
+          ]
+        },
+        {
+          "title": "Select text",
+          "shortcuts": [
+            {
+              "title": "Select word to the left",
+              "key": "ctrl+shift+left"
+            },
+            {
+              "title": "Select word to the right",
+              "key": "ctrl+shift+right"
+            },
+            {
+              "title": "Select to beginning of line",
+              "key": "shift+home"
+            },
+            {
+              "title": "Select to end of line",
+              "key": "shift+end"
+            },
+            {
+              "title": "Select to beginning of paragraph",
+              "key": "ctrl+shift+up"
+            },
+            {
+              "title": "Select to end of paragraph",
+              "key": "ctrl+shift+down"
+            },
+            {
+              "title": "Select up one screen",
+              "key": "shift+pageup"
+            },
+            {
+              "title": "Select down one screen",
+              "key": "shift+pagedown"
+            },
+            {
+              "title": "Select to beginning of document",
+              "key": "ctrl+shift+home"
+            },
+            {
+              "title": "Select to end of document",
+              "key": "ctrl+shift+end"
+            },
+            {
+              "title": "Select to bottom of window",
+              "key": "ctrl+shift+alt+pagedown"
+            },
+            {
+              "title": "Start or expand extended selection",
+              "key": "f8"
+            },
+            {
+              "title": "Reduce extended selection",
+              "key": "shift+f8"
+            },
+            {
+              "title": "Select vertical block of text",
+              "key": "ctrl+shift+f8"
+            }
+          ]
+        },
+        {
+          "title": "Edit text",
+          "shortcuts": [
+            {
+              "title": "Delete one word to the left",
+              "key": "ctrl+backspace"
+            },
+            {
+              "title": "Delete one word to the right",
+              "key": "ctrl+delete"
+            },
+            {
+              "title": "Move selected text or graphic",
+              "key": "f2",
+              "comment": "Move the cursor, then press Enter"
+            },
+            {
+              "title": "Copy selected text or graphic",
+              "key": "shift+f2",
+              "comment": "Move the cursor, then press Enter"
+            },
+            {
+              "title": "Create AutoText building block",
+              "key": "alt+f3"
+            },
+            {
+              "title": "Cut to Spike",
+              "key": "ctrl+f3"
+            },
+            {
+              "title": "Paste Spike contents",
+              "key": "ctrl+shift+f3"
+            },
+            {
+              "title": "Copy formatting",
+              "key": "ctrl+alt+c"
+            },
+            {
+              "title": "Paste formatting",
+              "key": "ctrl+alt+v"
+            },
+            {
+              "title": "Copy header or footer from previous section",
+              "key": "shift+alt+r"
+            },
+            {
+              "title": "Insert hyperlink",
+              "key": "ctrl+k"
+            },
+            {
+              "title": "Repeat last action",
+              "key": "f4"
+            }
+          ]
+        },
+        {
+          "title": "Format paragraphs",
+          "shortcuts": [
+            {
+              "title": "Center paragraph",
+              "key": "ctrl+e"
+            },
+            {
+              "title": "Justify paragraph",
+              "key": "ctrl+j"
+            },
+            {
+              "title": "Align left",
+              "key": "ctrl+l"
+            },
+            {
+              "title": "Align right",
+              "key": "ctrl+r"
+            },
+            {
+              "title": "Indent paragraph",
+              "key": "ctrl+m"
+            },
+            {
+              "title": "Remove paragraph indent",
+              "key": "ctrl+shift+m"
+            },
+            {
+              "title": "Create hanging indent",
+              "key": "ctrl+t"
+            },
+            {
+              "title": "Remove hanging indent",
+              "key": "ctrl+shift+t"
+            },
+            {
+              "title": "Remove paragraph formatting",
+              "key": "ctrl+q"
+            },
+            {
+              "title": "Single line spacing",
+              "key": "ctrl+1"
+            },
+            {
+              "title": "Double line spacing",
+              "key": "ctrl+2"
+            },
+            {
+              "title": "1.5 line spacing",
+              "key": "ctrl+5"
+            },
+            {
+              "title": "Bulleted list",
+              "key": "ctrl+shift+l"
+            },
+            {
+              "title": "AutoFormat",
+              "key": "ctrl+alt+k"
+            },
+            {
+              "title": "Apply Normal style",
+              "key": "ctrl+shift+n"
+            },
+            {
+              "title": "Apply Heading 1",
+              "key": "ctrl+alt+1"
+            },
+            {
+              "title": "Apply Heading 2",
+              "key": "ctrl+alt+2"
+            },
+            {
+              "title": "Apply Heading 3",
+              "key": "ctrl+alt+3"
+            },
+            {
+              "title": "Open Apply Styles pane",
+              "key": "ctrl+shift+s"
+            },
+            {
+              "title": "Open Styles pane",
+              "key": "ctrl+shift+alt+s"
+            }
+          ]
+        },
+        {
+          "title": "Format characters",
+          "shortcuts": [
+            {
+              "title": "Bold",
+              "key": "ctrl+b"
+            },
+            {
+              "title": "Italic",
+              "key": "ctrl+i"
+            },
+            {
+              "title": "Underline",
+              "key": "ctrl+u"
+            },
+            {
+              "title": "Underline words only",
+              "key": "ctrl+shift+w"
+            },
+            {
+              "title": "Double underline",
+              "key": "ctrl+shift+d"
+            },
+            {
+              "title": "Open Font dialog",
+              "key": "ctrl+d"
+            },
+            {
+              "title": "Increase font size",
+              "key": "ctrl+shift+."
+            },
+            {
+              "title": "Decrease font size",
+              "key": "ctrl+shift+,"
+            },
+            {
+              "title": "Increase font size by 1 point",
+              "key": "ctrl+]"
+            },
+            {
+              "title": "Decrease font size by 1 point",
+              "key": "ctrl+["
+            },
+            {
+              "title": "Change case",
+              "key": "shift+f3"
+            },
+            {
+              "title": "All caps",
+              "key": "ctrl+shift+a"
+            },
+            {
+              "title": "Small caps",
+              "key": "ctrl+shift+k"
+            },
+            {
+              "title": "Hide selected text",
+              "key": "ctrl+shift+h"
+            },
+            {
+              "title": "Subscript",
+              "key": "ctrl+shift+-"
+            },
+            {
+              "title": "Superscript",
+              "key": "ctrl+shift+plus"
+            },
+            {
+              "title": "Remove character formatting",
+              "key": "ctrl+space"
+            },
+            {
+              "title": "Change selection to Symbol font",
+              "key": "ctrl+shift+q"
+            },
+            {
+              "title": "Show or hide nonprinting characters",
+              "key": "ctrl+shift+8"
+            },
+            {
+              "title": "Open Reveal Formatting pane",
+              "key": "shift+f1"
+            }
+          ]
+        },
+        {
+          "title": "Insert special characters",
+          "shortcuts": [
+            {
+              "title": "Line break",
+              "key": "shift+enter"
+            },
+            {
+              "title": "Page break",
+              "key": "ctrl+enter"
+            },
+            {
+              "title": "Column break",
+              "key": "ctrl+shift+enter"
+            },
+            {
+              "title": "Optional hyphen",
+              "key": "ctrl+alt+-"
+            },
+            {
+              "title": "Nonbreaking hyphen",
+              "key": "shift+alt+-"
+            },
+            {
+              "title": "Nonbreaking space",
+              "key": "ctrl+shift+space"
+            },
+            {
+              "title": "Registered trademark symbol",
+              "key": "ctrl+alt+r"
+            },
+            {
+              "title": "Trademark symbol",
+              "key": "ctrl+alt+t"
+            },
+            {
+              "title": "Ellipsis",
+              "key": "ctrl+alt+."
+            }
+          ]
+        },
+        {
+          "title": "Tables",
+          "shortcuts": [
+            {
+              "title": "Next cell",
+              "key": "tab"
+            },
+            {
+              "title": "Previous cell",
+              "key": "shift+tab"
+            },
+            {
+              "title": "First cell in row",
+              "key": "alt+home"
+            },
+            {
+              "title": "Last cell in row",
+              "key": "alt+end"
+            },
+            {
+              "title": "First cell in column",
+              "key": "alt+pageup"
+            },
+            {
+              "title": "Last cell in column",
+              "key": "alt+pagedown"
+            },
+            {
+              "title": "Move row up",
+              "key": "shift+alt+up"
+            },
+            {
+              "title": "Move row down",
+              "key": "shift+alt+down"
+            },
+            {
+              "title": "Insert tab in cell",
+              "key": "ctrl+tab"
+            }
+          ]
+        },
+        {
+          "title": "Review and references",
+          "shortcuts": [
+            {
+              "title": "Insert comment",
+              "key": "ctrl+alt+m"
+            },
+            {
+              "title": "Turn change tracking on or off",
+              "key": "ctrl+shift+e"
+            },
+            {
+              "title": "Mark table of contents entry",
+              "key": "shift+alt+o"
+            },
+            {
+              "title": "Mark table of authorities entry",
+              "key": "shift+alt+i"
+            },
+            {
+              "title": "Mark index entry",
+              "key": "shift+alt+x"
+            },
+            {
+              "title": "Insert footnote",
+              "key": "ctrl+alt+f"
+            },
+            {
+              "title": "Insert endnote",
+              "key": "ctrl+alt+d"
+            },
+            {
+              "title": "Go to next footnote",
+              "key": "shift+alt+."
+            },
+            {
+              "title": "Go to previous footnote",
+              "key": "shift+alt+,"
+            }
+          ]
+        },
+        {
+          "title": "Mail merge and fields",
+          "shortcuts": [
+            {
+              "title": "Preview mail merge",
+              "key": "shift+alt+k"
+            },
+            {
+              "title": "Merge document",
+              "key": "shift+alt+n"
+            },
+            {
+              "title": "Print merged document",
+              "key": "shift+alt+m"
+            },
+            {
+              "title": "Edit mail merge data",
+              "key": "shift+alt+e"
+            },
+            {
+              "title": "Insert merge field",
+              "key": "shift+alt+f"
+            },
+            {
+              "title": "Insert DATE field",
+              "key": "shift+alt+d"
+            },
+            {
+              "title": "Insert TIME field",
+              "key": "shift+alt+t"
+            },
+            {
+              "title": "Insert PAGE field",
+              "key": "shift+alt+p"
+            },
+            {
+              "title": "Insert LISTNUM field",
+              "key": "ctrl+alt+l"
+            },
+            {
+              "title": "Insert empty field",
+              "key": "ctrl+f9"
+            },
+            {
+              "title": "Update selected fields",
+              "key": "f9"
+            },
+            {
+              "title": "Unlink field",
+              "key": "ctrl+shift+f9"
+            },
+            {
+              "title": "Switch field code and result",
+              "key": "shift+f9"
+            },
+            {
+              "title": "Switch all field codes and results",
+              "key": "alt+f9"
+            },
+            {
+              "title": "Go to next field",
+              "key": "f11"
+            },
+            {
+              "title": "Go to previous field",
+              "key": "shift+f11"
+            },
+            {
+              "title": "Lock field",
+              "key": "ctrl+f11"
+            },
+            {
+              "title": "Unlock field",
+              "key": "ctrl+shift+f11"
+            }
+          ]
+        },
+        {
+          "title": "Views and outline",
+          "shortcuts": [
+            {
+              "title": "Print Layout view",
+              "key": "ctrl+alt+p"
+            },
+            {
+              "title": "Outline view",
+              "key": "ctrl+alt+o"
+            },
+            {
+              "title": "Draft view",
+              "key": "ctrl+alt+n"
+            },
+            {
+              "title": "Promote paragraph",
+              "key": "shift+alt+left"
+            },
+            {
+              "title": "Demote paragraph",
+              "key": "shift+alt+right"
+            },
+            {
+              "title": "Demote paragraph to body text",
+              "key": "ctrl+shift+n"
+            },
+            {
+              "title": "Move selected paragraphs up",
+              "key": "shift+alt+up"
+            },
+            {
+              "title": "Move selected paragraphs down",
+              "key": "shift+alt+down"
+            },
+            {
+              "title": "Expand text under heading",
+              "key": "shift+alt+plus"
+            },
+            {
+              "title": "Collapse text under heading",
+              "key": "shift+alt+-"
+            },
+            {
+              "title": "Expand or collapse all text",
+              "key": "shift+alt+a"
+            },
+            {
+              "title": "Show first line or all body text",
+              "key": "shift+alt+l"
+            },
+            {
+              "title": "Show all Heading 1 headings",
+              "key": "shift+alt+1"
+            }
+          ]
+        },
+        {
+          "title": "Function keys",
+          "shortcuts": [
+            {
+              "title": "Open Help",
+              "key": "f1"
+            },
+            {
+              "title": "Show or hide ribbon",
+              "key": "ctrl+f1"
+            },
+            {
+              "title": "Show print preview",
+              "key": "ctrl+f2"
+            },
+            {
+              "title": "Repeat last Find or Go To",
+              "key": "shift+f4"
+            },
+            {
+              "title": "Close Word",
+              "key": "alt+f4"
+            },
+            {
+              "title": "Open Go To dialog",
+              "key": "f5"
+            },
+            {
+              "title": "Open Bookmark dialog",
+              "key": "ctrl+shift+f5"
+            },
+            {
+              "title": "Switch between document, panes, and ribbon",
+              "key": "f6"
+            },
+            {
+              "title": "Next document window",
+              "key": "ctrl+f6"
+            },
+            {
+              "title": "Previous document window",
+              "key": "ctrl+shift+f6"
+            },
+            {
+              "title": "Check spelling and grammar",
+              "key": "f7"
+            },
+            {
+              "title": "Open Thesaurus pane",
+              "key": "shift+f7"
+            },
+            {
+              "title": "Find next spelling or grammar error",
+              "key": "alt+f7"
+            },
+            {
+              "title": "Open Translator pane",
+              "key": "shift+alt+f7"
+            },
+            {
+              "title": "Run macro",
+              "key": "alt+f8"
+            },
+            {
+              "title": "Turn KeyTips on or off",
+              "key": "f10"
+            },
+            {
+              "title": "Show shortcut menu",
+              "key": "shift+f10"
+            },
+            {
+              "title": "Maximize or restore window",
+              "key": "ctrl+f10"
+            },
+            {
+              "title": "Open Selection pane",
+              "key": "alt+f10"
+            },
+            {
+              "title": "Open Visual Basic editor",
+              "key": "alt+f11"
+            },
+            {
+              "title": "Save as",
+              "key": "f12"
+            },
+            {
+              "title": "Open file dialog",
+              "key": "ctrl+f12"
+            },
+            {
+              "title": "Print",
+              "key": "ctrl+shift+f12"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

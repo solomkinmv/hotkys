@@ -1,0 +1,99 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.apple.podcasts",
+  "name": "Apple Podcasts",
+  "slug": "apple-podcasts",
+  "source": "https://support.apple.com/guide/podcasts/keyboard-shortcuts-podcd31cff4/mac",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "Playback",
+          "shortcuts": [
+            {
+              "title": "Play or pause",
+              "key": "space"
+            },
+            {
+              "title": "Skip forward",
+              "key": "shift+cmd+right"
+            },
+            {
+              "title": "Skip backward",
+              "key": "shift+cmd+left"
+            },
+            {
+              "title": "Increase volume",
+              "key": "cmd+up"
+            },
+            {
+              "title": "Decrease volume",
+              "key": "cmd+down"
+            },
+            {
+              "title": "Increase playback speed",
+              "key": "opt+cmd+up"
+            },
+            {
+              "title": "Decrease playback speed",
+              "key": "opt+cmd+down"
+            }
+          ]
+        },
+        {
+          "title": "General",
+          "shortcuts": [
+            {
+              "title": "Search",
+              "key": "cmd+f"
+            },
+            {
+              "title": "New station",
+              "key": "cmd+n"
+            },
+            {
+              "title": "Go to current podcast's show page",
+              "key": "cmd+l"
+            },
+            {
+              "title": "Refresh feeds",
+              "key": "cmd+r"
+            },
+            {
+              "title": "Open settings",
+              "key": "cmd+,"
+            },
+            {
+              "title": "Enter or exit full screen",
+              "comment": "Fn+f"
+            },
+            {
+              "title": "Minimize window",
+              "key": "cmd+m"
+            },
+            {
+              "title": "Close window",
+              "key": "cmd+w"
+            },
+            {
+              "title": "Hide Podcasts",
+              "key": "cmd+h"
+            },
+            {
+              "title": "Hide other apps",
+              "key": "opt+cmd+h"
+            },
+            {
+              "title": "Quit Podcasts",
+              "key": "cmd+q"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.apple.QuickTimePlayerX",
+  "name": "QuickTime Player",
+  "slug": "quicktime-player",
+  "source": "https://support.apple.com/guide/quicktime-player/keyboard-shortcuts-and-gestures-qtpa4808515d/mac",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "File",
+          "shortcuts": [
+            {
+              "title": "New movie recording",
+              "key": "opt+cmd+n"
+            },
+            {
+              "title": "New audio recording",
+              "key": "shift+cmd+n"
+            },
+            {
+              "title": "New screen recording",
+              "key": "ctrl+cmd+n"
+            },
+            {
+              "title": "Open file",
+              "key": "cmd+o"
+            },
+            {
+              "title": "Open location",
+              "key": "cmd+l"
+            },
+            {
+              "title": "Open image sequence",
+              "key": "shift+cmd+o"
+            },
+            {
+              "title": "Close window",
+              "key": "cmd+w"
+            },
+            {
+              "title": "Save",
+              "key": "cmd+s"
+            },
+            {
+              "title": "Duplicate",
+              "key": "shift+cmd+s"
+            },
+            {
+              "title": "Minimize window",
+              "key": "cmd+m"
+            },
+            {
+              "title": "Show Movie Inspector",
+              "key": "cmd+i"
+            },
+            {
+              "title": "Show export progress",
+              "key": "opt+cmd+p"
+            }
+          ]
+        },
+        {
+          "title": "Playback",
+          "shortcuts": [
+            {
+              "title": "Play or pause",
+              "key": "space"
+            },
+            {
+              "title": "Play or pause all movies",
+              "key": "cmd+enter"
+            },
+            {
+              "title": "Step back one frame",
+              "key": "left"
+            },
+            {
+              "title": "Step forward one frame",
+              "key": "right"
+            },
+            {
+              "title": "Go to beginning",
+              "key": "opt+left"
+            },
+            {
+              "title": "Go to end",
+              "key": "opt+right"
+            },
+            {
+              "title": "Rewind",
+              "key": "cmd+left",
+              "comment": "Press again to go faster"
+            },
+            {
+              "title": "Fast-forward",
+              "key": "cmd+right",
+              "comment": "Press again to go faster"
+            },
+            {
+              "title": "Volume up",
+              "key": "up"
+            },
+            {
+              "title": "Volume down",
+              "key": "down"
+            },
+            {
+              "title": "Maximum volume",
+              "key": "opt+up"
+            },
+            {
+              "title": "Minimum volume",
+              "key": "opt+down"
+            },
+            {
+              "title": "Loop movie",
+              "key": "opt+cmd+l"
+            }
+          ]
+        },
+        {
+          "title": "View",
+          "shortcuts": [
+            {
+              "title": "Enter or exit full screen",
+              "key": "cmd+f"
+            },
+            {
+              "title": "Exit full screen",
+              "key": "esc"
+            },
+            {
+              "title": "Actual size",
+              "key": "cmd+1"
+            },
+            {
+              "title": "Fit to screen",
+              "key": "cmd+3"
+            },
+            {
+              "title": "Fill screen",
+              "key": "cmd+4"
+            },
+            {
+              "title": "Panoramic",
+              "key": "cmd+5"
+            },
+            {
+              "title": "Increase movie size",
+              "key": "cmd+plus"
+            },
+            {
+              "title": "Decrease movie size",
+              "key": "cmd+-"
+            }
+          ]
+        },
+        {
+          "title": "Edit",
+          "shortcuts": [
+            {
+              "title": "Undo",
+              "key": "cmd+z"
+            },
+            {
+              "title": "Redo",
+              "key": "shift+cmd+z"
+            },
+            {
+              "title": "Cut",
+              "key": "cmd+x"
+            },
+            {
+              "title": "Copy",
+              "key": "cmd+c"
+            },
+            {
+              "title": "Paste",
+              "key": "cmd+v"
+            },
+            {
+              "title": "Select all",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Rotate left",
+              "key": "shift+cmd+l"
+            },
+            {
+              "title": "Rotate right",
+              "key": "shift+cmd+r"
+            },
+            {
+              "title": "Flip horizontally",
+              "key": "shift+cmd+h"
+            },
+            {
+              "title": "Flip vertically",
+              "key": "shift+cmd+v"
+            },
+            {
+              "title": "Split clip",
+              "key": "cmd+y"
+            },
+            {
+              "title": "Trim",
+              "key": "cmd+t"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

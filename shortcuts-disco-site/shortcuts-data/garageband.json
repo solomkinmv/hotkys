@@ -1,0 +1,472 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.apple.garageband10",
+  "name": "GarageBand",
+  "slug": "garageband",
+  "source": "https://support.apple.com/guide/garageband/gbnd58362a62/mac",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "Projects",
+          "shortcuts": [
+            {
+              "title": "New project",
+              "key": "cmd+n"
+            },
+            {
+              "title": "Open project",
+              "key": "cmd+o"
+            },
+            {
+              "title": "Save project",
+              "key": "cmd+s"
+            },
+            {
+              "title": "Save project as",
+              "key": "shift+cmd+s"
+            },
+            {
+              "title": "Close project",
+              "key": "cmd+w"
+            },
+            {
+              "title": "Quit GarageBand",
+              "key": "cmd+q"
+            }
+          ]
+        },
+        {
+          "title": "Tracks",
+          "shortcuts": [
+            {
+              "title": "New track",
+              "key": "opt+cmd+n"
+            },
+            {
+              "title": "New audio track",
+              "key": "opt+cmd+a"
+            },
+            {
+              "title": "New software instrument track",
+              "key": "opt+cmd+s"
+            },
+            {
+              "title": "Duplicate selected track",
+              "key": "cmd+d"
+            },
+            {
+              "title": "Delete selected track",
+              "key": "cmd+backspace"
+            },
+            {
+              "title": "Show or hide master track",
+              "key": "shift+cmd+m"
+            },
+            {
+              "title": "Select next higher track or loop",
+              "key": "up"
+            },
+            {
+              "title": "Select next lower track or loop",
+              "key": "down"
+            },
+            {
+              "title": "Rename selected track",
+              "key": "shift+enter"
+            },
+            {
+              "title": "Configure track header",
+              "key": "opt+t"
+            },
+            {
+              "title": "Next patch or plug-in setting",
+              "key": "]"
+            },
+            {
+              "title": "Previous patch or plug-in setting",
+              "key": "["
+            },
+            {
+              "title": "Import audio file to selected track",
+              "key": "shift+cmd+i"
+            },
+            {
+              "title": "Import movie to movie track",
+              "key": "opt+cmd+o"
+            },
+            {
+              "title": "Show or hide Arrangement track",
+              "key": "shift+cmd+a"
+            },
+            {
+              "title": "Show or hide Movie track",
+              "key": "shift+cmd+o"
+            },
+            {
+              "title": "Show or hide Tempo track",
+              "key": "shift+cmd+t"
+            }
+          ]
+        },
+        {
+          "title": "Transport",
+          "shortcuts": [
+            {
+              "title": "Start or stop playback",
+              "key": "space"
+            },
+            {
+              "title": "Start playback",
+              "comment": "Enter on numeric keypad"
+            },
+            {
+              "title": "Stop playback",
+              "comment": "0 on numeric keypad"
+            },
+            {
+              "title": "Play from selection",
+              "key": "shift+space"
+            },
+            {
+              "title": "Start or stop recording",
+              "key": "r"
+            },
+            {
+              "title": "Preview audio file",
+              "key": "opt+space"
+            },
+            {
+              "title": "Move playhead back one bar",
+              "key": ","
+            },
+            {
+              "title": "Move playhead forward one bar",
+              "key": "."
+            },
+            {
+              "title": "Move playhead to left locator",
+              "key": "ctrl+shift+,"
+            },
+            {
+              "title": "Move playhead to right locator",
+              "key": "ctrl+shift+."
+            },
+            {
+              "title": "Go to beginning",
+              "key": "enter"
+            },
+            {
+              "title": "Go to end of last region",
+              "key": "opt+enter"
+            },
+            {
+              "title": "Go to beginning of selection",
+              "key": "ctrl+home"
+            },
+            {
+              "title": "Move cycle area forward by its length",
+              "key": "shift+cmd+."
+            },
+            {
+              "title": "Move cycle area backward by its length",
+              "key": "shift+cmd+,"
+            },
+            {
+              "title": "Double cycle length",
+              "key": "shift+opt+cmd+."
+            },
+            {
+              "title": "Halve cycle length",
+              "key": "shift+opt+cmd+,"
+            }
+          ]
+        },
+        {
+          "title": "Modes",
+          "shortcuts": [
+            {
+              "title": "Solo selected track",
+              "key": "s"
+            },
+            {
+              "title": "Turn off or recall all solos",
+              "key": "opt+s"
+            },
+            {
+              "title": "Mute selected track",
+              "key": "m"
+            },
+            {
+              "title": "Turn off mute on all tracks",
+              "key": "ctrl+shift+m"
+            },
+            {
+              "title": "Turn monitoring on or off",
+              "key": "ctrl+i"
+            },
+            {
+              "title": "Turn record enable on or off",
+              "key": "ctrl+r"
+            },
+            {
+              "title": "Turn cycle mode on or off",
+              "key": "c"
+            },
+            {
+              "title": "Turn metronome on or off",
+              "key": "k"
+            },
+            {
+              "title": "Turn count-in on or off",
+              "key": "shift+k"
+            },
+            {
+              "title": "Show or hide alignment guides",
+              "key": "opt+cmd+g"
+            },
+            {
+              "title": "Turn Snap to Grid on or off",
+              "key": "cmd+g"
+            },
+            {
+              "title": "Turn Catch Playhead on or off",
+              "key": "`"
+            }
+          ]
+        },
+        {
+          "title": "Windows",
+          "shortcuts": [
+            {
+              "title": "Show or hide Library",
+              "key": "y"
+            },
+            {
+              "title": "Turn Quick Help on or off",
+              "key": "shift+/"
+            },
+            {
+              "title": "Show detailed help",
+              "key": "cmd+/"
+            },
+            {
+              "title": "Show or hide Smart Controls",
+              "key": "b"
+            },
+            {
+              "title": "Show or hide editor pane",
+              "key": "e"
+            },
+            {
+              "title": "Show or hide Piano Roll Editor",
+              "key": "p"
+            },
+            {
+              "title": "Show or hide Score Editor",
+              "key": "n"
+            },
+            {
+              "title": "Show or hide note pad",
+              "key": "opt+cmd+p"
+            },
+            {
+              "title": "Show or hide Loop Browser",
+              "key": "o"
+            },
+            {
+              "title": "Focus next area",
+              "key": "tab"
+            },
+            {
+              "title": "Focus previous area",
+              "key": "shift+tab"
+            },
+            {
+              "title": "Open Color palette",
+              "key": "opt+c"
+            },
+            {
+              "title": "Open settings",
+              "key": "cmd+,"
+            },
+            {
+              "title": "Show or hide Musical Typing",
+              "key": "cmd+k"
+            },
+            {
+              "title": "Enter or exit full screen",
+              "key": "ctrl+cmd+f"
+            },
+            {
+              "title": "Hide GarageBand",
+              "key": "cmd+h"
+            },
+            {
+              "title": "Hide other apps",
+              "key": "opt+cmd+h"
+            },
+            {
+              "title": "Minimize window",
+              "key": "cmd+m"
+            },
+            {
+              "title": "Minimize other app windows",
+              "key": "opt+cmd+m"
+            },
+            {
+              "title": "Switch between two window sizes",
+              "key": "ctrl+cmd+m"
+            }
+          ]
+        },
+        {
+          "title": "Editing",
+          "shortcuts": [
+            {
+              "title": "Undo",
+              "key": "cmd+z"
+            },
+            {
+              "title": "Redo",
+              "key": "shift+cmd+z"
+            },
+            {
+              "title": "Cut",
+              "key": "cmd+x"
+            },
+            {
+              "title": "Copy",
+              "key": "cmd+c"
+            },
+            {
+              "title": "Paste",
+              "key": "cmd+v"
+            },
+            {
+              "title": "Paste and replace selection",
+              "key": "shift+cmd+v"
+            },
+            {
+              "title": "Delete",
+              "key": "backspace"
+            },
+            {
+              "title": "Select all",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Deselect all",
+              "key": "shift+d"
+            },
+            {
+              "title": "Zoom out horizontally",
+              "key": "cmd+left"
+            },
+            {
+              "title": "Zoom in horizontally",
+              "key": "cmd+right"
+            },
+            {
+              "title": "Scroll up",
+              "key": "pageup"
+            },
+            {
+              "title": "Scroll down",
+              "key": "pagedown"
+            },
+            {
+              "title": "Scroll left",
+              "key": "home"
+            },
+            {
+              "title": "Scroll right",
+              "key": "end"
+            },
+            {
+              "title": "Show or hide automation",
+              "key": "a"
+            },
+            {
+              "title": "Delete automation on selected track",
+              "key": "ctrl+shift+cmd+backspace"
+            },
+            {
+              "title": "Select previous region or event",
+              "key": "left"
+            },
+            {
+              "title": "Select next region or event",
+              "key": "right"
+            },
+            {
+              "title": "Turn looping on or off for regions",
+              "key": "l"
+            },
+            {
+              "title": "Quantize selected events",
+              "key": "q"
+            },
+            {
+              "title": "Join regions or notes",
+              "key": "cmd+j"
+            },
+            {
+              "title": "Split region or event at playhead",
+              "key": "cmd+t"
+            },
+            {
+              "title": "Cut section of arrangement marker",
+              "key": "opt+cmd+backspace"
+            },
+            {
+              "title": "Add region to Apple Loops Library",
+              "key": "ctrl+shift+o"
+            },
+            {
+              "title": "Rename selected regions",
+              "key": "shift+n"
+            }
+          ]
+        },
+        {
+          "title": "Editors",
+          "shortcuts": [
+            {
+              "title": "Preview selection in Audio Editor",
+              "key": "opt+space"
+            },
+            {
+              "title": "Turn Flex on or off in Audio Editor",
+              "key": "cmd+f"
+            },
+            {
+              "title": "Transpose notes up one semitone",
+              "key": "opt+up"
+            },
+            {
+              "title": "Transpose notes down one semitone",
+              "key": "opt+down"
+            },
+            {
+              "title": "Transpose notes up one octave",
+              "key": "shift+opt+up"
+            },
+            {
+              "title": "Transpose notes down one octave",
+              "key": "shift+opt+down"
+            },
+            {
+              "title": "Print from Score Editor",
+              "key": "cmd+p"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

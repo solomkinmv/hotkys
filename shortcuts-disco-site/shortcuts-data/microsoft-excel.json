@@ -1,0 +1,547 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.microsoft.Excel",
+  "name": "Microsoft Excel",
+  "slug": "microsoft-excel",
+  "source": "https://support.microsoft.com/en-us/accessibility/excel/keyboard-shortcuts-in-excel",
+  "windowsProcessName": "EXCEL",
+  "keymaps": [
+    {
+      "title": "Windows",
+      "platforms": [
+        "windows"
+      ],
+      "sections": [
+        {
+          "title": "Frequently used",
+          "shortcuts": [
+            {
+              "title": "Open workbook",
+              "key": "ctrl+o"
+            },
+            {
+              "title": "Save workbook",
+              "key": "ctrl+s"
+            },
+            {
+              "title": "Close workbook",
+              "key": "ctrl+w"
+            },
+            {
+              "title": "Copy",
+              "key": "ctrl+c"
+            },
+            {
+              "title": "Cut",
+              "key": "ctrl+x"
+            },
+            {
+              "title": "Paste",
+              "key": "ctrl+v"
+            },
+            {
+              "title": "Undo",
+              "key": "ctrl+z"
+            },
+            {
+              "title": "Repeat last action",
+              "key": "ctrl+y"
+            },
+            {
+              "title": "Repeat last action",
+              "key": "f4"
+            },
+            {
+              "title": "Remove cell contents",
+              "key": "delete"
+            },
+            {
+              "title": "Bold",
+              "key": "ctrl+b"
+            },
+            {
+              "title": "Open context menu",
+              "key": "shift+f10"
+            },
+            {
+              "title": "Hide selected rows",
+              "key": "ctrl+9"
+            },
+            {
+              "title": "Hide selected columns",
+              "key": "ctrl+0"
+            },
+            {
+              "title": "Show or hide ribbon",
+              "key": "ctrl+f1"
+            },
+            {
+              "title": "Check spelling",
+              "key": "f7"
+            },
+            {
+              "title": "Save as",
+              "key": "f12"
+            }
+          ]
+        },
+        {
+          "title": "Navigate cells",
+          "shortcuts": [
+            {
+              "title": "Move to edge of data region left",
+              "key": "ctrl+left"
+            },
+            {
+              "title": "Move to edge of data region right",
+              "key": "ctrl+right"
+            },
+            {
+              "title": "Move to top edge of data region",
+              "key": "ctrl+up"
+            },
+            {
+              "title": "Move to bottom edge of data region",
+              "key": "ctrl+down"
+            },
+            {
+              "title": "Next cell",
+              "key": "tab"
+            },
+            {
+              "title": "Previous cell",
+              "key": "shift+tab"
+            },
+            {
+              "title": "Beginning of row",
+              "key": "home"
+            },
+            {
+              "title": "Beginning of worksheet",
+              "key": "ctrl+home"
+            },
+            {
+              "title": "Last used cell",
+              "key": "ctrl+end"
+            },
+            {
+              "title": "Down one screen",
+              "key": "pagedown"
+            },
+            {
+              "title": "Up one screen",
+              "key": "pageup"
+            },
+            {
+              "title": "Right one screen",
+              "key": "alt+pagedown"
+            },
+            {
+              "title": "Left one screen",
+              "key": "alt+pageup"
+            },
+            {
+              "title": "Next sheet",
+              "key": "ctrl+pagedown"
+            },
+            {
+              "title": "Previous sheet",
+              "key": "ctrl+pageup"
+            },
+            {
+              "title": "Open validation list",
+              "key": "alt+down"
+            },
+            {
+              "title": "Zoom in",
+              "key": "ctrl+alt+="
+            },
+            {
+              "title": "Zoom out",
+              "key": "ctrl+alt+-"
+            },
+            {
+              "title": "Go To",
+              "key": "f5"
+            }
+          ]
+        },
+        {
+          "title": "Edit cells",
+          "shortcuts": [
+            {
+              "title": "Edit active cell",
+              "key": "f2"
+            },
+            {
+              "title": "Insert or edit note",
+              "key": "shift+f2"
+            },
+            {
+              "title": "Insert or reply to threaded comment",
+              "key": "ctrl+shift+f2"
+            },
+            {
+              "title": "Insert blank cells",
+              "key": "ctrl+shift+plus"
+            },
+            {
+              "title": "Delete selected cells",
+              "key": "ctrl+-"
+            },
+            {
+              "title": "Enter current time",
+              "key": "ctrl+shift+;"
+            },
+            {
+              "title": "Enter current date",
+              "key": "ctrl+;"
+            },
+            {
+              "title": "Copy formula from cell above",
+              "key": "ctrl+'"
+            },
+            {
+              "title": "Copy value from cell above",
+              "key": "ctrl+shift+'"
+            },
+            {
+              "title": "Paste special",
+              "key": "ctrl+alt+v"
+            },
+            {
+              "title": "Insert hyperlink",
+              "key": "ctrl+k"
+            },
+            {
+              "title": "Create table",
+              "key": "ctrl+t"
+            },
+            {
+              "title": "Create table",
+              "key": "ctrl+l"
+            },
+            {
+              "title": "Start new line in cell",
+              "key": "alt+enter"
+            },
+            {
+              "title": "Fill selected range with entry",
+              "key": "ctrl+enter"
+            },
+            {
+              "title": "Complete entry and select cell above",
+              "key": "shift+enter"
+            },
+            {
+              "title": "Cancel entry",
+              "key": "esc"
+            },
+            {
+              "title": "Fill down",
+              "key": "ctrl+d"
+            },
+            {
+              "title": "Flash Fill",
+              "key": "ctrl+e"
+            },
+            {
+              "title": "Quick Analysis",
+              "key": "ctrl+q"
+            },
+            {
+              "title": "Workbook statistics",
+              "key": "ctrl+shift+g"
+            }
+          ]
+        },
+        {
+          "title": "Format cells",
+          "shortcuts": [
+            {
+              "title": "Open Format Cells dialog",
+              "key": "ctrl+1"
+            },
+            {
+              "title": "Format fonts in Format Cells dialog",
+              "key": "ctrl+shift+f"
+            },
+            {
+              "title": "Italic",
+              "key": "ctrl+i"
+            },
+            {
+              "title": "Underline",
+              "key": "ctrl+u"
+            },
+            {
+              "title": "Strikethrough",
+              "key": "ctrl+5"
+            },
+            {
+              "title": "Hide or show objects",
+              "key": "ctrl+6"
+            },
+            {
+              "title": "Show or hide outline symbols",
+              "key": "ctrl+8"
+            },
+            {
+              "title": "Apply outline border",
+              "key": "ctrl+shift+7"
+            },
+            {
+              "title": "Remove outline border",
+              "key": "ctrl+shift+-"
+            },
+            {
+              "title": "General number format",
+              "key": "ctrl+shift+`"
+            },
+            {
+              "title": "Currency format",
+              "key": "ctrl+shift+4"
+            },
+            {
+              "title": "Percentage format",
+              "key": "ctrl+shift+5"
+            },
+            {
+              "title": "Scientific format",
+              "key": "ctrl+shift+6"
+            },
+            {
+              "title": "Date format",
+              "key": "ctrl+shift+3"
+            },
+            {
+              "title": "Time format",
+              "key": "ctrl+shift+2"
+            },
+            {
+              "title": "Number format",
+              "key": "ctrl+shift+1"
+            }
+          ]
+        },
+        {
+          "title": "Select",
+          "shortcuts": [
+            {
+              "title": "Select entire worksheet",
+              "key": "ctrl+a"
+            },
+            {
+              "title": "Select current and next sheet",
+              "key": "ctrl+shift+pagedown"
+            },
+            {
+              "title": "Select current and previous sheet",
+              "key": "ctrl+shift+pageup"
+            },
+            {
+              "title": "Extend selection one cell left",
+              "key": "shift+left"
+            },
+            {
+              "title": "Extend selection one cell right",
+              "key": "shift+right"
+            },
+            {
+              "title": "Extend selection one cell up",
+              "key": "shift+up"
+            },
+            {
+              "title": "Extend selection one cell down",
+              "key": "shift+down"
+            },
+            {
+              "title": "Extend selection to last cell to the left",
+              "key": "ctrl+shift+left"
+            },
+            {
+              "title": "Extend selection to last cell to the right",
+              "key": "ctrl+shift+right"
+            },
+            {
+              "title": "Extend selection to last cell above",
+              "key": "ctrl+shift+up"
+            },
+            {
+              "title": "Extend selection to last cell below",
+              "key": "ctrl+shift+down"
+            },
+            {
+              "title": "Extend selection to beginning of worksheet",
+              "key": "ctrl+shift+home"
+            },
+            {
+              "title": "Extend selection to last used cell",
+              "key": "ctrl+shift+end"
+            },
+            {
+              "title": "Turn extend mode on or off",
+              "key": "f8"
+            },
+            {
+              "title": "Add range to selection",
+              "key": "shift+f8"
+            },
+            {
+              "title": "Select entire column",
+              "key": "ctrl+space"
+            },
+            {
+              "title": "Select entire row",
+              "key": "shift+space"
+            },
+            {
+              "title": "Select all objects",
+              "key": "ctrl+shift+space"
+            },
+            {
+              "title": "Select current region",
+              "key": "ctrl+shift+8"
+            }
+          ]
+        },
+        {
+          "title": "Formulas and data",
+          "shortcuts": [
+            {
+              "title": "Show values or formulas",
+              "key": "ctrl+`"
+            },
+            {
+              "title": "Show or hide formula tooltips",
+              "key": "ctrl+alt+p"
+            },
+            {
+              "title": "Expand or collapse formula bar",
+              "key": "ctrl+shift+u"
+            },
+            {
+              "title": "Insert function",
+              "key": "shift+f3"
+            },
+            {
+              "title": "Open Function Arguments dialog",
+              "key": "ctrl+a",
+              "comment": "After a function name in a formula"
+            },
+            {
+              "title": "Insert argument names",
+              "key": "ctrl+shift+a",
+              "comment": "After a function name in a formula"
+            },
+            {
+              "title": "Insert SUM formula",
+              "key": "alt+="
+            },
+            {
+              "title": "Cycle absolute and relative references",
+              "key": "f4"
+            },
+            {
+              "title": "Paste defined name",
+              "key": "f3"
+            },
+            {
+              "title": "Calculate all open workbooks",
+              "key": "f9"
+            },
+            {
+              "title": "Calculate active worksheet",
+              "key": "shift+f9"
+            },
+            {
+              "title": "Calculate all workbooks",
+              "key": "ctrl+alt+f9"
+            },
+            {
+              "title": "Recheck and calculate all formulas",
+              "key": "ctrl+shift+alt+f9"
+            },
+            {
+              "title": "Show Error Checking menu",
+              "key": "shift+alt+f10"
+            },
+            {
+              "title": "Create embedded chart",
+              "key": "alt+f1"
+            },
+            {
+              "title": "Create chart sheet",
+              "key": "f11"
+            },
+            {
+              "title": "Refresh current worksheet data",
+              "key": "ctrl+f5"
+            },
+            {
+              "title": "Refresh all workbook data",
+              "key": "ctrl+alt+f5"
+            },
+            {
+              "title": "Open Power Query Editor",
+              "key": "alt+f12"
+            },
+            {
+              "title": "Create or run macro",
+              "key": "alt+f8"
+            },
+            {
+              "title": "Open Visual Basic editor",
+              "key": "alt+f11"
+            }
+          ]
+        },
+        {
+          "title": "Windows and panes",
+          "shortcuts": [
+            {
+              "title": "Open Help",
+              "key": "f1"
+            },
+            {
+              "title": "Insert new worksheet",
+              "key": "shift+f11"
+            },
+            {
+              "title": "Toggle full screen",
+              "key": "ctrl+shift+f1"
+            },
+            {
+              "title": "Close Excel",
+              "key": "alt+f4"
+            },
+            {
+              "title": "Switch between sheet, ribbon, and panes",
+              "key": "f6"
+            },
+            {
+              "title": "Switch between two Excel windows",
+              "key": "ctrl+f6"
+            },
+            {
+              "title": "Switch between all Excel windows",
+              "key": "ctrl+shift+f6"
+            },
+            {
+              "title": "Minimize workbook window",
+              "key": "ctrl+f9"
+            },
+            {
+              "title": "Maximize or restore workbook window",
+              "key": "ctrl+f10"
+            },
+            {
+              "title": "Turn Key Tips on or off",
+              "key": "f10"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

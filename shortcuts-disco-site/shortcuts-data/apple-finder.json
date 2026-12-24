@@ -3,6 +3,7 @@
   "bundleId": "com.apple.finder",
   "name": "Finder",
   "slug": "apple-finder",
+  "source": "https://support.apple.com/en-us/102650",
   "icon": "icons/apple-finder.png",
   "keymaps": [
     {
@@ -40,7 +41,7 @@
             },
             {
               "title": "Make Alias",
-              "key": "opt+cmd+a"
+              "key": "ctrl+cmd+a"
             },
             {
               "title": "Show original item",
@@ -48,7 +49,7 @@
             },
             {
               "title": "Add to Sidebar",
-              "key": "ctrl+t"
+              "key": "ctrl+cmd+t"
             },
             {
               "title": "Eject",
@@ -61,6 +62,38 @@
             {
               "title": "Empty Trash",
               "key": "shift+cmd+backspace"
+            },
+            {
+              "title": "New folder with selected items",
+              "key": "ctrl+cmd+n"
+            },
+            {
+              "title": "New Smart Folder",
+              "key": "opt+cmd+n"
+            },
+            {
+              "title": "New Tab",
+              "key": "cmd+t"
+            },
+            {
+              "title": "Find",
+              "key": "cmd+f"
+            },
+            {
+              "title": "Move copied files here",
+              "key": "opt+cmd+v"
+            },
+            {
+              "title": "Add selected item to Dock",
+              "key": "ctrl+shift+cmd+t"
+            },
+            {
+              "title": "Empty Trash without confirming",
+              "key": "shift+opt+cmd+backspace"
+            },
+            {
+              "title": "Rename selected item",
+              "key": "enter"
             }
           ]
         },
@@ -113,7 +146,7 @@
             },
             {
               "title": "Hide/Show Tab bar",
-              "key": "opt+cmd+t"
+              "key": "shift+cmd+t"
             },
             {
               "title": "Increase size of icons",
@@ -122,6 +155,18 @@
             {
               "title": "Decrease size of icons",
               "key": "cmd+-"
+            },
+            {
+              "title": "Quick Look slideshow",
+              "key": "opt+cmd+y"
+            },
+            {
+              "title": "Quick Look selected item",
+              "key": "space"
+            },
+            {
+              "title": "Show View Options",
+              "key": "cmd+j"
             }
           ]
         },
@@ -162,7 +207,7 @@
             },
             {
               "title": "Go to Recent",
-              "key": "shift+cmd+l"
+              "key": "shift+cmd+f"
             },
             {
               "title": "Go to Utilities",
@@ -199,6 +244,30 @@
             {
               "title": "Connect to Server",
               "key": "cmd+k"
+            },
+            {
+              "title": "Go to Downloads folder",
+              "key": "opt+cmd+l"
+            },
+            {
+              "title": "Open enclosing folder",
+              "key": "cmd+up"
+            },
+            {
+              "title": "Open enclosing folder in new window",
+              "key": "ctrl+cmd+up"
+            },
+            {
+              "title": "Open selected item",
+              "key": "cmd+down"
+            },
+            {
+              "title": "Open selected folder in list view",
+              "key": "right"
+            },
+            {
+              "title": "Close selected folder in list view",
+              "key": "left"
             }
           ]
         }

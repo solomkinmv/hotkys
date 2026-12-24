@@ -1,0 +1,1150 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.adobe.InCopy",
+  "name": "Adobe InCopy",
+  "slug": "adobe-incopy",
+  "source": "https://helpx.adobe.com/incopy/desktop/get-started/settings-and-preferences/default-keyboard-shortcuts.html",
+  "windowsProcessName": "InCopy",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "Tools",
+          "shortcuts": [
+            {
+              "title": "Switch between Type and Note tools",
+              "key": "shift+esc"
+            },
+            {
+              "title": "Position tool while editing text",
+              "key": "esc"
+            }
+          ]
+        },
+        {
+          "title": "Navigate documents",
+          "shortcuts": [
+            {
+              "title": "First page",
+              "key": "shift+cmd+pageup"
+            },
+            {
+              "title": "Last page",
+              "key": "shift+cmd+pagedown"
+            },
+            {
+              "title": "Previous page",
+              "key": "shift+pageup"
+            },
+            {
+              "title": "Next page",
+              "key": "shift+pagedown"
+            },
+            {
+              "title": "First spread",
+              "key": "shift+opt+pageup"
+            },
+            {
+              "title": "Last spread",
+              "key": "shift+opt+pagedown"
+            },
+            {
+              "title": "Previous spread",
+              "key": "opt+cmd+pageup"
+            },
+            {
+              "title": "Next spread",
+              "key": "opt+cmd+pagedown"
+            },
+            {
+              "title": "One word right",
+              "key": "cmd+right"
+            },
+            {
+              "title": "One word left",
+              "key": "cmd+left"
+            },
+            {
+              "title": "Sentence forward",
+              "key": "cmd+]"
+            },
+            {
+              "title": "Sentence backward",
+              "key": "cmd+["
+            },
+            {
+              "title": "Beginning of line",
+              "key": "home"
+            },
+            {
+              "title": "End of line",
+              "key": "end"
+            },
+            {
+              "title": "Previous paragraph",
+              "key": "cmd+up"
+            },
+            {
+              "title": "Next paragraph",
+              "key": "cmd+down"
+            },
+            {
+              "title": "Next story",
+              "key": "opt+cmd+]"
+            },
+            {
+              "title": "Previous story",
+              "key": "opt+cmd+["
+            },
+            {
+              "title": "Beginning of story",
+              "key": "cmd+home"
+            },
+            {
+              "title": "End of story",
+              "key": "cmd+end"
+            },
+            {
+              "title": "Next window",
+              "key": "cmd+f6"
+            },
+            {
+              "title": "Previous window",
+              "key": "shift+cmd+f6"
+            },
+            {
+              "title": "Scroll up one screen",
+              "key": "pageup"
+            },
+            {
+              "title": "Scroll down one screen",
+              "key": "pagedown"
+            },
+            {
+              "title": "Switch between current and previous views",
+              "key": "opt+cmd+2"
+            },
+            {
+              "title": "Fit selection in window",
+              "key": "opt+cmd+="
+            },
+            {
+              "title": "Zoom to 50%",
+              "key": "cmd+5"
+            },
+            {
+              "title": "Zoom to 200%",
+              "key": "cmd+2"
+            },
+            {
+              "title": "Zoom to 400%",
+              "key": "cmd+4"
+            },
+            {
+              "title": "Go to view percent field",
+              "key": "opt+cmd+5"
+            }
+          ]
+        },
+        {
+          "title": "Select and delete text",
+          "shortcuts": [
+            {
+              "title": "Select one word right",
+              "key": "shift+cmd+right"
+            },
+            {
+              "title": "Select one word left",
+              "key": "shift+cmd+left"
+            },
+            {
+              "title": "Select to beginning of line",
+              "key": "shift+home"
+            },
+            {
+              "title": "Select to end of line",
+              "key": "shift+end"
+            },
+            {
+              "title": "Select current paragraph",
+              "key": "shift+cmd+p"
+            },
+            {
+              "title": "Select sentence forward",
+              "key": "shift+opt+cmd+right"
+            },
+            {
+              "title": "Select sentence backward",
+              "key": "shift+opt+cmd+left"
+            },
+            {
+              "title": "Select paragraph before",
+              "key": "shift+cmd+up"
+            },
+            {
+              "title": "Select paragraph after",
+              "key": "shift+cmd+down"
+            },
+            {
+              "title": "Select to beginning of story",
+              "key": "shift+cmd+home"
+            },
+            {
+              "title": "Select to end of story",
+              "key": "shift+cmd+end"
+            },
+            {
+              "title": "Delete word before insertion point",
+              "key": "cmd+backspace"
+            },
+            {
+              "title": "Delete current sentence",
+              "key": "shift+cmd+backspace"
+            },
+            {
+              "title": "Recompose all stories",
+              "key": "opt+cmd+/"
+            }
+          ]
+        },
+        {
+          "title": "Graphics",
+          "shortcuts": [
+            {
+              "title": "Increase scale by 1%",
+              "key": "cmd+."
+            },
+            {
+              "title": "Decrease scale by 1%",
+              "key": "cmd+,"
+            },
+            {
+              "title": "Increase scale by 5%",
+              "key": "opt+cmd+."
+            },
+            {
+              "title": "Decrease scale by 5%",
+              "key": "opt+cmd+,"
+            }
+          ]
+        },
+        {
+          "title": "Format text",
+          "shortcuts": [
+            {
+              "title": "Bold",
+              "key": "cmd+b"
+            },
+            {
+              "title": "Bold",
+              "key": "shift+cmd+b"
+            },
+            {
+              "title": "Italic",
+              "key": "shift+cmd+i"
+            },
+            {
+              "title": "Normal",
+              "key": "shift+cmd+y"
+            },
+            {
+              "title": "Underline",
+              "key": "shift+cmd+u"
+            },
+            {
+              "title": "Strikethrough",
+              "key": "ctrl+shift+cmd+/"
+            },
+            {
+              "title": "All caps",
+              "key": "shift+cmd+k"
+            },
+            {
+              "title": "Small caps",
+              "key": "opt+cmd+h"
+            },
+            {
+              "title": "Superscript",
+              "key": "shift+cmd+="
+            },
+            {
+              "title": "Subscript",
+              "key": "shift+opt+cmd+="
+            },
+            {
+              "title": "Normal horizontal scale",
+              "key": "shift+cmd+x"
+            },
+            {
+              "title": "Normal vertical scale",
+              "key": "shift+opt+cmd+x"
+            },
+            {
+              "title": "Increase point size",
+              "key": "shift+cmd+."
+            },
+            {
+              "title": "Decrease point size",
+              "key": "shift+cmd+,"
+            },
+            {
+              "title": "Increase point size five times",
+              "key": "shift+opt+cmd+."
+            },
+            {
+              "title": "Decrease point size five times",
+              "key": "shift+opt+cmd+,"
+            },
+            {
+              "title": "Decrease leading",
+              "key": "opt+up"
+            },
+            {
+              "title": "Increase leading",
+              "key": "opt+down"
+            },
+            {
+              "title": "Auto leading",
+              "key": "shift+opt+cmd+a"
+            },
+            {
+              "title": "Increase kerning or tracking",
+              "key": "opt+right"
+            },
+            {
+              "title": "Decrease kerning or tracking",
+              "key": "opt+left"
+            },
+            {
+              "title": "Reset kerning to 0",
+              "key": "opt+cmd+q"
+            },
+            {
+              "title": "Increase baseline shift",
+              "key": "shift+opt+up"
+            },
+            {
+              "title": "Decrease baseline shift",
+              "key": "shift+opt+down"
+            },
+            {
+              "title": "Align left",
+              "key": "shift+cmd+l"
+            },
+            {
+              "title": "Align center",
+              "key": "shift+cmd+c"
+            },
+            {
+              "title": "Align right",
+              "key": "shift+cmd+r"
+            },
+            {
+              "title": "Justify with last line left",
+              "key": "shift+cmd+j"
+            },
+            {
+              "title": "Justify all lines",
+              "key": "shift+cmd+f"
+            },
+            {
+              "title": "Insert right indent tab",
+              "key": "shift+tab"
+            },
+            {
+              "title": "Align to grid on or off",
+              "key": "shift+opt+cmd+g"
+            },
+            {
+              "title": "Auto-hyphenate on or off",
+              "key": "shift+opt+cmd+h"
+            },
+            {
+              "title": "Typographer's quotes on or off",
+              "key": "shift+opt+cmd+'"
+            },
+            {
+              "title": "Update missing font list",
+              "key": "shift+opt+cmd+/"
+            }
+          ]
+        },
+        {
+          "title": "Type dialogs and panels",
+          "shortcuts": [
+            {
+              "title": "Justification",
+              "key": "shift+opt+cmd+j"
+            },
+            {
+              "title": "Keep Options",
+              "key": "opt+cmd+k"
+            },
+            {
+              "title": "Paragraph Rules",
+              "key": "opt+cmd+j"
+            },
+            {
+              "title": "Drop Caps and Nested Styles",
+              "key": "opt+cmd+r"
+            },
+            {
+              "title": "Redefine character style",
+              "key": "shift+opt+cmd+c"
+            },
+            {
+              "title": "Redefine paragraph style",
+              "key": "shift+opt+cmd+r"
+            },
+            {
+              "title": "Character panel",
+              "key": "cmd+t"
+            },
+            {
+              "title": "Paragraph panel",
+              "key": "opt+cmd+t"
+            },
+            {
+              "title": "Paragraph Styles panel",
+              "key": "cmd+f11"
+            },
+            {
+              "title": "Character Styles panel",
+              "key": "shift+cmd+f11"
+            }
+          ]
+        },
+        {
+          "title": "Find and change",
+          "shortcuts": [
+            {
+              "title": "Insert selection into Find box",
+              "key": "cmd+f1"
+            },
+            {
+              "title": "Insert selection into Find box and find next",
+              "key": "shift+f1"
+            },
+            {
+              "title": "Insert selection into Change box",
+              "key": "cmd+f2"
+            },
+            {
+              "title": "Replace selection with Change To text",
+              "key": "cmd+f3"
+            },
+            {
+              "title": "Replace selection and find next",
+              "key": "shift+f3"
+            }
+          ]
+        },
+        {
+          "title": "Tables",
+          "shortcuts": [
+            {
+              "title": "Next cell",
+              "key": "tab"
+            },
+            {
+              "title": "Previous cell",
+              "key": "shift+tab"
+            },
+            {
+              "title": "First cell in column",
+              "key": "opt+pageup"
+            },
+            {
+              "title": "Last cell in column",
+              "key": "opt+pagedown"
+            },
+            {
+              "title": "First cell in row",
+              "key": "opt+home"
+            },
+            {
+              "title": "Last cell in row",
+              "key": "opt+end"
+            },
+            {
+              "title": "First row in frame",
+              "key": "pageup"
+            },
+            {
+              "title": "Last row in frame",
+              "key": "pagedown"
+            }
+          ]
+        },
+        {
+          "title": "Thesaurus",
+          "shortcuts": [
+            {
+              "title": "Load word",
+              "key": "shift+cmd+5"
+            },
+            {
+              "title": "Look up word",
+              "key": "shift+cmd+6"
+            },
+            {
+              "title": "Change word",
+              "key": "shift+cmd+7"
+            }
+          ]
+        },
+        {
+          "title": "Documents and copyfit",
+          "shortcuts": [
+            {
+              "title": "New document with default options",
+              "key": "opt+cmd+n"
+            },
+            {
+              "title": "Close document",
+              "key": "shift+cmd+w"
+            },
+            {
+              "title": "Close all documents",
+              "key": "shift+opt+cmd+w"
+            },
+            {
+              "title": "Save all documents",
+              "key": "shift+opt+cmd+s"
+            },
+            {
+              "title": "Expand all stories",
+              "key": "opt+cmd+z"
+            },
+            {
+              "title": "Collapse all stories",
+              "key": "shift+opt+cmd+z"
+            },
+            {
+              "title": "Links panel",
+              "key": "shift+cmd+d"
+            },
+            {
+              "title": "Go to last-used field in panel",
+              "key": "opt+cmd+`"
+            },
+            {
+              "title": "Force redraw",
+              "key": "shift+f5"
+            },
+            {
+              "title": "Switch measurement units",
+              "key": "shift+opt+cmd+u"
+            },
+            {
+              "title": "Update whole story info",
+              "key": "shift+opt+cmd+4"
+            },
+            {
+              "title": "Update selection info",
+              "key": "shift+opt+cmd+5"
+            },
+            {
+              "title": "Update beginning to cursor info",
+              "key": "shift+opt+cmd+6"
+            },
+            {
+              "title": "Update cursor to end info",
+              "key": "shift+opt+cmd+7"
+            },
+            {
+              "title": "Update copyfit progress info",
+              "key": "shift+opt+cmd+8"
+            },
+            {
+              "title": "New text macro",
+              "key": "opt+cmd+f8"
+            },
+            {
+              "title": "Edit text macro",
+              "key": "shift+opt+cmd+f8"
+            },
+            {
+              "title": "Insert macro text",
+              "key": "shift+opt+f8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Default (Windows)",
+      "platforms": [
+        "windows"
+      ],
+      "sections": [
+        {
+          "title": "Tools",
+          "shortcuts": [
+            {
+              "title": "Switch between Type and Note tools",
+              "key": "shift+esc"
+            },
+            {
+              "title": "Position tool while editing text",
+              "key": "esc"
+            }
+          ]
+        },
+        {
+          "title": "Navigate documents",
+          "shortcuts": [
+            {
+              "title": "First page",
+              "key": "ctrl+shift+pageup"
+            },
+            {
+              "title": "Last page",
+              "key": "ctrl+shift+pagedown"
+            },
+            {
+              "title": "Previous page",
+              "key": "shift+pageup"
+            },
+            {
+              "title": "Next page",
+              "key": "shift+pagedown"
+            },
+            {
+              "title": "First spread",
+              "key": "shift+alt+pageup"
+            },
+            {
+              "title": "Last spread",
+              "key": "shift+alt+pagedown"
+            },
+            {
+              "title": "Previous spread",
+              "key": "ctrl+alt+pageup"
+            },
+            {
+              "title": "Next spread",
+              "key": "ctrl+alt+pagedown"
+            },
+            {
+              "title": "One word right",
+              "key": "ctrl+right"
+            },
+            {
+              "title": "One word left",
+              "key": "ctrl+left"
+            },
+            {
+              "title": "Sentence forward",
+              "key": "ctrl+]"
+            },
+            {
+              "title": "Sentence backward",
+              "key": "ctrl+["
+            },
+            {
+              "title": "Beginning of line",
+              "key": "home"
+            },
+            {
+              "title": "End of line",
+              "key": "end"
+            },
+            {
+              "title": "Previous paragraph",
+              "key": "ctrl+up"
+            },
+            {
+              "title": "Next paragraph",
+              "key": "ctrl+down"
+            },
+            {
+              "title": "Next story",
+              "key": "ctrl+alt+]"
+            },
+            {
+              "title": "Previous story",
+              "key": "ctrl+alt+["
+            },
+            {
+              "title": "Beginning of story",
+              "key": "ctrl+home"
+            },
+            {
+              "title": "End of story",
+              "key": "ctrl+end"
+            },
+            {
+              "title": "Next window",
+              "key": "ctrl+f6"
+            },
+            {
+              "title": "Previous window",
+              "key": "ctrl+shift+f6"
+            },
+            {
+              "title": "Scroll up one screen",
+              "key": "pageup"
+            },
+            {
+              "title": "Scroll down one screen",
+              "key": "pagedown"
+            },
+            {
+              "title": "Switch between current and previous views",
+              "key": "ctrl+alt+2"
+            },
+            {
+              "title": "Fit selection in window",
+              "key": "ctrl+alt+="
+            },
+            {
+              "title": "Zoom to 50%",
+              "key": "ctrl+5"
+            },
+            {
+              "title": "Zoom to 200%",
+              "key": "ctrl+2"
+            },
+            {
+              "title": "Zoom to 400%",
+              "key": "ctrl+4"
+            },
+            {
+              "title": "Go to view percent field",
+              "key": "ctrl+alt+5"
+            }
+          ]
+        },
+        {
+          "title": "Select and delete text",
+          "shortcuts": [
+            {
+              "title": "Select one word right",
+              "key": "ctrl+shift+right"
+            },
+            {
+              "title": "Select one word left",
+              "key": "ctrl+shift+left"
+            },
+            {
+              "title": "Select to beginning of line",
+              "key": "shift+home"
+            },
+            {
+              "title": "Select to end of line",
+              "key": "shift+end"
+            },
+            {
+              "title": "Select current paragraph",
+              "key": "ctrl+shift+p"
+            },
+            {
+              "title": "Select sentence forward",
+              "key": "ctrl+shift+alt+right"
+            },
+            {
+              "title": "Select sentence backward",
+              "key": "ctrl+shift+alt+left"
+            },
+            {
+              "title": "Select paragraph before",
+              "key": "ctrl+shift+up"
+            },
+            {
+              "title": "Select paragraph after",
+              "key": "ctrl+shift+down"
+            },
+            {
+              "title": "Select to beginning of story",
+              "key": "ctrl+shift+home"
+            },
+            {
+              "title": "Select to end of story",
+              "key": "ctrl+shift+end"
+            },
+            {
+              "title": "Delete word before insertion point",
+              "key": "ctrl+backspace"
+            },
+            {
+              "title": "Delete current sentence",
+              "key": "ctrl+shift+backspace"
+            },
+            {
+              "title": "Recompose all stories",
+              "key": "ctrl+alt+/"
+            }
+          ]
+        },
+        {
+          "title": "Graphics",
+          "shortcuts": [
+            {
+              "title": "Increase scale by 1%",
+              "key": "ctrl+."
+            },
+            {
+              "title": "Decrease scale by 1%",
+              "key": "ctrl+,"
+            },
+            {
+              "title": "Increase scale by 5%",
+              "key": "ctrl+alt+."
+            },
+            {
+              "title": "Decrease scale by 5%",
+              "key": "ctrl+alt+,"
+            }
+          ]
+        },
+        {
+          "title": "Format text",
+          "shortcuts": [
+            {
+              "title": "Bold",
+              "key": "ctrl+b"
+            },
+            {
+              "title": "Bold",
+              "key": "ctrl+shift+b"
+            },
+            {
+              "title": "Italic",
+              "key": "ctrl+shift+i"
+            },
+            {
+              "title": "Normal",
+              "key": "ctrl+shift+y"
+            },
+            {
+              "title": "Underline",
+              "key": "ctrl+shift+u"
+            },
+            {
+              "title": "Strikethrough",
+              "key": "ctrl+shift+/"
+            },
+            {
+              "title": "All caps",
+              "key": "ctrl+shift+k"
+            },
+            {
+              "title": "Small caps",
+              "key": "ctrl+alt+l"
+            },
+            {
+              "title": "Superscript",
+              "key": "ctrl+shift+="
+            },
+            {
+              "title": "Subscript",
+              "key": "ctrl+shift+alt+="
+            },
+            {
+              "title": "Normal horizontal scale",
+              "key": "ctrl+shift+x"
+            },
+            {
+              "title": "Normal vertical scale",
+              "key": "ctrl+shift+alt+x"
+            },
+            {
+              "title": "Increase point size",
+              "key": "ctrl+shift+."
+            },
+            {
+              "title": "Decrease point size",
+              "key": "ctrl+shift+,"
+            },
+            {
+              "title": "Increase point size five times",
+              "key": "ctrl+shift+alt+."
+            },
+            {
+              "title": "Decrease point size five times",
+              "key": "ctrl+shift+alt+,"
+            },
+            {
+              "title": "Decrease leading",
+              "key": "alt+up"
+            },
+            {
+              "title": "Increase leading",
+              "key": "alt+down"
+            },
+            {
+              "title": "Auto leading",
+              "key": "ctrl+shift+alt+a"
+            },
+            {
+              "title": "Increase kerning or tracking",
+              "key": "alt+right"
+            },
+            {
+              "title": "Decrease kerning or tracking",
+              "key": "alt+left"
+            },
+            {
+              "title": "Reset kerning to 0",
+              "key": "ctrl+alt+q"
+            },
+            {
+              "title": "Increase baseline shift",
+              "key": "shift+alt+up"
+            },
+            {
+              "title": "Decrease baseline shift",
+              "key": "shift+alt+down"
+            },
+            {
+              "title": "Align left",
+              "key": "ctrl+shift+l"
+            },
+            {
+              "title": "Align center",
+              "key": "ctrl+shift+c"
+            },
+            {
+              "title": "Align right",
+              "key": "ctrl+shift+r"
+            },
+            {
+              "title": "Justify with last line left",
+              "key": "ctrl+shift+j"
+            },
+            {
+              "title": "Justify all lines",
+              "key": "ctrl+shift+f"
+            },
+            {
+              "title": "Insert right indent tab",
+              "key": "shift+tab"
+            },
+            {
+              "title": "Align to grid on or off",
+              "key": "ctrl+shift+alt+g"
+            },
+            {
+              "title": "Auto-hyphenate on or off",
+              "key": "ctrl+shift+alt+h"
+            },
+            {
+              "title": "Typographer's quotes on or off",
+              "key": "ctrl+shift+alt+'"
+            },
+            {
+              "title": "Update missing font list",
+              "key": "ctrl+shift+alt+/"
+            }
+          ]
+        },
+        {
+          "title": "Type dialogs and panels",
+          "shortcuts": [
+            {
+              "title": "Justification",
+              "key": "ctrl+shift+alt+j"
+            },
+            {
+              "title": "Keep Options",
+              "key": "ctrl+alt+k"
+            },
+            {
+              "title": "Paragraph Rules",
+              "key": "ctrl+alt+j"
+            },
+            {
+              "title": "Drop Caps and Nested Styles",
+              "key": "ctrl+alt+r"
+            },
+            {
+              "title": "Redefine character style",
+              "key": "ctrl+shift+alt+c"
+            },
+            {
+              "title": "Redefine paragraph style",
+              "key": "ctrl+shift+alt+r"
+            },
+            {
+              "title": "Character panel",
+              "key": "ctrl+t"
+            },
+            {
+              "title": "Paragraph panel",
+              "key": "ctrl+alt+t"
+            },
+            {
+              "title": "Paragraph Styles panel",
+              "key": "f11"
+            },
+            {
+              "title": "Character Styles panel",
+              "key": "shift+f11"
+            }
+          ]
+        },
+        {
+          "title": "Find and change",
+          "shortcuts": [
+            {
+              "title": "Insert selection into Find box",
+              "key": "ctrl+f1"
+            },
+            {
+              "title": "Insert selection into Find box and find next",
+              "key": "shift+f1"
+            },
+            {
+              "title": "Insert selection into Change box",
+              "key": "ctrl+f2"
+            },
+            {
+              "title": "Replace selection with Change To text",
+              "key": "ctrl+f3"
+            },
+            {
+              "title": "Replace selection and find next",
+              "key": "shift+f3"
+            }
+          ]
+        },
+        {
+          "title": "Tables",
+          "shortcuts": [
+            {
+              "title": "Next cell",
+              "key": "tab"
+            },
+            {
+              "title": "Previous cell",
+              "key": "shift+tab"
+            },
+            {
+              "title": "First cell in column",
+              "key": "alt+pageup"
+            },
+            {
+              "title": "Last cell in column",
+              "key": "alt+pagedown"
+            },
+            {
+              "title": "First cell in row",
+              "key": "alt+home"
+            },
+            {
+              "title": "Last cell in row",
+              "key": "alt+end"
+            },
+            {
+              "title": "First row in frame",
+              "key": "pageup"
+            },
+            {
+              "title": "Last row in frame",
+              "key": "pagedown"
+            }
+          ]
+        },
+        {
+          "title": "Thesaurus",
+          "shortcuts": [
+            {
+              "title": "Load word",
+              "key": "ctrl+shift+5"
+            },
+            {
+              "title": "Look up word",
+              "key": "ctrl+shift+6"
+            },
+            {
+              "title": "Change word",
+              "key": "ctrl+shift+7"
+            }
+          ]
+        },
+        {
+          "title": "Documents and copyfit",
+          "shortcuts": [
+            {
+              "title": "New document with default options",
+              "key": "ctrl+alt+n"
+            },
+            {
+              "title": "Close document",
+              "key": "ctrl+shift+w"
+            },
+            {
+              "title": "Close all documents",
+              "key": "ctrl+shift+alt+w"
+            },
+            {
+              "title": "Save all documents",
+              "key": "ctrl+shift+alt+s"
+            },
+            {
+              "title": "Expand all stories",
+              "key": "ctrl+alt+z"
+            },
+            {
+              "title": "Collapse all stories",
+              "key": "ctrl+shift+alt+z"
+            },
+            {
+              "title": "Links panel",
+              "key": "ctrl+shift+d"
+            },
+            {
+              "title": "Go to last-used field in panel",
+              "key": "ctrl+alt+`"
+            },
+            {
+              "title": "Force redraw",
+              "key": "shift+f5"
+            },
+            {
+              "title": "Switch measurement units",
+              "key": "ctrl+shift+alt+u"
+            },
+            {
+              "title": "Update whole story info",
+              "key": "ctrl+shift+alt+4"
+            },
+            {
+              "title": "Update selection info",
+              "key": "ctrl+shift+alt+5"
+            },
+            {
+              "title": "Update beginning to cursor info",
+              "key": "ctrl+shift+alt+6"
+            },
+            {
+              "title": "Update cursor to end info",
+              "key": "ctrl+shift+alt+7"
+            },
+            {
+              "title": "Update copyfit progress info",
+              "key": "ctrl+shift+alt+8"
+            },
+            {
+              "title": "New text macro",
+              "key": "ctrl+alt+f8"
+            },
+            {
+              "title": "Edit text macro",
+              "key": "ctrl+shift+alt+f8"
+            },
+            {
+              "title": "Insert macro text",
+              "key": "shift+alt+f8"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

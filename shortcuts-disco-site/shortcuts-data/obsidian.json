@@ -1,8 +1,9 @@
 {
   "$schema": "schema/shortcut.schema.json",
-  "name": "Obsidian",
   "bundleId": "md.obsidian",
+  "name": "Obsidian",
   "slug": "obsidian",
+  "source": "https://obsidian.md/help/editing-shortcuts",
   "icon": "icons/obsidian.png",
   "keymaps": [
     {
@@ -123,6 +124,261 @@
             {
               "title": "Open settings",
               "key": "cmd+,"
+            }
+          ]
+        },
+        {
+          "title": "Editing",
+          "shortcuts": [
+            {
+              "title": "Paste without formatting",
+              "key": "shift+cmd+v"
+            },
+            {
+              "title": "Undo",
+              "key": "cmd+z"
+            },
+            {
+              "title": "Redo",
+              "key": "shift+cmd+z"
+            },
+            {
+              "title": "Delete previous word",
+              "key": "opt+backspace"
+            },
+            {
+              "title": "Delete next word",
+              "key": "opt+delete"
+            },
+            {
+              "title": "Delete current line",
+              "key": "shift+cmd+k"
+            },
+            {
+              "title": "Delete to start of line",
+              "key": "cmd+backspace"
+            },
+            {
+              "title": "Delete to end of line",
+              "key": "cmd+delete"
+            }
+          ]
+        },
+        {
+          "title": "Text navigation",
+          "shortcuts": [
+            {
+              "title": "Move to start of previous word",
+              "key": "opt+left"
+            },
+            {
+              "title": "Move to end of next word",
+              "key": "opt+right"
+            },
+            {
+              "title": "Move to start of line",
+              "key": "cmd+left"
+            },
+            {
+              "title": "Move to end of line",
+              "key": "cmd+right"
+            },
+            {
+              "title": "Move to start of note",
+              "key": "cmd+up"
+            },
+            {
+              "title": "Move to end of note",
+              "key": "cmd+down"
+            },
+            {
+              "title": "Move up one page",
+              "key": "pageup"
+            },
+            {
+              "title": "Move down one page",
+              "key": "pagedown"
+            }
+          ]
+        },
+        {
+          "title": "Text selection",
+          "shortcuts": [
+            {
+              "title": "Simplify selection",
+              "key": "esc"
+            },
+            {
+              "title": "Select all",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Extend selection to previous word",
+              "key": "shift+opt+left"
+            },
+            {
+              "title": "Extend selection to next word",
+              "key": "shift+opt+right"
+            },
+            {
+              "title": "Extend selection to start of line",
+              "key": "shift+cmd+left"
+            },
+            {
+              "title": "Extend selection to end of line",
+              "key": "shift+cmd+right"
+            },
+            {
+              "title": "Extend selection to start of note",
+              "key": "shift+cmd+up"
+            },
+            {
+              "title": "Extend selection to end of note",
+              "key": "shift+cmd+down"
+            },
+            {
+              "title": "Extend selection one page up",
+              "key": "ctrl+shift+up"
+            },
+            {
+              "title": "Extend selection one page down",
+              "key": "ctrl+shift+down"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Windows and Linux",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "sections": [
+        {
+          "title": "Editing",
+          "shortcuts": [
+            {
+              "title": "Cut",
+              "key": "ctrl+x"
+            },
+            {
+              "title": "Copy",
+              "key": "ctrl+c"
+            },
+            {
+              "title": "Paste",
+              "key": "ctrl+v"
+            },
+            {
+              "title": "Paste without formatting",
+              "key": "ctrl+shift+v"
+            },
+            {
+              "title": "Undo",
+              "key": "ctrl+z"
+            },
+            {
+              "title": "Redo",
+              "key": "ctrl+shift+z"
+            },
+            {
+              "title": "Redo",
+              "key": "ctrl+y"
+            },
+            {
+              "title": "Delete previous word",
+              "key": "ctrl+backspace"
+            },
+            {
+              "title": "Delete next word",
+              "key": "ctrl+delete"
+            },
+            {
+              "title": "Delete current line",
+              "key": "ctrl+shift+k"
+            }
+          ]
+        },
+        {
+          "title": "Text navigation",
+          "shortcuts": [
+            {
+              "title": "Move to start of previous word",
+              "key": "ctrl+left"
+            },
+            {
+              "title": "Move to end of next word",
+              "key": "ctrl+right"
+            },
+            {
+              "title": "Move to start of line",
+              "key": "home"
+            },
+            {
+              "title": "Move to end of line",
+              "key": "end"
+            },
+            {
+              "title": "Move to start of note",
+              "key": "ctrl+home"
+            },
+            {
+              "title": "Move to end of note",
+              "key": "ctrl+end"
+            },
+            {
+              "title": "Move up one page",
+              "key": "pageup"
+            },
+            {
+              "title": "Move down one page",
+              "key": "pagedown"
+            }
+          ]
+        },
+        {
+          "title": "Text selection",
+          "shortcuts": [
+            {
+              "title": "Simplify selection",
+              "key": "esc"
+            },
+            {
+              "title": "Select all",
+              "key": "ctrl+a"
+            },
+            {
+              "title": "Extend selection to previous word",
+              "key": "ctrl+shift+left"
+            },
+            {
+              "title": "Extend selection to next word",
+              "key": "ctrl+shift+right"
+            },
+            {
+              "title": "Extend selection to start of line",
+              "key": "shift+home"
+            },
+            {
+              "title": "Extend selection to end of line",
+              "key": "shift+end"
+            },
+            {
+              "title": "Extend selection to start of note",
+              "key": "ctrl+shift+home"
+            },
+            {
+              "title": "Extend selection to end of note",
+              "key": "ctrl+shift+end"
+            },
+            {
+              "title": "Extend selection one page up",
+              "key": "shift+pageup"
+            },
+            {
+              "title": "Extend selection one page down",
+              "key": "shift+pagedown"
             }
           ]
         }

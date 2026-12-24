@@ -1,0 +1,271 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.apple.Music",
+  "name": "Apple Music",
+  "slug": "apple-music",
+  "source": "https://support.apple.com/guide/music/keyboard-shortcuts-mus1019/mac",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "Playback",
+          "shortcuts": [
+            {
+              "title": "Play or pause",
+              "key": "space"
+            },
+            {
+              "title": "Play selected song from beginning",
+              "key": "enter"
+            },
+            {
+              "title": "Move forward within song",
+              "key": "opt+cmd+right"
+            },
+            {
+              "title": "Move backward within song",
+              "key": "opt+cmd+left"
+            },
+            {
+              "title": "Stop playing",
+              "key": "cmd+."
+            },
+            {
+              "title": "Next song",
+              "key": "right"
+            },
+            {
+              "title": "Previous song",
+              "key": "left"
+            },
+            {
+              "title": "Play next album",
+              "key": "opt+right"
+            },
+            {
+              "title": "Play previous album",
+              "key": "opt+left"
+            },
+            {
+              "title": "Show currently playing song",
+              "key": "cmd+l"
+            },
+            {
+              "title": "Show queue",
+              "key": "opt+cmd+u"
+            },
+            {
+              "title": "Increase volume",
+              "key": "cmd+up"
+            },
+            {
+              "title": "Decrease volume",
+              "key": "cmd+down"
+            },
+            {
+              "title": "Open equalizer",
+              "key": "opt+cmd+e"
+            },
+            {
+              "title": "Next chapter",
+              "key": "shift+cmd+right"
+            },
+            {
+              "title": "Previous chapter",
+              "key": "shift+cmd+left"
+            },
+            {
+              "title": "Stream audio file from URL",
+              "key": "cmd+u"
+            }
+          ]
+        },
+        {
+          "title": "Playlists",
+          "shortcuts": [
+            {
+              "title": "New playlist",
+              "key": "cmd+n"
+            },
+            {
+              "title": "New playlist from selection",
+              "key": "shift+cmd+n"
+            },
+            {
+              "title": "New Smart Playlist",
+              "key": "opt+cmd+n"
+            },
+            {
+              "title": "Start Genius Shuffle",
+              "key": "opt+space"
+            },
+            {
+              "title": "Refresh Genius Playlist",
+              "key": "cmd+r"
+            },
+            {
+              "title": "Delete selected song",
+              "key": "backspace"
+            },
+            {
+              "title": "Delete selected song without confirming",
+              "key": "cmd+backspace"
+            },
+            {
+              "title": "Delete song from library and playlists",
+              "key": "opt+backspace"
+            }
+          ]
+        },
+        {
+          "title": "Library",
+          "shortcuts": [
+            {
+              "title": "Import file",
+              "key": "cmd+o"
+            },
+            {
+              "title": "Show song file in Finder",
+              "key": "shift+cmd+r"
+            },
+            {
+              "title": "Search",
+              "key": "cmd+f"
+            },
+            {
+              "title": "Select all songs",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Deselect all songs",
+              "key": "shift+cmd+a"
+            },
+            {
+              "title": "Show or hide column browser",
+              "key": "cmd+b"
+            },
+            {
+              "title": "Undo",
+              "key": "cmd+z"
+            },
+            {
+              "title": "Cut",
+              "key": "cmd+x"
+            },
+            {
+              "title": "Copy",
+              "key": "cmd+c"
+            },
+            {
+              "title": "Paste",
+              "key": "cmd+v"
+            }
+          ]
+        },
+        {
+          "title": "View",
+          "shortcuts": [
+            {
+              "title": "Open or close MiniPlayer",
+              "key": "opt+cmd+m"
+            },
+            {
+              "title": "Open or close MiniPlayer",
+              "key": "shift+cmd+m"
+            },
+            {
+              "title": "Open or close Full Screen Player",
+              "key": "shift+cmd+f"
+            },
+            {
+              "title": "Show or hide status bar",
+              "key": "cmd+/"
+            },
+            {
+              "title": "Open song info",
+              "key": "cmd+i"
+            },
+            {
+              "title": "Show previous song in info window",
+              "key": "cmd+["
+            },
+            {
+              "title": "Show next song in info window",
+              "key": "cmd+]"
+            },
+            {
+              "title": "Open View Options",
+              "key": "cmd+j"
+            },
+            {
+              "title": "Turn visualizer on or off",
+              "key": "cmd+t"
+            },
+            {
+              "title": "Refresh Apple Music or iTunes Store",
+              "key": "cmd+r"
+            },
+            {
+              "title": "Open Music window",
+              "key": "cmd+0"
+            },
+            {
+              "title": "Close window",
+              "key": "cmd+w"
+            },
+            {
+              "title": "Minimize window",
+              "key": "cmd+m"
+            },
+            {
+              "title": "Hide Music",
+              "key": "cmd+h"
+            },
+            {
+              "title": "Hide other apps",
+              "key": "opt+cmd+h"
+            }
+          ]
+        },
+        {
+          "title": "iTunes Store",
+          "shortcuts": [
+            {
+              "title": "Next page",
+              "key": "cmd+]"
+            },
+            {
+              "title": "Previous page",
+              "key": "cmd+["
+            }
+          ]
+        },
+        {
+          "title": "General",
+          "shortcuts": [
+            {
+              "title": "Open settings",
+              "key": "cmd+,"
+            },
+            {
+              "title": "Eject CD",
+              "key": "cmd+e"
+            },
+            {
+              "title": "Open Help menu",
+              "key": "shift+cmd+/"
+            },
+            {
+              "title": "Quit Music",
+              "key": "cmd+q"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

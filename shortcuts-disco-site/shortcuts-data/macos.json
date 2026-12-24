@@ -2,6 +2,7 @@
   "$schema": "schema/shortcut.schema.json",
   "name": "MacOS",
   "slug": "macos",
+  "source": "https://support.apple.com/en-us/102650",
   "icon": "icons/macos.png",
   "keymaps": [
     {
@@ -20,6 +21,82 @@
             {
               "title": "Lock screen",
               "key": "ctrl+cmd+q"
+            },
+            {
+              "title": "Show or hide Spotlight",
+              "key": "cmd+space"
+            },
+            {
+              "title": "Show Spotlight search window",
+              "key": "opt+cmd+space"
+            },
+            {
+              "title": "Show Character Viewer",
+              "key": "ctrl+cmd+space"
+            },
+            {
+              "title": "Open settings for current app",
+              "key": "cmd+,"
+            },
+            {
+              "title": "Quit app",
+              "key": "cmd+q"
+            },
+            {
+              "title": "Hide app",
+              "key": "cmd+h"
+            },
+            {
+              "title": "Hide other apps",
+              "key": "opt+cmd+h"
+            },
+            {
+              "title": "Log out",
+              "key": "shift+cmd+q"
+            },
+            {
+              "title": "Log out immediately",
+              "key": "shift+opt+cmd+q"
+            },
+            {
+              "title": "Show or hide Dock",
+              "key": "opt+cmd+d"
+            },
+            {
+              "title": "Open Help menu",
+              "key": "shift+cmd+/"
+            },
+            {
+              "title": "Look up selected word",
+              "key": "ctrl+cmd+d"
+            },
+            {
+              "title": "Select previous input source",
+              "key": "ctrl+space"
+            },
+            {
+              "title": "Select next input source",
+              "key": "ctrl+opt+space"
+            },
+            {
+              "title": "Create Quick Note",
+              "comment": "Fn+q"
+            },
+            {
+              "title": "Start or stop dictation",
+              "comment": "Fn+d"
+            },
+            {
+              "title": "Show or hide Control Center",
+              "comment": "Fn+c"
+            },
+            {
+              "title": "Show or hide Notification Center",
+              "comment": "Fn+n"
+            },
+            {
+              "title": "Show desktop",
+              "comment": "Fn+h"
             }
           ]
         },
@@ -29,6 +106,294 @@
             {
               "title": "Toggle Full Screen",
               "key": "ctrl+cmd+f"
+            },
+            {
+              "title": "Switch to next app",
+              "key": "cmd+tab"
+            },
+            {
+              "title": "Switch between windows of current app",
+              "key": "cmd+`"
+            },
+            {
+              "title": "Minimize window",
+              "key": "cmd+m"
+            },
+            {
+              "title": "Minimize all windows of app",
+              "key": "opt+cmd+m"
+            },
+            {
+              "title": "Close window",
+              "key": "cmd+w"
+            },
+            {
+              "title": "Close all windows of app",
+              "key": "opt+cmd+w"
+            },
+            {
+              "title": "Open Mission Control",
+              "key": "ctrl+up"
+            },
+            {
+              "title": "Show all windows of front app",
+              "key": "ctrl+down"
+            }
+          ]
+        },
+        {
+          "title": "Screenshots",
+          "shortcuts": [
+            {
+              "title": "Capture entire screen",
+              "key": "shift+cmd+3"
+            },
+            {
+              "title": "Capture selected area",
+              "key": "shift+cmd+4"
+            },
+            {
+              "title": "Open screenshot and recording tools",
+              "key": "shift+cmd+5"
+            }
+          ]
+        },
+        {
+          "title": "Editing",
+          "shortcuts": [
+            {
+              "title": "Cut",
+              "key": "cmd+x"
+            },
+            {
+              "title": "Copy",
+              "key": "cmd+c"
+            },
+            {
+              "title": "Paste",
+              "key": "cmd+v"
+            },
+            {
+              "title": "Paste and match style",
+              "key": "shift+opt+cmd+v"
+            },
+            {
+              "title": "Undo",
+              "key": "cmd+z"
+            },
+            {
+              "title": "Redo",
+              "key": "shift+cmd+z"
+            },
+            {
+              "title": "Select all",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Find",
+              "key": "cmd+f"
+            },
+            {
+              "title": "Find next",
+              "key": "cmd+g"
+            },
+            {
+              "title": "Find previous",
+              "key": "shift+cmd+g"
+            },
+            {
+              "title": "Open",
+              "key": "cmd+o"
+            },
+            {
+              "title": "Save",
+              "key": "cmd+s"
+            },
+            {
+              "title": "Save as or duplicate",
+              "key": "shift+cmd+s"
+            },
+            {
+              "title": "Print",
+              "key": "cmd+p"
+            },
+            {
+              "title": "Bold",
+              "key": "cmd+b"
+            },
+            {
+              "title": "Italic",
+              "key": "cmd+i"
+            },
+            {
+              "title": "Underline",
+              "key": "cmd+u"
+            },
+            {
+              "title": "Add link",
+              "key": "cmd+k"
+            },
+            {
+              "title": "Show or hide Fonts window",
+              "key": "cmd+t"
+            },
+            {
+              "title": "Show Spelling and Grammar window",
+              "key": "shift+cmd+;"
+            },
+            {
+              "title": "Find misspelled words",
+              "key": "cmd+;"
+            }
+          ]
+        },
+        {
+          "title": "Text navigation",
+          "shortcuts": [
+            {
+              "title": "Move to beginning of document",
+              "key": "cmd+up"
+            },
+            {
+              "title": "Move to end of document",
+              "key": "cmd+down"
+            },
+            {
+              "title": "Move to beginning of line",
+              "key": "cmd+left"
+            },
+            {
+              "title": "Move to end of line",
+              "key": "cmd+right"
+            },
+            {
+              "title": "Move to previous word",
+              "key": "opt+left"
+            },
+            {
+              "title": "Move to next word",
+              "key": "opt+right"
+            },
+            {
+              "title": "Move to beginning of paragraph",
+              "key": "ctrl+a"
+            },
+            {
+              "title": "Move to end of paragraph",
+              "key": "ctrl+e"
+            },
+            {
+              "title": "Select to beginning of document",
+              "key": "shift+cmd+up"
+            },
+            {
+              "title": "Select to end of document",
+              "key": "shift+cmd+down"
+            },
+            {
+              "title": "Select to beginning of line",
+              "key": "shift+cmd+left"
+            },
+            {
+              "title": "Select to end of line",
+              "key": "shift+cmd+right"
+            },
+            {
+              "title": "Select to beginning of word",
+              "key": "shift+opt+left"
+            },
+            {
+              "title": "Select to end of word",
+              "key": "shift+opt+right"
+            },
+            {
+              "title": "Select to beginning of paragraph",
+              "key": "shift+opt+up"
+            },
+            {
+              "title": "Select to end of paragraph",
+              "key": "shift+opt+down"
+            },
+            {
+              "title": "Delete word to the left",
+              "key": "opt+backspace"
+            },
+            {
+              "title": "Delete character to the left",
+              "key": "ctrl+h"
+            },
+            {
+              "title": "Delete character to the right",
+              "key": "ctrl+d"
+            },
+            {
+              "title": "Forward delete",
+              "key": "delete"
+            },
+            {
+              "title": "Delete to end of paragraph",
+              "key": "ctrl+k"
+            },
+            {
+              "title": "Center cursor in visible area",
+              "key": "ctrl+l"
+            },
+            {
+              "title": "Insert new line after insertion point",
+              "key": "ctrl+o"
+            },
+            {
+              "title": "Swap characters around insertion point",
+              "key": "ctrl+t"
+            }
+          ]
+        },
+        {
+          "title": "Accessibility",
+          "shortcuts": [
+            {
+              "title": "Invert colors",
+              "key": "ctrl+opt+cmd+8"
+            },
+            {
+              "title": "Reduce contrast",
+              "key": "ctrl+opt+cmd+,"
+            },
+            {
+              "title": "Increase contrast",
+              "key": "ctrl+opt+cmd+."
+            },
+            {
+              "title": "Move focus to menu bar",
+              "key": "ctrl+f2"
+            },
+            {
+              "title": "Move focus to Dock",
+              "key": "ctrl+f3"
+            },
+            {
+              "title": "Move focus to active or next window",
+              "key": "ctrl+f4"
+            },
+            {
+              "title": "Move focus to window toolbar",
+              "key": "ctrl+f5"
+            },
+            {
+              "title": "Move focus to floating window",
+              "key": "ctrl+f6"
+            },
+            {
+              "title": "Change how Tab moves focus",
+              "key": "ctrl+f7"
+            },
+            {
+              "title": "Move focus to status menu",
+              "key": "ctrl+f8"
+            },
+            {
+              "title": "Show Accessibility Shortcuts panel",
+              "key": "opt+cmd+f5"
             }
           ]
         }

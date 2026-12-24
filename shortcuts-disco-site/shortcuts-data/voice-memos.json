@@ -1,0 +1,111 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.apple.VoiceMemos",
+  "name": "Voice Memos",
+  "slug": "voice-memos",
+  "source": "https://support.apple.com/guide/voice-memos/keyboard-shortcuts-vm5b49792b0d/mac",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "Recordings",
+          "shortcuts": [
+            {
+              "title": "New recording",
+              "key": "cmd+n"
+            },
+            {
+              "title": "Play or pause",
+              "key": "space"
+            },
+            {
+              "title": "Jump back 15 seconds",
+              "key": "cmd+left"
+            },
+            {
+              "title": "Jump forward 15 seconds",
+              "key": "cmd+right"
+            },
+            {
+              "title": "Duplicate recording",
+              "key": "cmd+d"
+            },
+            {
+              "title": "Enhance recording",
+              "key": "shift+cmd+e"
+            },
+            {
+              "title": "Skip silence",
+              "key": "shift+cmd+x"
+            },
+            {
+              "title": "Trim recording",
+              "key": "cmd+t"
+            },
+            {
+              "title": "Save recording",
+              "key": "cmd+s"
+            },
+            {
+              "title": "Delete recording",
+              "key": "backspace"
+            },
+            {
+              "title": "Undo",
+              "key": "cmd+z"
+            },
+            {
+              "title": "Redo",
+              "key": "shift+cmd+z"
+            }
+          ]
+        },
+        {
+          "title": "Window",
+          "shortcuts": [
+            {
+              "title": "Open settings",
+              "key": "cmd+,"
+            },
+            {
+              "title": "Show or hide sidebar",
+              "key": "ctrl+cmd+s"
+            },
+            {
+              "title": "Enter full screen",
+              "key": "ctrl+cmd+f"
+            },
+            {
+              "title": "Exit full screen",
+              "key": "esc"
+            },
+            {
+              "title": "Minimize window",
+              "key": "cmd+m"
+            },
+            {
+              "title": "Hide Voice Memos",
+              "key": "cmd+h"
+            },
+            {
+              "title": "Hide other apps",
+              "key": "opt+cmd+h"
+            },
+            {
+              "title": "Quit Voice Memos",
+              "key": "cmd+q"
+            },
+            {
+              "title": "Quit Voice Memos",
+              "key": "cmd+w"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

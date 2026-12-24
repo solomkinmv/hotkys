@@ -1,0 +1,281 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.apple.Photos",
+  "name": "Apple Photos",
+  "slug": "apple-photos",
+  "source": "https://support.apple.com/guide/photos/keyboard-shortcuts-and-gestures-pht9b4411b24/mac",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "View photos",
+          "shortcuts": [
+            {
+              "title": "Show Years",
+              "key": "cmd+1"
+            },
+            {
+              "title": "Show Months",
+              "key": "cmd+2"
+            },
+            {
+              "title": "Show All Photos",
+              "key": "cmd+3"
+            },
+            {
+              "title": "Open or close a photo",
+              "key": "space"
+            },
+            {
+              "title": "Close a photo",
+              "key": "esc"
+            },
+            {
+              "title": "Go to previous photo",
+              "key": "left"
+            },
+            {
+              "title": "Go to next photo",
+              "key": "right"
+            },
+            {
+              "title": "Leave photo, project, or album",
+              "key": "cmd+up"
+            },
+            {
+              "title": "Play or pause video or Live Photo",
+              "key": "opt+space"
+            },
+            {
+              "title": "Show or hide thumbnails",
+              "key": "opt+s"
+            },
+            {
+              "title": "Find photos",
+              "key": "cmd+f"
+            },
+            {
+              "title": "Zoom in",
+              "key": "cmd+plus"
+            },
+            {
+              "title": "Zoom out",
+              "key": "cmd+-"
+            },
+            {
+              "title": "Zoom between current level and 100%",
+              "key": "z"
+            }
+          ]
+        },
+        {
+          "title": "Edit photos",
+          "shortcuts": [
+            {
+              "title": "Open or close editing view",
+              "key": "enter"
+            },
+            {
+              "title": "Adjust",
+              "key": "a"
+            },
+            {
+              "title": "Filters",
+              "key": "f"
+            },
+            {
+              "title": "Styles",
+              "key": "s"
+            },
+            {
+              "title": "Crop",
+              "key": "c"
+            },
+            {
+              "title": "Clean up",
+              "key": "r"
+            },
+            {
+              "title": "Rotate counterclockwise",
+              "key": "cmd+r"
+            },
+            {
+              "title": "Rotate clockwise",
+              "key": "opt+cmd+r"
+            },
+            {
+              "title": "Auto-enhance",
+              "key": "cmd+e"
+            },
+            {
+              "title": "Show original while editing",
+              "key": "m",
+              "comment": "Hold the key"
+            },
+            {
+              "title": "Show photo without adjustments",
+              "key": "ctrl+m"
+            },
+            {
+              "title": "Undo",
+              "key": "cmd+z"
+            },
+            {
+              "title": "Redo",
+              "key": "shift+cmd+z"
+            }
+          ]
+        },
+        {
+          "title": "Select photos",
+          "shortcuts": [
+            {
+              "title": "Select all photos",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Deselect all photos",
+              "key": "shift+cmd+a"
+            }
+          ]
+        },
+        {
+          "title": "Organize photos",
+          "shortcuts": [
+            {
+              "title": "New album",
+              "key": "cmd+n"
+            },
+            {
+              "title": "New Smart Album",
+              "key": "opt+cmd+n"
+            },
+            {
+              "title": "New folder",
+              "key": "shift+cmd+n"
+            },
+            {
+              "title": "Set selected photo as album key photo",
+              "key": "shift+cmd+k"
+            },
+            {
+              "title": "Favorite or unfavorite a photo",
+              "key": "."
+            },
+            {
+              "title": "Hide selected photo",
+              "key": "cmd+l"
+            },
+            {
+              "title": "Duplicate photo",
+              "key": "cmd+d"
+            },
+            {
+              "title": "Cut photo",
+              "key": "cmd+x"
+            },
+            {
+              "title": "Copy photo",
+              "key": "cmd+c"
+            },
+            {
+              "title": "Paste photo",
+              "key": "cmd+v"
+            },
+            {
+              "title": "Show or hide titles",
+              "key": "shift+cmd+t"
+            },
+            {
+              "title": "Show or hide Info window",
+              "key": "cmd+i"
+            },
+            {
+              "title": "Show or hide Keyword Manager",
+              "key": "cmd+k"
+            },
+            {
+              "title": "Delete selected photos",
+              "key": "backspace"
+            },
+            {
+              "title": "Delete photos without confirming",
+              "key": "cmd+backspace"
+            }
+          ]
+        },
+        {
+          "title": "Slideshows",
+          "shortcuts": [
+            {
+              "title": "Pause or resume slideshow",
+              "key": "space"
+            },
+            {
+              "title": "Next slide",
+              "key": "right"
+            },
+            {
+              "title": "Previous slide",
+              "key": "left"
+            },
+            {
+              "title": "Stop slideshow",
+              "key": "esc"
+            }
+          ]
+        },
+        {
+          "title": "Import, export, and print",
+          "shortcuts": [
+            {
+              "title": "Import photos",
+              "key": "shift+cmd+i"
+            },
+            {
+              "title": "Export photos",
+              "key": "shift+cmd+e"
+            },
+            {
+              "title": "Print",
+              "key": "cmd+p"
+            }
+          ]
+        },
+        {
+          "title": "General",
+          "shortcuts": [
+            {
+              "title": "Open settings",
+              "key": "cmd+,"
+            },
+            {
+              "title": "Enter or leave full screen",
+              "key": "ctrl+cmd+f"
+            },
+            {
+              "title": "Close window and quit Photos",
+              "key": "cmd+w"
+            },
+            {
+              "title": "Minimize window",
+              "key": "cmd+m"
+            },
+            {
+              "title": "Hide Photos",
+              "key": "cmd+h"
+            },
+            {
+              "title": "Quit Photos",
+              "key": "cmd+q"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

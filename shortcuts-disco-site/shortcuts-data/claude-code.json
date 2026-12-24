@@ -112,6 +112,22 @@
               "title": "Paste image from clipboard",
               "key": "cmd+v",
               "comment": "iTerm2 only"
+            },
+            {
+              "title": "Increase effort level",
+              "key": "shift+up"
+            },
+            {
+              "title": "Increase effort level",
+              "key": "ctrl+x ="
+            },
+            {
+              "title": "Decrease effort level",
+              "key": "shift+down"
+            },
+            {
+              "title": "Decrease effort level",
+              "key": "ctrl+x -"
             }
           ]
         },
@@ -445,6 +461,22 @@
               "title": "Cycle permission modes",
               "key": "opt+m",
               "comment": "Fallback when Node or Bun does not enable VT input"
+            },
+            {
+              "title": "Increase effort level",
+              "key": "shift+up"
+            },
+            {
+              "title": "Increase effort level",
+              "key": "ctrl+x ="
+            },
+            {
+              "title": "Decrease effort level",
+              "key": "shift+down"
+            },
+            {
+              "title": "Decrease effort level",
+              "key": "ctrl+x -"
             }
           ]
         },
@@ -760,6 +792,22 @@
               "title": "Suspend Claude Code",
               "key": "ctrl+z",
               "comment": "Run fg in the shell to resume"
+            },
+            {
+              "title": "Increase effort level",
+              "key": "shift+up"
+            },
+            {
+              "title": "Increase effort level",
+              "key": "ctrl+x ="
+            },
+            {
+              "title": "Decrease effort level",
+              "key": "shift+down"
+            },
+            {
+              "title": "Decrease effort level",
+              "key": "ctrl+x -"
             }
           ]
         },

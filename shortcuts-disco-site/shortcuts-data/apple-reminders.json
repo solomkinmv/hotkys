@@ -1,0 +1,135 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.apple.reminders",
+  "name": "Apple Reminders",
+  "slug": "apple-reminders",
+  "source": "https://support.apple.com/guide/reminders/keyboard-shortcuts-remn19b3424c/mac",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "Create",
+          "shortcuts": [
+            {
+              "title": "New reminder",
+              "key": "cmd+n"
+            },
+            {
+              "title": "New list",
+              "key": "shift+cmd+n"
+            },
+            {
+              "title": "New section",
+              "key": "opt+cmd+n"
+            },
+            {
+              "title": "New section from selection",
+              "key": "ctrl+cmd+n"
+            }
+          ]
+        },
+        {
+          "title": "Edit reminders",
+          "shortcuts": [
+            {
+              "title": "Indent reminder",
+              "key": "cmd+]"
+            },
+            {
+              "title": "Outdent reminder",
+              "key": "cmd+["
+            },
+            {
+              "title": "Flag or unflag reminder",
+              "key": "shift+cmd+f"
+            },
+            {
+              "title": "Mark as completed or not completed",
+              "key": "shift+cmd+c"
+            },
+            {
+              "title": "Delete tag",
+              "key": "backspace"
+            }
+          ]
+        },
+        {
+          "title": "Due dates",
+          "shortcuts": [
+            {
+              "title": "Due today",
+              "key": "cmd+t"
+            },
+            {
+              "title": "Due tomorrow",
+              "key": "opt+cmd+t"
+            },
+            {
+              "title": "Due this weekend",
+              "key": "cmd+k"
+            },
+            {
+              "title": "Due next week",
+              "key": "opt+cmd+k"
+            },
+            {
+              "title": "Make all overdue reminders due today",
+              "key": "ctrl+cmd+t"
+            }
+          ]
+        },
+        {
+          "title": "View",
+          "shortcuts": [
+            {
+              "title": "Show all subtasks",
+              "key": "cmd+e"
+            },
+            {
+              "title": "Hide all subtasks",
+              "key": "shift+cmd+e"
+            },
+            {
+              "title": "Show or hide completed reminders",
+              "key": "shift+cmd+h"
+            },
+            {
+              "title": "Show or hide sidebar",
+              "key": "opt+cmd+s"
+            },
+            {
+              "title": "Go to pinned list 1",
+              "key": "cmd+1",
+              "comment": "Use the number of the pinned list"
+            },
+            {
+              "title": "Enter or exit full screen",
+              "key": "ctrl+cmd+f"
+            }
+          ]
+        },
+        {
+          "title": "General",
+          "shortcuts": [
+            {
+              "title": "Print list",
+              "key": "cmd+p"
+            },
+            {
+              "title": "Close window and quit",
+              "key": "cmd+w"
+            },
+            {
+              "title": "Quit Reminders",
+              "key": "cmd+q"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
