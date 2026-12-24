@@ -211,7 +211,7 @@ export function ApplicationList({
         <div className="flex items-center gap-2 sm:gap-3">
           <SearchBar
             aria-label="Search applications"
-            placeholder="Search apps, like Figma or VS Code…"
+            placeholder="Search apps, like Figma…"
             value={searchTerm}
             onChange={(event) => handleSearch(event.currentTarget.value)}
             className="h-12 rounded-xl border-key-edge bg-card pr-3 sm:pr-20 pl-10 text-base"
@@ -336,7 +336,7 @@ export function ApplicationList({
                   <Link
                     href={`/categories/${category.slug}`}
                     aria-label={`${category.name} shortcuts overview`}
-                    className="shrink-0 text-sm text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
+                    className="-my-2 shrink-0 py-2 text-sm text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
                   >
                     Overview
                   </Link>

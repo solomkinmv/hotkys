@@ -15,7 +15,7 @@ export function Breadcrumbs({ items }: { items: Breadcrumb[] }) {
             <li key={path} className="flex items-center gap-2">
               <Link
                 href={path}
-                className="underline-offset-4 hover:text-foreground hover:underline"
+                className="-my-1.5 py-1.5 underline-offset-4 hover:text-foreground hover:underline"
               >
                 {name}
               </Link>
