@@ -280,6 +280,11 @@
     margin: 0 !important;
     padding: 0 !important;
   }
+  /* Space above the sheet belongs to the header: Safari ignores padding on the
+     sheet itself when it places page breaks, and then cuts rows in half. */
+  main header {
+    padding-bottom: 6mm !important;
+  }
   /* Safari can only continue plain blocks on the next page. */
   body {
     display: block !important;
@@ -294,14 +299,19 @@
   }
   .print-sheet {
     display: block;
-    padding-top: 6mm;
   }
+  /* The negative margin places each column from the left edge of the sheet, so
+     columns stay put on a page where an earlier one has already ended. */
   .print-column {
     float: left;
     width: 30.5%;
+    margin-right: -100%;
   }
-  .print-column + .print-column {
-    margin-left: 3.5%;
+  .print-column:nth-child(2) {
+    margin-left: 34.5%;
+  }
+  .print-column:nth-child(3) {
+    margin-left: 69%;
   }
   .print-column section {
     margin-bottom: 5mm;
