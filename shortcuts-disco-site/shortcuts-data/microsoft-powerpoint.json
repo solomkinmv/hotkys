@@ -7,7 +7,568 @@
   "windowsProcessName": "POWERPNT",
   "keymaps": [
     {
-      "title": "Windows",
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "Presentations and slides",
+          "shortcuts": [
+            {
+              "title": "New presentation",
+              "key": "cmd+n"
+            },
+            {
+              "title": "New presentation from template",
+              "key": "shift+cmd+p"
+            },
+            {
+              "title": "Open presentation",
+              "key": "cmd+o"
+            },
+            {
+              "title": "Open recent file",
+              "key": "shift+cmd+o"
+            },
+            {
+              "title": "Save presentation",
+              "key": "cmd+s"
+            },
+            {
+              "title": "Save as",
+              "key": "shift+cmd+s"
+            },
+            {
+              "title": "Print presentation",
+              "key": "cmd+p"
+            },
+            {
+              "title": "Close presentation",
+              "key": "cmd+w"
+            },
+            {
+              "title": "Quit PowerPoint",
+              "key": "cmd+q"
+            },
+            {
+              "title": "Undo",
+              "key": "cmd+z"
+            },
+            {
+              "title": "Redo",
+              "key": "cmd+y"
+            },
+            {
+              "title": "Add new slide",
+              "key": "shift+cmd+n"
+            },
+            {
+              "title": "Duplicate selected slide",
+              "key": "shift+cmd+d"
+            },
+            {
+              "title": "Next slide",
+              "key": "pagedown"
+            },
+            {
+              "title": "Previous slide",
+              "key": "pageup"
+            },
+            {
+              "title": "Format slide background",
+              "key": "shift+cmd+2"
+            },
+            {
+              "title": "Zoom in",
+              "key": "cmd+plus"
+            },
+            {
+              "title": "Zoom out",
+              "key": "cmd+-"
+            },
+            {
+              "title": "Zoom to fit",
+              "key": "opt+cmd+o"
+            },
+            {
+              "title": "Move through open presentations",
+              "key": "cmd+`"
+            },
+            {
+              "title": "Cancel command",
+              "key": "esc"
+            },
+            {
+              "title": "Move slide or section up",
+              "key": "cmd+up"
+            },
+            {
+              "title": "Move slide or section down",
+              "key": "cmd+down"
+            },
+            {
+              "title": "Move slide or section to beginning",
+              "key": "shift+cmd+up"
+            },
+            {
+              "title": "Move slide or section to end",
+              "key": "shift+cmd+down"
+            }
+          ]
+        },
+        {
+          "title": "Slide show",
+          "shortcuts": [
+            {
+              "title": "Start slide show",
+              "key": "shift+cmd+enter"
+            },
+            {
+              "title": "Switch to Presenter view",
+              "key": "opt+enter"
+            },
+            {
+              "title": "End slide show",
+              "key": "esc"
+            }
+          ]
+        },
+        {
+          "title": "Objects",
+          "shortcuts": [
+            {
+              "title": "Cut",
+              "key": "cmd+x"
+            },
+            {
+              "title": "Copy",
+              "key": "cmd+c"
+            },
+            {
+              "title": "Paste",
+              "key": "cmd+v"
+            },
+            {
+              "title": "Paste special",
+              "key": "ctrl+cmd+v"
+            },
+            {
+              "title": "Duplicate selected objects",
+              "key": "ctrl+d"
+            },
+            {
+              "title": "Duplicate by dragging",
+              "comment": "Ctrl+Drag"
+            },
+            {
+              "title": "Copy formatting",
+              "key": "shift+cmd+c"
+            },
+            {
+              "title": "Paste formatting",
+              "key": "shift+cmd+v"
+            },
+            {
+              "title": "Copy animation",
+              "key": "shift+opt+cmd+c"
+            },
+            {
+              "title": "Paste animation",
+              "key": "shift+opt+cmd+v"
+            },
+            {
+              "title": "Select next object",
+              "key": "tab"
+            },
+            {
+              "title": "Select previous object",
+              "key": "shift+tab"
+            },
+            {
+              "title": "Select all objects on slide",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Send backward",
+              "key": "shift+opt+cmd+b"
+            },
+            {
+              "title": "Bring forward",
+              "key": "shift+opt+cmd+f"
+            },
+            {
+              "title": "Send to back",
+              "key": "shift+cmd+b"
+            },
+            {
+              "title": "Bring to front",
+              "key": "shift+cmd+f"
+            },
+            {
+              "title": "Group objects",
+              "key": "opt+cmd+g"
+            },
+            {
+              "title": "Ungroup objects",
+              "key": "shift+opt+cmd+g"
+            },
+            {
+              "title": "Regroup objects",
+              "key": "opt+cmd+j"
+            },
+            {
+              "title": "Rotate clockwise 15 degrees",
+              "key": "opt+right"
+            },
+            {
+              "title": "Rotate counterclockwise 15 degrees",
+              "key": "opt+left"
+            },
+            {
+              "title": "Play or pause media",
+              "key": "space"
+            },
+            {
+              "title": "Insert hyperlink",
+              "key": "cmd+k"
+            },
+            {
+              "title": "Insert comment",
+              "key": "shift+cmd+m"
+            },
+            {
+              "title": "Format selected object",
+              "key": "shift+cmd+1"
+            },
+            {
+              "title": "Resize selected objects",
+              "comment": "Shift+Arrow keys"
+            },
+            {
+              "title": "Move selected object",
+              "comment": "Arrow keys"
+            },
+            {
+              "title": "Move selected object",
+              "comment": "Cmd+Arrow keys"
+            }
+          ]
+        },
+        {
+          "title": "Select and delete text",
+          "shortcuts": [
+            {
+              "title": "Select one character right",
+              "key": "shift+right"
+            },
+            {
+              "title": "Select one character left",
+              "key": "shift+left"
+            },
+            {
+              "title": "Select to end of word",
+              "key": "shift+opt+right"
+            },
+            {
+              "title": "Select to beginning of word",
+              "key": "shift+opt+left"
+            },
+            {
+              "title": "Select one line up",
+              "key": "shift+up"
+            },
+            {
+              "title": "Select one line down",
+              "key": "shift+down"
+            },
+            {
+              "title": "Select to start of line",
+              "key": "shift+cmd+left"
+            },
+            {
+              "title": "Select to end of line",
+              "key": "shift+cmd+right"
+            },
+            {
+              "title": "Select to end of paragraph",
+              "key": "shift+opt+down"
+            },
+            {
+              "title": "Select to beginning of paragraph",
+              "key": "shift+opt+up"
+            },
+            {
+              "title": "Select text within object",
+              "key": "enter"
+            },
+            {
+              "title": "Select object when text is selected",
+              "key": "esc"
+            },
+            {
+              "title": "Delete character to the left",
+              "key": "backspace"
+            },
+            {
+              "title": "Delete word to the left",
+              "key": "cmd+backspace"
+            },
+            {
+              "title": "Delete character to the right",
+              "key": "delete"
+            },
+            {
+              "title": "Delete word to the right",
+              "key": "opt+delete"
+            }
+          ]
+        },
+        {
+          "title": "Move around in text",
+          "shortcuts": [
+            {
+              "title": "Move one character left",
+              "key": "left"
+            },
+            {
+              "title": "Move one character right",
+              "key": "right"
+            },
+            {
+              "title": "Move one line up",
+              "key": "up"
+            },
+            {
+              "title": "Move one line down",
+              "key": "down"
+            },
+            {
+              "title": "Move one word left",
+              "key": "opt+left"
+            },
+            {
+              "title": "Move one word right",
+              "key": "opt+right"
+            },
+            {
+              "title": "Move to end of line",
+              "key": "end"
+            },
+            {
+              "title": "Move to beginning of line",
+              "key": "home"
+            },
+            {
+              "title": "Move up one paragraph",
+              "key": "opt+up"
+            },
+            {
+              "title": "Move down one paragraph",
+              "key": "opt+down"
+            },
+            {
+              "title": "Move to start of text in object",
+              "key": "cmd+up"
+            },
+            {
+              "title": "Move to end of text in object",
+              "key": "cmd+down"
+            },
+            {
+              "title": "Promote paragraph",
+              "key": "cmd+["
+            },
+            {
+              "title": "Demote paragraph",
+              "key": "cmd+]"
+            },
+            {
+              "title": "Search in presentation",
+              "key": "cmd+f"
+            },
+            {
+              "title": "Find and replace",
+              "key": "shift+cmd+h"
+            }
+          ]
+        },
+        {
+          "title": "Format text",
+          "shortcuts": [
+            {
+              "title": "Font dialog",
+              "key": "cmd+t"
+            },
+            {
+              "title": "Paragraph dialog",
+              "key": "opt+cmd+m"
+            },
+            {
+              "title": "Increase font size",
+              "key": "shift+cmd+."
+            },
+            {
+              "title": "Decrease font size",
+              "key": "shift+cmd+,"
+            },
+            {
+              "title": "Change letter case",
+              "key": "shift+f3"
+            },
+            {
+              "title": "Bold",
+              "key": "cmd+b"
+            },
+            {
+              "title": "Italic",
+              "key": "cmd+i"
+            },
+            {
+              "title": "Underline",
+              "key": "cmd+u"
+            },
+            {
+              "title": "Subscript",
+              "key": "ctrl+cmd+="
+            },
+            {
+              "title": "Superscript",
+              "key": "ctrl+shift+cmd+="
+            },
+            {
+              "title": "Remove manual character formatting",
+              "key": "ctrl+space"
+            },
+            {
+              "title": "Center paragraph",
+              "key": "cmd+e"
+            },
+            {
+              "title": "Justify paragraph",
+              "key": "cmd+j"
+            },
+            {
+              "title": "Align paragraph left",
+              "key": "cmd+l"
+            },
+            {
+              "title": "Align paragraph right",
+              "key": "cmd+r"
+            },
+            {
+              "title": "Thesaurus",
+              "key": "ctrl+opt+cmd+r"
+            }
+          ]
+        },
+        {
+          "title": "Tables",
+          "shortcuts": [
+            {
+              "title": "Move to next cell",
+              "key": "tab"
+            },
+            {
+              "title": "Move to previous cell",
+              "key": "shift+tab"
+            },
+            {
+              "title": "Move to next row",
+              "key": "down"
+            },
+            {
+              "title": "Move to previous row",
+              "key": "up"
+            },
+            {
+              "title": "Insert tab in cell",
+              "key": "shift+opt+tab"
+            },
+            {
+              "title": "Start new paragraph in cell",
+              "key": "enter"
+            },
+            {
+              "title": "Add row at bottom of table",
+              "key": "tab",
+              "comment": "In the last cell of the last row"
+            }
+          ]
+        },
+        {
+          "title": "Views and panes",
+          "shortcuts": [
+            {
+              "title": "Normal view",
+              "key": "cmd+1"
+            },
+            {
+              "title": "Slide Sorter view",
+              "key": "cmd+2"
+            },
+            {
+              "title": "Notes Page view",
+              "key": "cmd+3"
+            },
+            {
+              "title": "Outline View",
+              "key": "cmd+4"
+            },
+            {
+              "title": "Slide Master view",
+              "key": "opt+cmd+1"
+            },
+            {
+              "title": "Handout Master view",
+              "key": "opt+cmd+2"
+            },
+            {
+              "title": "Notes Master view",
+              "key": "opt+cmd+3"
+            },
+            {
+              "title": "Toggle Outline View and thumbnail pane",
+              "key": "ctrl+shift+tab"
+            },
+            {
+              "title": "Full screen",
+              "key": "ctrl+cmd+f"
+            },
+            {
+              "title": "Show or hide guides",
+              "key": "ctrl+opt+cmd+g"
+            },
+            {
+              "title": "Show or hide grid",
+              "key": "shift+f9"
+            },
+            {
+              "title": "Next pane in Normal view",
+              "key": "f6"
+            },
+            {
+              "title": "Previous pane in Normal view",
+              "key": "shift+f6"
+            },
+            {
+              "title": "Select all in Outline View or Slide Sorter",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Show help menu",
+              "key": "f1"
+            },
+            {
+              "title": "Toggle drawing mode",
+              "key": "ctrl+cmd+z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Default (Windows)",
       "platforms": [
         "windows"
       ],

@@ -1111,7 +1111,7 @@
           "shortcuts": [
             {
               "title": "Preferences",
-              "key": "cmd+,"
+              "key": "ctrl+,"
             },
             {
               "title": "Quit",

@@ -7,7 +7,913 @@
   "windowsProcessName": "EXCEL",
   "keymaps": [
     {
-      "title": "Windows",
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "Frequently used",
+          "shortcuts": [
+            {
+              "title": "New blank workbook",
+              "key": "cmd+n"
+            },
+            {
+              "title": "New blank workbook",
+              "key": "ctrl+n"
+            },
+            {
+              "title": "New workbook from template",
+              "key": "shift+cmd+p"
+            },
+            {
+              "title": "Open workbook",
+              "key": "cmd+o"
+            },
+            {
+              "title": "Open workbook",
+              "key": "ctrl+o"
+            },
+            {
+              "title": "Open workbook",
+              "key": "cmd+f12"
+            },
+            {
+              "title": "Save workbook",
+              "key": "cmd+s"
+            },
+            {
+              "title": "Save workbook",
+              "key": "ctrl+s"
+            },
+            {
+              "title": "Save as",
+              "key": "shift+cmd+s"
+            },
+            {
+              "title": "Save as",
+              "key": "f12"
+            },
+            {
+              "title": "Print",
+              "key": "cmd+p"
+            },
+            {
+              "title": "Print",
+              "key": "ctrl+p"
+            },
+            {
+              "title": "Close window",
+              "key": "cmd+w"
+            },
+            {
+              "title": "Close window",
+              "key": "ctrl+w"
+            },
+            {
+              "title": "Quit Excel",
+              "key": "cmd+q"
+            },
+            {
+              "title": "Undo",
+              "key": "cmd+z"
+            },
+            {
+              "title": "Undo",
+              "key": "ctrl+z"
+            },
+            {
+              "title": "Redo",
+              "key": "cmd+y"
+            },
+            {
+              "title": "Redo",
+              "key": "ctrl+y"
+            },
+            {
+              "title": "Redo",
+              "key": "shift+cmd+z"
+            },
+            {
+              "title": "Cut",
+              "key": "cmd+x"
+            },
+            {
+              "title": "Cut",
+              "key": "ctrl+x"
+            },
+            {
+              "title": "Cut",
+              "key": "shift+delete"
+            },
+            {
+              "title": "Copy",
+              "key": "cmd+c"
+            },
+            {
+              "title": "Copy",
+              "key": "ctrl+c"
+            },
+            {
+              "title": "Paste",
+              "key": "cmd+v"
+            },
+            {
+              "title": "Paste",
+              "key": "ctrl+v"
+            },
+            {
+              "title": "Paste special",
+              "key": "ctrl+cmd+v"
+            },
+            {
+              "title": "Paste special",
+              "key": "ctrl+opt+v"
+            },
+            {
+              "title": "Paste special",
+              "key": "opt+cmd+v"
+            },
+            {
+              "title": "Clear selection",
+              "key": "backspace"
+            },
+            {
+              "title": "Select all",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Select all",
+              "key": "shift+cmd+space"
+            },
+            {
+              "title": "Replace",
+              "key": "ctrl+h"
+            },
+            {
+              "title": "Replace",
+              "key": "shift+cmd+h"
+            },
+            {
+              "title": "Go to",
+              "key": "ctrl+g"
+            },
+            {
+              "title": "Go to",
+              "key": "f5"
+            },
+            {
+              "title": "Help",
+              "key": "f1"
+            },
+            {
+              "title": "Help",
+              "key": "cmd+/"
+            },
+            {
+              "title": "Check spelling",
+              "key": "f7"
+            },
+            {
+              "title": "Open thesaurus",
+              "key": "shift+f7"
+            },
+            {
+              "title": "Smart Lookup",
+              "key": "ctrl+opt+cmd+l"
+            },
+            {
+              "title": "Open Visual Basic",
+              "key": "opt+f11"
+            },
+            {
+              "title": "Macros dialog",
+              "key": "opt+f8"
+            },
+            {
+              "title": "Open Power Query Editor",
+              "key": "opt+f12"
+            },
+            {
+              "title": "Toggle drawing mode",
+              "key": "ctrl+cmd+z"
+            }
+          ]
+        },
+        {
+          "title": "Windows and dialog boxes",
+          "shortcuts": [
+            {
+              "title": "Expand or minimize ribbon",
+              "key": "opt+cmd+r"
+            },
+            {
+              "title": "Full screen",
+              "key": "ctrl+cmd+f"
+            },
+            {
+              "title": "Minimize window",
+              "key": "ctrl+f9"
+            },
+            {
+              "title": "Maximize or restore window",
+              "key": "ctrl+f10"
+            },
+            {
+              "title": "Maximize or restore window",
+              "key": "cmd+f10"
+            },
+            {
+              "title": "Close window or dialog box",
+              "key": "cmd+f4"
+            },
+            {
+              "title": "Hide Excel",
+              "key": "cmd+h"
+            },
+            {
+              "title": "Next box, option, control or command",
+              "key": "tab"
+            },
+            {
+              "title": "Previous box, option, control or command",
+              "key": "shift+tab"
+            },
+            {
+              "title": "Cancel command or close dialog box",
+              "key": "esc"
+            },
+            {
+              "title": "Perform default button action",
+              "key": "enter"
+            },
+            {
+              "title": "Switch worksheet, ribbon, task pane, status bar",
+              "key": "f6"
+            },
+            {
+              "title": "Switch worksheet, ribbon, task pane, status bar",
+              "key": "shift+f6"
+            }
+          ]
+        },
+        {
+          "title": "Move and scroll",
+          "shortcuts": [
+            {
+              "title": "Move one cell",
+              "comment": "Arrow keys"
+            },
+            {
+              "title": "Move to edge of data region",
+              "comment": "Cmd+Arrow key"
+            },
+            {
+              "title": "Move to beginning of row",
+              "key": "home"
+            },
+            {
+              "title": "Move to beginning of sheet",
+              "key": "ctrl+home"
+            },
+            {
+              "title": "Move to last cell in use",
+              "key": "ctrl+end"
+            },
+            {
+              "title": "Move down one screen",
+              "key": "pagedown"
+            },
+            {
+              "title": "Move up one screen",
+              "key": "pageup"
+            },
+            {
+              "title": "Move one screen right",
+              "key": "opt+pagedown"
+            },
+            {
+              "title": "Move one screen left",
+              "key": "opt+pageup"
+            },
+            {
+              "title": "Next sheet",
+              "key": "ctrl+pagedown"
+            },
+            {
+              "title": "Next sheet",
+              "key": "opt+right"
+            },
+            {
+              "title": "Previous sheet",
+              "key": "opt+left"
+            },
+            {
+              "title": "Scroll to active cell",
+              "key": "ctrl+backspace"
+            },
+            {
+              "title": "Find dialog",
+              "key": "ctrl+f"
+            },
+            {
+              "title": "Find dialog",
+              "key": "shift+f5"
+            },
+            {
+              "title": "Search sheet",
+              "key": "cmd+f"
+            },
+            {
+              "title": "Search sheet",
+              "key": "ctrl+f5"
+            },
+            {
+              "title": "Move between unlocked cells on protected sheet",
+              "key": "tab"
+            },
+            {
+              "title": "Scroll horizontally",
+              "comment": "Shift+mouse wheel"
+            }
+          ]
+        },
+        {
+          "title": "Enter data",
+          "shortcuts": [
+            {
+              "title": "Edit selected cell",
+              "key": "f2"
+            },
+            {
+              "title": "Complete entry and move down",
+              "key": "enter"
+            },
+            {
+              "title": "Complete entry and move up",
+              "key": "shift+enter"
+            },
+            {
+              "title": "Complete entry and move right",
+              "key": "tab"
+            },
+            {
+              "title": "Complete entry and move left",
+              "key": "shift+tab"
+            },
+            {
+              "title": "Start new line in the same cell",
+              "key": "opt+enter"
+            },
+            {
+              "title": "Start new line in the same cell",
+              "key": "ctrl+opt+enter"
+            },
+            {
+              "title": "Fill selected range with typed text",
+              "key": "cmd+enter"
+            },
+            {
+              "title": "Fill selected range with typed text",
+              "key": "ctrl+enter"
+            },
+            {
+              "title": "Cancel cell entry",
+              "key": "esc"
+            },
+            {
+              "title": "Delete character to the left",
+              "key": "backspace"
+            },
+            {
+              "title": "Delete character to the right",
+              "key": "delete"
+            },
+            {
+              "title": "Delete text to end of line",
+              "key": "ctrl+delete"
+            },
+            {
+              "title": "Fill down",
+              "key": "cmd+d"
+            },
+            {
+              "title": "Fill down",
+              "key": "ctrl+d"
+            },
+            {
+              "title": "Fill right",
+              "key": "cmd+r"
+            },
+            {
+              "title": "Fill right",
+              "key": "ctrl+r"
+            },
+            {
+              "title": "Flash Fill",
+              "key": "ctrl+e"
+            },
+            {
+              "title": "Insert or edit note",
+              "key": "shift+f2"
+            },
+            {
+              "title": "Insert or reply to threaded comment",
+              "key": "shift+cmd+f2"
+            },
+            {
+              "title": "Insert or reply to threaded comment",
+              "key": "cmd+enter"
+            },
+            {
+              "title": "Define name",
+              "key": "ctrl+l"
+            },
+            {
+              "title": "Define name",
+              "key": "cmd+f3"
+            },
+            {
+              "title": "Create names from selection",
+              "key": "shift+cmd+f3"
+            }
+          ]
+        },
+        {
+          "title": "Formulas",
+          "shortcuts": [
+            {
+              "title": "Start a formula",
+              "key": "="
+            },
+            {
+              "title": "Toggle formula bar tooltips",
+              "key": "ctrl+opt+p"
+            },
+            {
+              "title": "Expand or collapse formula bar",
+              "key": "ctrl+shift+u"
+            },
+            {
+              "title": "Enter as array formula",
+              "key": "shift+cmd+enter"
+            },
+            {
+              "title": "Enter as array formula",
+              "key": "ctrl+shift+enter"
+            },
+            {
+              "title": "Formula Builder after typing function name",
+              "key": "ctrl+a"
+            },
+            {
+              "title": "Open Formula Builder",
+              "key": "shift+f3"
+            },
+            {
+              "title": "Insert hyperlink",
+              "key": "cmd+k"
+            },
+            {
+              "title": "Insert hyperlink",
+              "key": "ctrl+k"
+            },
+            {
+              "title": "Edit cell at end of line",
+              "key": "ctrl+u"
+            },
+            {
+              "title": "Toggle absolute, relative and mixed reference",
+              "key": "cmd+t"
+            },
+            {
+              "title": "Toggle absolute, relative and mixed reference",
+              "key": "f4"
+            },
+            {
+              "title": "Insert AutoSum formula",
+              "key": "shift+cmd+t"
+            },
+            {
+              "title": "Enter date",
+              "key": "ctrl+;"
+            },
+            {
+              "title": "Enter time",
+              "key": "cmd+;"
+            },
+            {
+              "title": "Copy value from cell above",
+              "key": "ctrl+shift+'"
+            },
+            {
+              "title": "Copy formula from cell above",
+              "key": "ctrl+'"
+            },
+            {
+              "title": "Show formulas or values",
+              "key": "ctrl+`"
+            },
+            {
+              "title": "Display AutoComplete list",
+              "key": "opt+down"
+            },
+            {
+              "title": "Calculate active sheet",
+              "key": "shift+f9"
+            },
+            {
+              "title": "Calculate all open workbooks",
+              "key": "cmd+="
+            },
+            {
+              "title": "Calculate all open workbooks",
+              "key": "f9"
+            },
+            {
+              "title": "Calculate all sheets in all workbooks",
+              "key": "ctrl+opt+f9"
+            },
+            {
+              "title": "Check dependents and calculate all",
+              "key": "ctrl+shift+opt+f9"
+            },
+            {
+              "title": "Context menu",
+              "key": "shift+f10"
+            },
+            {
+              "title": "Display object button menu",
+              "key": "shift+opt+f10"
+            }
+          ]
+        },
+        {
+          "title": "Format",
+          "shortcuts": [
+            {
+              "title": "Format Cells dialog",
+              "key": "cmd+1"
+            },
+            {
+              "title": "Format Cells dialog",
+              "key": "ctrl+1"
+            },
+            {
+              "title": "Bold",
+              "key": "cmd+b"
+            },
+            {
+              "title": "Bold",
+              "key": "ctrl+b"
+            },
+            {
+              "title": "Italic",
+              "key": "cmd+i"
+            },
+            {
+              "title": "Italic",
+              "key": "ctrl+i"
+            },
+            {
+              "title": "Underline",
+              "key": "cmd+u"
+            },
+            {
+              "title": "Strikethrough",
+              "key": "shift+cmd+x"
+            },
+            {
+              "title": "Increase font size",
+              "key": "shift+cmd+."
+            },
+            {
+              "title": "Decrease font size",
+              "key": "shift+cmd+,"
+            },
+            {
+              "title": "Align center",
+              "key": "cmd+e"
+            },
+            {
+              "title": "Align left",
+              "key": "cmd+l"
+            },
+            {
+              "title": "Modify Cell Style dialog",
+              "key": "shift+cmd+l"
+            },
+            {
+              "title": "Insert special characters and emoji",
+              "key": "ctrl+cmd+space"
+            },
+            {
+              "title": "General number format",
+              "key": "ctrl+shift+`"
+            },
+            {
+              "title": "Currency format",
+              "key": "ctrl+shift+4"
+            },
+            {
+              "title": "Percentage format",
+              "key": "ctrl+shift+5"
+            },
+            {
+              "title": "Exponential number format",
+              "key": "ctrl+shift+6"
+            },
+            {
+              "title": "Date format",
+              "key": "ctrl+shift+3"
+            },
+            {
+              "title": "Time format",
+              "key": "ctrl+shift+2"
+            },
+            {
+              "title": "Number format with two decimals",
+              "key": "ctrl+shift+1"
+            },
+            {
+              "title": "Apply outline border",
+              "key": "opt+cmd+0"
+            },
+            {
+              "title": "Add right border",
+              "key": "opt+cmd+right"
+            },
+            {
+              "title": "Add left border",
+              "key": "opt+cmd+left"
+            },
+            {
+              "title": "Add top border",
+              "key": "opt+cmd+up"
+            },
+            {
+              "title": "Add bottom border",
+              "key": "opt+cmd+down"
+            },
+            {
+              "title": "Remove outline borders",
+              "key": "opt+cmd+-"
+            }
+          ]
+        },
+        {
+          "title": "Rows, columns and tables",
+          "shortcuts": [
+            {
+              "title": "Create table",
+              "key": "cmd+t"
+            },
+            {
+              "title": "Create table",
+              "key": "ctrl+t"
+            },
+            {
+              "title": "Insert cells",
+              "key": "ctrl+shift+="
+            },
+            {
+              "title": "Delete cells",
+              "key": "cmd+-"
+            },
+            {
+              "title": "Delete cells",
+              "key": "ctrl+-"
+            },
+            {
+              "title": "Hide column",
+              "key": "cmd+0"
+            },
+            {
+              "title": "Hide column",
+              "key": "ctrl+0"
+            },
+            {
+              "title": "Unhide column",
+              "key": "shift+cmd+0"
+            },
+            {
+              "title": "Unhide column",
+              "key": "ctrl+shift+0"
+            },
+            {
+              "title": "Hide row",
+              "key": "cmd+9"
+            },
+            {
+              "title": "Hide row",
+              "key": "ctrl+9"
+            },
+            {
+              "title": "Unhide row",
+              "key": "shift+cmd+9"
+            },
+            {
+              "title": "Unhide row",
+              "key": "ctrl+shift+9"
+            },
+            {
+              "title": "Group selected cells",
+              "key": "shift+cmd+k"
+            },
+            {
+              "title": "Ungroup selected cells",
+              "key": "shift+cmd+j"
+            },
+            {
+              "title": "Display or hide outline symbols",
+              "key": "ctrl+8"
+            },
+            {
+              "title": "Insert new sheet",
+              "key": "shift+f11"
+            },
+            {
+              "title": "Insert new chart sheet",
+              "key": "f11"
+            },
+            {
+              "title": "Insert Excel 4.0 macro sheet",
+              "key": "cmd+f11"
+            }
+          ]
+        },
+        {
+          "title": "Select",
+          "shortcuts": [
+            {
+              "title": "Extend selection by one cell",
+              "comment": "Shift+Arrow key"
+            },
+            {
+              "title": "Extend selection to last nonblank cell",
+              "comment": "Shift+Cmd+Arrow key"
+            },
+            {
+              "title": "Extend selection to beginning of row",
+              "key": "shift+home"
+            },
+            {
+              "title": "Extend selection to beginning of sheet",
+              "key": "ctrl+shift+home"
+            },
+            {
+              "title": "Extend selection to last cell used",
+              "key": "ctrl+shift+end"
+            },
+            {
+              "title": "Extend selection down one screen",
+              "key": "shift+pagedown"
+            },
+            {
+              "title": "Extend selection up one screen",
+              "key": "shift+pageup"
+            },
+            {
+              "title": "Select entire column",
+              "key": "ctrl+space"
+            },
+            {
+              "title": "Select entire row",
+              "key": "shift+space"
+            },
+            {
+              "title": "Select only visible cells",
+              "key": "shift+cmd+8"
+            },
+            {
+              "title": "Select only the active cell",
+              "key": "shift+backspace"
+            },
+            {
+              "title": "Hide, display or show placeholders for objects",
+              "key": "ctrl+6"
+            },
+            {
+              "title": "Extend selection mode",
+              "key": "f8"
+            },
+            {
+              "title": "Add another range to selection",
+              "key": "shift+f8"
+            },
+            {
+              "title": "Select current array",
+              "key": "ctrl+/"
+            },
+            {
+              "title": "Select cells in row that differ from active cell",
+              "key": "ctrl+\\"
+            },
+            {
+              "title": "Select cells directly referred to by formulas",
+              "key": "ctrl+shift+["
+            },
+            {
+              "title": "Select all cells referred to by formulas",
+              "key": "ctrl+shift+["
+            },
+            {
+              "title": "Select formulas that directly refer to active cell",
+              "key": "ctrl+]"
+            },
+            {
+              "title": "Select all formulas that refer to active cell",
+              "key": "ctrl+shift+]"
+            },
+            {
+              "title": "Move down within selection",
+              "key": "enter"
+            },
+            {
+              "title": "Move up within selection",
+              "key": "shift+enter"
+            },
+            {
+              "title": "Move right within selection",
+              "key": "tab"
+            },
+            {
+              "title": "Move left within selection",
+              "key": "shift+tab"
+            },
+            {
+              "title": "Move clockwise to next corner of selection",
+              "key": "ctrl+."
+            }
+          ]
+        },
+        {
+          "title": "Sort, filter and PivotTables",
+          "shortcuts": [
+            {
+              "title": "Sort dialog",
+              "key": "shift+cmd+r"
+            },
+            {
+              "title": "Add or remove filter",
+              "key": "shift+cmd+f"
+            },
+            {
+              "title": "Add or remove filter",
+              "key": "ctrl+shift+l"
+            },
+            {
+              "title": "Filter list or PivotTable page field menu",
+              "key": "opt+down"
+            }
+          ]
+        },
+        {
+          "title": "Copilot",
+          "shortcuts": [
+            {
+              "title": "Open Copilot pane",
+              "key": "ctrl+cmd+i"
+            },
+            {
+              "title": "Send prompt",
+              "key": "enter"
+            },
+            {
+              "title": "Stop or cancel request",
+              "key": "esc"
+            },
+            {
+              "title": "Accept changes made by Copilot",
+              "key": "cmd+enter"
+            },
+            {
+              "title": "Switch between edit, chat and plan mode",
+              "key": "shift+cmd+m"
+            },
+            {
+              "title": "Navigate between chat responses",
+              "key": "opt+c"
+            },
+            {
+              "title": "Confirm use of selected files",
+              "key": "cmd+j"
+            },
+            {
+              "title": "Start dictation",
+              "key": "shift+opt+h"
+            },
+            {
+              "title": "Move focus between grid and Copilot pane",
+              "key": "shift+f6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Default (Windows)",
       "platforms": [
         "windows"
       ],
