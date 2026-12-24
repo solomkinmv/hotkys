@@ -6,6 +6,10 @@
     "raycast-env.d.ts"
   ],
   "compilerOptions": {
+    "types": [
+      "jest",
+      "node"
+    ],
     "lib": [
       "es2021"
     ],
