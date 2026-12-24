@@ -4,6 +4,7 @@
   "name": "Adobe Audition",
   "slug": "adobe-audition",
   "source": "https://helpx.adobe.com/audition/desktop/keyboard-shortcuts/default-keyboard-shortcuts.html",
+  "icon": "icons/adobe-audition.png",
   "windowsProcessName": "Adobe Audition",
   "keymaps": [
     {

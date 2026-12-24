@@ -4,6 +4,7 @@
   "name": "Keynote",
   "slug": "keynote",
   "source": "https://support.apple.com/guide/keynote/keyboard-shortcuts-tanfde4a3e6d/mac",
+  "icon": "icons/keynote.png",
   "keymaps": [
     {
       "title": "Default",

@@ -4,6 +4,7 @@
   "name": "QuickTime Player",
   "slug": "quicktime-player",
   "source": "https://support.apple.com/guide/quicktime-player/keyboard-shortcuts-and-gestures-qtpa4808515d/mac",
+  "icon": "icons/quicktime-player.png",
   "keymaps": [
     {
       "title": "Default",

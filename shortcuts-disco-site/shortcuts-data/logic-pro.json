@@ -4,6 +4,7 @@
   "name": "Logic Pro",
   "slug": "logic-pro",
   "source": "https://support.apple.com/guide/logicpro/global-commands-lgcp02bf31b6/mac",
+  "icon": "icons/logic-pro.png",
   "keymaps": [
     {
       "title": "Default",

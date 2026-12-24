@@ -4,6 +4,7 @@
   "name": "Microsoft PowerPoint",
   "slug": "microsoft-powerpoint",
   "source": "https://support.microsoft.com/en-us/office/use-keyboard-shortcuts-to-create-powerpoint-presentations-ebb3d20e-dcd4-444f-a38e-bb5c5ed180f4",
+  "icon": "icons/microsoft-powerpoint.png",
   "windowsProcessName": "POWERPNT",
   "keymaps": [
     {

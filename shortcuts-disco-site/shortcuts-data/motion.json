@@ -4,6 +4,7 @@
   "name": "Apple Motion",
   "slug": "motion",
   "source": "https://support.apple.com/guide/motion/intro-to-keyboard-shortcuts-motnbd1da7fd/mac",
+  "icon": "icons/motion.png",
   "keymaps": [
     {
       "title": "Default",

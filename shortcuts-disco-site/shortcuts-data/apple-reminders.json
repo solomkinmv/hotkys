@@ -4,6 +4,7 @@
   "name": "Apple Reminders",
   "slug": "apple-reminders",
   "source": "https://support.apple.com/guide/reminders/keyboard-shortcuts-remn19b3424c/mac",
+  "icon": "icons/apple-reminders.png",
   "keymaps": [
     {
       "title": "Default",

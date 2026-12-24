@@ -3,6 +3,7 @@
   "name": "Adobe Animate",
   "slug": "adobe-animate",
   "source": "https://helpx.adobe.com/animate/desktop/introduction-to-animate/animate-keyboard-shortcuts.html",
+  "icon": "icons/adobe-animate.png",
   "windowsProcessName": "Animate",
   "keymaps": [
     {

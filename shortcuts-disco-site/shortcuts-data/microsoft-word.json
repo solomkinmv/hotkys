@@ -4,6 +4,7 @@
   "name": "Microsoft Word",
   "slug": "microsoft-word",
   "source": "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word",
+  "icon": "icons/microsoft-word.png",
   "windowsProcessName": "WINWORD",
   "keymaps": [
     {

@@ -4,6 +4,7 @@
   "name": "DaVinci Resolve",
   "slug": "davinci-resolve",
   "source": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-15-Keyboard-Shortcuts.pdf",
+  "icon": "icons/davinci-resolve.png",
   "windowsProcessName": "Resolve",
   "keymaps": [
     {

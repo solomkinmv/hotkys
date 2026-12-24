@@ -4,6 +4,7 @@
   "name": "Apple Terminal",
   "slug": "apple-terminal",
   "source": "https://support.apple.com/guide/terminal/keyboard-shortcuts-trmlshtcts/mac",
+  "icon": "icons/apple-terminal.png",
   "keymaps": [
     {
       "title": "Default",

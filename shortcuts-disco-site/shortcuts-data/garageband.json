@@ -4,6 +4,7 @@
   "name": "GarageBand",
   "slug": "garageband",
   "source": "https://support.apple.com/guide/garageband/gbnd58362a62/mac",
+  "icon": "icons/garageband.png",
   "keymaps": [
     {
       "title": "Default",

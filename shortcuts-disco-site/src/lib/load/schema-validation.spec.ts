@@ -1,3 +1,4 @@
+import { loadAllApps } from "./app-loader";
 import { createSchemaValidator } from "./catalog-validation";
 import * as fs from "fs";
 import { describe, expect, it } from "@jest/globals";
@@ -30,6 +31,13 @@ describe("Test schema", () => {
 
       expect(data.slug).toStrictEqual(file.replace(".json", ""));
     });
+  });
+
+  it("gives every catalog app an icon", () => {
+    const appsWithoutIcon = loadAllApps()
+      .list.filter((app) => !app.icon)
+      .map((app) => app.slug);
+    expect(appsWithoutIcon).toEqual([]);
   });
 
   it.each([

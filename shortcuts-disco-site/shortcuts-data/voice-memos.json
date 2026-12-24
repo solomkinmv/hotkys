@@ -4,6 +4,7 @@
   "name": "Voice Memos",
   "slug": "voice-memos",
   "source": "https://support.apple.com/guide/voice-memos/keyboard-shortcuts-vm5b49792b0d/mac",
+  "icon": "icons/voice-memos.png",
   "keymaps": [
     {
       "title": "Default",

@@ -4,6 +4,7 @@
   "name": "Final Cut Pro",
   "slug": "final-cut-pro",
   "source": "https://support.apple.com/guide/final-cut-pro/keyboard-shortcuts-ver90ba5929/mac",
+  "icon": "icons/final-cut-pro.png",
   "keymaps": [
     {
       "title": "Default",

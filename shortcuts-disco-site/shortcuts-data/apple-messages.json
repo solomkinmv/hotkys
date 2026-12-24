@@ -4,6 +4,7 @@
   "name": "Apple Messages",
   "slug": "apple-messages",
   "source": "https://support.apple.com/guide/messages/keyboard-shortcuts-ichtc78b3bff/mac",
+  "icon": "icons/apple-messages.png",
   "keymaps": [
     {
       "title": "Default",

@@ -4,6 +4,7 @@
   "name": "Apple Photos",
   "slug": "apple-photos",
   "source": "https://support.apple.com/guide/photos/keyboard-shortcuts-and-gestures-pht9b4411b24/mac",
+  "icon": "icons/apple-photos.png",
   "keymaps": [
     {
       "title": "Default",

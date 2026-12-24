@@ -4,6 +4,7 @@
   "name": "iMovie",
   "slug": "imovie",
   "source": "https://support.apple.com/guide/imovie/keyboard-shortcuts-movd9d8f91e8/mac",
+  "icon": "icons/imovie.png",
   "keymaps": [
     {
       "title": "Default",
