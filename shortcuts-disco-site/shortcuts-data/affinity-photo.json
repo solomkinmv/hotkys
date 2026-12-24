@@ -4,7 +4,7 @@
   "name": "Affinity Photo",
   "slug": "affinity-photo",
   "source": "https://support.affinity.co/s/article/Keyboard-Shortcuts",
-  "icon": "icons/affinityphoto.png",
+  "icon": "icons/affinity-photo.png",
   "windowsProcessName": "Photo",
   "keymaps": [
     {
