@@ -7,6 +7,7 @@
 @theme inline {
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-national-park), var(--font-geist-sans), sans-serif;
   --color-border: hsl(var(--border));
   --color-input: hsl(var(--input));
   --color-ring: hsl(var(--ring));
@@ -27,6 +28,10 @@
   --color-card: hsl(var(--card));
   --color-card-foreground: hsl(var(--card-foreground));
   --color-brand: hsl(var(--brand));
+  --color-field: hsl(var(--field));
+  --color-field-foreground: hsl(var(--field-foreground));
+  --color-key: hsl(var(--key));
+  --color-key-edge: hsl(var(--key-edge));
   --radius-lg: var(--radius);
   --radius-md: calc(var(--radius) - 2px);
   --radius-sm: calc(var(--radius) - 4px);
@@ -39,51 +44,66 @@
 }
 
 @layer base {
+  /* The logo's palette: white keycaps drawn in aubergine, on an orange field. */
   :root {
-    --background: 60 9% 98%;
-    --foreground: 220 9% 14%;
-    --card: 60 6% 99%;
-    --card-foreground: 220 9% 14%;
-    --popover: 60 6% 99%;
-    --popover-foreground: 220 9% 14%;
-    --primary: 220 9% 17%;
-    --primary-foreground: 60 9% 98%;
-    --secondary: 60 4% 93%;
-    --secondary-foreground: 220 9% 18%;
-    --muted: 60 4% 94%;
-    --muted-foreground: 220 5% 42%;
-    --accent: 60 4% 93%;
-    --accent-foreground: 220 9% 18%;
-    --destructive: 0 72% 45%;
-    --destructive-foreground: 0 0% 98%;
-    --border: 60 3% 88%;
-    --input: 60 3% 84%;
-    --ring: 15 70% 43%;
-    --brand: 15 70% 43%;
+    --background: 0 0% 100%;
+    --foreground: 281 58% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 281 58% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 281 58% 11%;
+    --primary: 281 58% 11%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 280 14% 94%;
+    --secondary-foreground: 281 58% 11%;
+    --muted: 280 18% 96.5%;
+    --muted-foreground: 281 9% 40%;
+    --accent: 280 14% 94%;
+    --accent-foreground: 281 58% 11%;
+    --destructive: 350 75% 42%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 280 11% 88%;
+    --input: 280 9% 80%;
+    --ring: 16 90% 42%;
+    --brand: 16 90% 40%;
+    --field: 17 100% 60%;
+    --field-foreground: 281 58% 11%;
+    --key: 0 0% 100%;
+    --key-side: 280 8% 91%;
+    --key-edge: 281 58% 11%;
+    --key-lit: 281 58% 11%;
+    --key-lit-foreground: 0 0% 100%;
     --radius: 0.75rem;
   }
 
   .dark {
-    --background: 220 8% 9%;
-    --foreground: 60 6% 94%;
-    --card: 220 7% 12%;
-    --card-foreground: 60 6% 94%;
-    --popover: 220 7% 13%;
-    --popover-foreground: 60 6% 94%;
-    --primary: 60 6% 94%;
-    --primary-foreground: 220 9% 14%;
-    --secondary: 220 6% 17%;
-    --secondary-foreground: 60 6% 94%;
-    --muted: 220 6% 15%;
-    --muted-foreground: 220 5% 66%;
-    --accent: 220 6% 19%;
-    --accent-foreground: 60 6% 94%;
-    --destructive: 0 63% 59%;
-    --destructive-foreground: 0 0% 98%;
-    --border: 220 6% 23%;
-    --input: 220 6% 29%;
-    --ring: 17 80% 68%;
-    --brand: 17 80% 68%;
+    --background: 281 47% 7%;
+    --foreground: 285 20% 95%;
+    --card: 281 34% 11%;
+    --card-foreground: 285 20% 95%;
+    --popover: 281 34% 12%;
+    --popover-foreground: 285 20% 95%;
+    --primary: 285 20% 95%;
+    --primary-foreground: 281 58% 11%;
+    --secondary: 281 24% 17%;
+    --secondary-foreground: 285 20% 95%;
+    --muted: 281 30% 12.5%;
+    --muted-foreground: 283 12% 70%;
+    --accent: 281 24% 19%;
+    --accent-foreground: 285 20% 95%;
+    --destructive: 350 80% 66%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 281 20% 22%;
+    --input: 281 18% 30%;
+    --ring: 17 100% 66%;
+    --brand: 17 100% 68%;
+    --field: 281 52% 13%;
+    --field-foreground: 285 20% 96%;
+    --key: 281 28% 20%;
+    --key-side: 281 32% 14%;
+    --key-edge: 281 20% 40%;
+    --key-lit: 17 100% 60%;
+    --key-lit-foreground: 281 58% 9%;
   }
 
   * {
@@ -91,6 +111,14 @@
   }
   body {
     @apply bg-background text-foreground;
+  }
+  main {
+    overflow-x: clip;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-national-park), var(--font-geist-sans), sans-serif;
   }
   ::selection {
     background: hsl(var(--brand) / 0.2);
@@ -109,32 +137,101 @@
   }
 }
 
+/* Side padding that lines a full-width element up with the page content. */
+@utility gutter {
+  padding-inline: max(1.25rem, calc(50vw - 36rem));
+}
+
+/* Stretches a band to the screen edges from inside the padded <main>. */
+@utility full-band {
+  margin-inline: calc(50% - 50vw);
+  padding-inline: max(1.25rem, calc(50vw - 36rem));
+}
+
+/* A physical key: thick front edge, pressed in by .is-lit or a tap. */
+@utility keycap {
+  border: 1.5px solid hsl(var(--key-edge));
+  border-bottom-width: 3.5px;
+  border-radius: 7px;
+  background: hsl(var(--key));
+  color: hsl(var(--foreground));
+  font-family: var(--font-national-park), var(--font-geist-sans), sans-serif;
+  font-weight: 600;
+}
+
+/* App tiles are keys too, with a quieter outline so a long grid stays calm. */
+@utility key-tile {
+  border: 1px solid hsl(var(--border));
+  border-bottom-width: 4px;
+  border-radius: 14px;
+  background: hsl(var(--card));
+  &:hover {
+    border-color: hsl(var(--key-edge));
+  }
+  &:active {
+    border-bottom-width: 1px;
+    margin-top: 3px;
+  }
+}
+
+/* The home page keyboard: 14.5 key units wide, drawn on quarter-unit columns. */
+.board {
+  --unit: calc(100cqw / 14.5);
+  display: grid;
+  grid-template-columns: repeat(58, minmax(0, 1fr));
+  grid-auto-rows: calc(var(--unit) * 0.94);
+}
+.board-key {
+  padding: calc(var(--unit) * 0.035);
+}
+.board-cap {
+  position: relative;
+  display: flex;
+  height: 100%;
+  border: calc(var(--unit) * 0.034) solid hsl(var(--key-edge));
+  border-radius: calc(var(--unit) * 0.17);
+  background: hsl(var(--key-side));
+  padding: 0 calc(var(--unit) * 0.07) calc(var(--unit) * 0.14);
+}
+.board-face {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  border: calc(var(--unit) * 0.022) solid hsl(var(--key-edge));
+  border-top: 0;
+  border-radius: calc(var(--unit) * 0.1) calc(var(--unit) * 0.1)
+    calc(var(--unit) * 0.17) calc(var(--unit) * 0.17);
+  background: hsl(var(--key));
+  color: hsl(var(--foreground));
+  font-family: var(--font-national-park), var(--font-geist-sans), sans-serif;
+  font-size: calc(var(--unit) * 0.34);
+  font-weight: 600;
+  line-height: 1;
+}
+.board-key[data-word] .board-face {
+  font-size: calc(var(--unit) * 0.22);
+  font-weight: 500;
+}
+.board-key[data-lit] .board-cap {
+  transform: translateY(calc(var(--unit) * 0.05));
+  padding-bottom: calc(var(--unit) * 0.06);
+  background: hsl(var(--key-lit));
+}
+.board-key[data-lit] .board-face {
+  border-color: hsl(var(--key-lit-foreground) / 0.25);
+  background: hsl(var(--key-lit));
+  color: hsl(var(--key-lit-foreground));
+}
+
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
   }
-  .hero-enter {
-    animation: hero-enter 600ms cubic-bezier(0.16, 1, 0.3, 1) both;
-  }
-  .app-card {
+  .board-cap {
     transition:
-      transform 180ms ease,
-      box-shadow 180ms ease,
-      border-color 180ms ease;
-  }
-  .app-card:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 12px 28px hsl(var(--foreground) / 0.05);
-  }
-  @keyframes hero-enter {
-    from {
-      opacity: 0;
-      transform: translateY(12px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
+      transform 90ms ease-out,
+      padding 90ms ease-out;
   }
 }
 
@@ -146,5 +243,59 @@
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+}
+
+/* Any cheat sheet prints as a compact multi-column page of shortcuts. */
+@media print {
+  @page {
+    margin: 12mm;
+  }
+  :root,
+  .dark {
+    color-scheme: light;
+    --background: 0 0% 100%;
+    --foreground: 0 0% 0%;
+    --card: 0 0% 100%;
+    --muted: 0 0% 100%;
+    --muted-foreground: 0 0% 25%;
+    --border: 0 0% 75%;
+    --key: 0 0% 100%;
+    --key-edge: 0 0% 45%;
+  }
+  main,
+  main header {
+    padding-top: 0 !important;
+    padding-bottom: 4mm !important;
+    margin-top: 0 !important;
+  }
+  .no-print,
+  body > header,
+  body > footer {
+    display: none !important;
+  }
+  .print-sheet {
+    display: block !important;
+    columns: 3;
+    column-gap: 6mm;
+    font-size: 9pt;
+  }
+  .print-sheet > * {
+    margin: 0 0 5mm !important;
+  }
+  .print-sheet h2 {
+    break-after: avoid;
+  }
+  .print-row {
+    min-height: 0 !important;
+    break-inside: avoid;
+    padding: 2px 0 !important;
+    font-size: 8.5pt !important;
+  }
+  .print-row .keycap {
+    height: 16px;
+    min-width: 16px;
+    border-width: 1px;
+    font-size: 8pt;
   }
 }

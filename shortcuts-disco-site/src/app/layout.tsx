@@ -1,8 +1,8 @@
 import React from "react";
-import { Geist, Geist_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import "@/app/globals.css";
 import { GoogleAnalytics } from "@next/third-parties/google";
-import { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { cn } from "@/lib/utils";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
@@ -12,14 +12,29 @@ import { AuthProvider } from "@/components/auth/auth-provider";
 /**
  * Font configuration for the application
  */
-const fontSans = Geist({
-  subsets: ["latin"],
+const fontSans = localFont({
+  src: "../assets/fonts/Geist-latin.woff2",
+  weight: "100 900",
   variable: "--font-geist-sans",
 });
-const fontMono = Geist_Mono({
-  subsets: ["latin"],
+const fontMono = localFont({
+  src: "../assets/fonts/GeistMono-latin.woff2",
+  weight: "100 900",
   variable: "--font-geist-mono",
+  preload: false,
 });
+const fontDisplay = localFont({
+  src: "../assets/fonts/NationalPark-latin.woff2",
+  weight: "200 800",
+  variable: "--font-national-park",
+});
+
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#160a1c" },
+  ],
+};
 
 /**
  * Metadata for the application
@@ -53,16 +68,14 @@ const RootLayout = ({ children }: React.PropsWithChildren) => {
           "flex flex-col min-h-dvh bg-background text-foreground font-sans antialiased",
           fontSans.variable,
           fontMono.variable,
+          fontDisplay.variable,
         )}
       >
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
           <AuthProvider>
             <Header />
 
-            <main
-              id="main-content"
-              className="flex-1 px-5 py-8 md:px-10 md:py-10"
-            >
+            <main id="main-content" className="flex-1 px-5 py-8 md:py-10">
               {children}
             </main>
 

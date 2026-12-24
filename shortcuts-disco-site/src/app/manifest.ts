@@ -6,16 +6,22 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Hotkys",
     short_name: "Hotkys",
-    description: "Collection of useful shortcuts for different applications",
+    description:
+      "Searchable keyboard shortcut cheat sheets for Mac, Windows, and Linux apps",
     start_url: "/",
     display: "standalone",
-    background_color: "#fff",
-    theme_color: "#fff",
+    background_color: "#ffffff",
+    theme_color: "#ff7033",
     icons: [
       {
-        src: "/favicon.ico",
-        sizes: "any",
-        type: "image/x-icon",
+        src: "/android-chrome-192x192.png",
+        sizes: "192x192",
+        type: "image/png",
+      },
+      {
+        src: "/android-chrome-512x512.png",
+        sizes: "512x512",
+        type: "image/png",
       },
     ],
   };

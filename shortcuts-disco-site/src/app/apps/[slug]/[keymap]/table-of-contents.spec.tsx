@@ -98,14 +98,14 @@ describe("TableOfContents reading position", () => {
     expectActive("Panels");
 
     // The next heading must reach the reading position before it takes over.
-    positions.Saving = 34;
+    positions.Saving = 98;
     scrollTo(8100);
     expectActive("Panels");
-    positions.Saving = 32;
+    positions.Saving = 96;
     scrollTo(8102);
     expectActive("Saving");
 
-    positions.Saving = 34;
+    positions.Saving = 98;
     scrollTo(8100);
     expectActive("Panels");
   });

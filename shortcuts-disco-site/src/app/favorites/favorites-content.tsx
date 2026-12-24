@@ -124,7 +124,7 @@ export function FavoritesContent() {
             <Star className="size-4" aria-hidden="true" />
             Your collection
           </p>
-          <h1 className="text-4xl font-semibold tracking-[-0.055em] md:text-5xl">
+          <h1 className="text-4xl font-bold tracking-tight md:text-5xl">
             Favorites
           </h1>
           <p className="mt-4 max-w-lg text-base leading-relaxed text-muted-foreground">

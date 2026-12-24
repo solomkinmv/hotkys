@@ -10,14 +10,20 @@ import {
   createCanonical,
   createOpenGraph,
   createKeymapJsonLd,
-  keymapHeading,
+  countShortcuts,
+  createAppBreadcrumbs,
   keymapPageTitle,
+  keymapSummary,
 } from "@/lib/seo-utils";
 import { JsonLd } from "@/components/seo/json-ld";
 import { FavoriteButton } from "@/components/favorites/favorite-button";
 import { AppIcon } from "@/components/ui/app-icon";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
+import { Breadcrumbs } from "@/components/ui/breadcrumbs";
+import { PrintButton } from "@/components/shortcuts/print-button";
+import { getAppCategory, getRelatedApps } from "@/lib/app-categories";
+import { getAppLastModified } from "@/lib/content-dates";
 import { appDescriptions } from "@/lib/app-descriptions";
 import {
   findLegacyKeymapRedirect,
@@ -92,84 +98,123 @@ export default async function SingleApplicationPage({ params }: Props) {
   }
   const appShortcuts = getAppShortcutsBySlug(resolvedParams.slug) || notFound();
   const keymap = findKeymap(appShortcuts, resolvedParams.keymap) || notFound();
-  const otherKeymaps = appShortcuts.keymaps.filter((k) => k !== keymap);
+  const path = `/apps/${appShortcuts.slug}/${serializeKeymap(keymap)}`;
+  const category = getAppCategory(appShortcuts.slug);
+  const lastModified = getAppLastModified(appShortcuts.slug);
+  const relatedApps = getRelatedApps(
+    getAllShortcuts().applications,
+    appShortcuts.slug,
+  );
 
   return (
-    <>
+    <div className="mx-auto max-w-6xl">
       <JsonLd
-        data={createKeymapJsonLd(
-          appShortcuts,
-          keymap,
-          `/apps/${appShortcuts.slug}/${serializeKeymap(keymap)}`,
-        )}
+        data={createKeymapJsonLd(appShortcuts, keymap, path, {
+          category,
+          lastModified,
+        })}
       />
-      <header className="mx-auto mb-8 max-w-6xl">
-        <Link
-          href="/#applications"
-          className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground"
-        >
-          <ArrowLeft className="size-4" aria-hidden="true" /> All apps
-        </Link>
-        <div className="mt-8 flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
-          <div className="flex min-w-0 flex-1 items-start gap-4 sm:gap-6">
-            <AppIcon
-              icon={appShortcuts.icon}
-              appName={appShortcuts.name}
-              size="lg"
-              priority
-              className="size-14 rounded-2xl sm:size-18 [&_img]:object-contain"
-            />
-            <div className="min-w-0">
-              <h1 className="text-4xl font-semibold leading-[1.1] tracking-[-0.045em] sm:text-5xl">
-                {appShortcuts.name}{" "}
-                <span className="mt-2 block text-lg font-medium tracking-[-0.02em] text-muted-foreground sm:text-xl">
-                  {keymapHeading(keymap)}
-                </span>
-              </h1>
-              <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-                {appDescriptions[appShortcuts.slug] ??
-                  "Keyboard shortcuts for your everyday workflow."}
-              </p>
-              {otherKeymaps.length > 0 && (
-                <nav
-                  aria-label="Other keymaps"
-                  className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted-foreground"
-                >
-                  <span>Also available:</span>
-                  {otherKeymaps.map((other) => (
-                    <Link
-                      key={other.title}
-                      href={`/apps/${appShortcuts.slug}/${serializeKeymap(other)}`}
-                      className="underline-offset-4 hover:text-foreground hover:underline"
-                    >
-                      {other.title}
-                    </Link>
-                  ))}
-                </nav>
+      <header className="full-band -mt-8 bg-muted pt-6 pb-8 md:-mt-10 md:pt-8 md:pb-10">
+        <Breadcrumbs
+          items={createAppBreadcrumbs(appShortcuts, path, category)}
+        />
+        <div className="mt-6 grid gap-x-7 gap-y-5 sm:grid-cols-[auto_minmax(0,1fr)] md:mt-8">
+          <AppIcon
+            icon={appShortcuts.icon}
+            appName={appShortcuts.name}
+            size="lg"
+            priority
+            className="size-18 rounded-2xl sm:size-24 [&_img]:object-contain"
+          />
+          <div className="min-w-0">
+            <h1 className="text-[clamp(2.1rem,5vw,3.6rem)] leading-[1.02] font-bold tracking-[-0.02em] text-balance">
+              {keymapPageTitle(appShortcuts, keymap)}
+            </h1>
+            <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
+              {appDescriptions[appShortcuts.slug]}{" "}
+              {keymapSummary(appShortcuts, keymap)}
+            </p>
+            <div className="no-print mt-5 flex flex-wrap items-center gap-2">
+              <PrintButton />
+              <FavoriteButton
+                itemType="app"
+                appSlug={appShortcuts.slug}
+                label={appShortcuts.name}
+                showSignIn
+                className="size-10 rounded-lg border bg-card"
+              />
+              {appShortcuts.source && (
+                <Button asChild variant="ghost" size="lg" className="px-3">
+                  <Link href={appShortcuts.source}>
+                    View source{" "}
+                    <ArrowUpRight className="size-4" aria-hidden="true" />
+                  </Link>
+                </Button>
+              )}
+              {lastModified && (
+                <p className="px-1 text-sm text-muted-foreground">
+                  Updated{" "}
+                  <time dateTime={lastModified.toISOString()}>
+                    {lastModified.toLocaleDateString("en-US", {
+                      month: "long",
+                      year: "numeric",
+                      timeZone: "UTC",
+                    })}
+                  </time>
+                </p>
               )}
             </div>
-          </div>
-          <div className="flex items-center gap-2">
-            {appShortcuts.source && (
-              <Button asChild variant="outline" className="rounded-xl">
-                <Link href={appShortcuts.source}>
-                  View source{" "}
-                  <ArrowUpRight className="size-4" aria-hidden="true" />
-                </Link>
-              </Button>
-            )}
-            <FavoriteButton
-              itemType="app"
-              appSlug={appShortcuts.slug}
-              label={appShortcuts.name}
-              showSignIn
-              className="size-9 rounded-xl border bg-card"
-            />
           </div>
         </div>
       </header>
       <AppDetails application={appShortcuts} keymap={keymap} />
-    </>
+      {relatedApps.length > 0 && category && (
+        <section
+          aria-labelledby="related-title"
+          className="no-print full-band -mb-8 bg-muted py-10 md:-mb-10 md:py-14"
+        >
+          <div className="flex items-baseline justify-between gap-4">
+            <h2
+              id="related-title"
+              className="text-2xl font-bold tracking-tight md:text-3xl"
+            >
+              More {category.name.toLowerCase().replace("ai ", "AI ")} shortcuts
+            </h2>
+            <Link
+              href={`/categories/${category.slug}`}
+              className="shrink-0 text-sm font-medium underline underline-offset-4"
+            >
+              See all
+            </Link>
+          </div>
+          <ul className="mt-5 grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+            {relatedApps.map((app) => (
+              <li key={app.slug} className="key-tile">
+                <Link
+                  href={`/apps/${app.slug}/${serializeKeymap(app.keymaps[0])}`}
+                  className="flex items-center gap-3.5 rounded-[inherit] px-3.5 py-3"
+                >
+                  <AppIcon
+                    icon={app.icon}
+                    appName={app.name}
+                    size="md"
+                    className="size-11 rounded-xl [&_img]:object-contain"
+                  />
+                  <span className="min-w-0">
+                    <span className="block truncate font-display text-[17px] font-semibold">
+                      {app.name} shortcuts
+                    </span>
+                    <span className="block text-[13px] text-muted-foreground">
+                      {countShortcuts(app.keymaps[0])} shortcuts
+                    </span>
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+    </div>
   );
 }
 

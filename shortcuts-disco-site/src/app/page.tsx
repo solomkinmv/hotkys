@@ -1,15 +1,16 @@
 import { ApplicationList } from "@/components/list/application-list";
-import { getAppSummaries } from "@/lib/shortcuts";
+import { HeroKeyboard } from "@/components/home/hero-keyboard";
+import { getAllShortcuts, getAppSummaries } from "@/lib/shortcuts";
+import { getHeroDemos } from "@/lib/hero-demos";
 import { Metadata } from "next";
 import {
   createCanonical,
+  createHomeJsonLd,
   createOpenGraph,
-  createOrganizationJsonLd,
 } from "@/lib/seo-utils";
 import { JsonLd } from "@/components/seo/json-ld";
-import { HeroImage } from "@/components/ui/hero-image";
 import Link from "next/link";
-import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 /** "70+" for 74 apps: stays true as the catalog grows between edits. */
@@ -27,70 +28,57 @@ export const metadata: Metadata = {
 const AllApplicationsPage = () => {
   return (
     <div className="mx-auto max-w-6xl">
-      <JsonLd data={createOrganizationJsonLd()} />
+      <JsonLd data={createHomeJsonLd()} />
       <section
         aria-labelledby="hero-title"
-        className="hero-enter grid items-center gap-4 pb-10 md:grid-cols-[1.05fr_1fr] md:gap-8"
+        className="full-band -mt-8 bg-field pt-6 pb-8 text-field-foreground md:-mt-10 md:pt-8 md:pb-10"
       >
-        <div className="py-4 md:py-6">
-          <h1
-            id="hero-title"
-            className="mb-5 flex items-center gap-2 text-sm font-medium text-muted-foreground"
-          >
-            <span
-              className="inline-flex size-6 items-center justify-center rounded-md border bg-card font-mono text-xs"
-              aria-hidden="true"
+        <HeroKeyboard demos={getHeroDemos(getAllShortcuts().applications)}>
+          <div>
+            <h1
+              id="hero-title"
+              className="text-[clamp(2.6rem,5.6vw,4.5rem)] leading-[0.98] font-bold tracking-[-0.025em] text-balance"
             >
-              ⌘
-            </span>
-            Keyboard shortcut cheat sheets for {APP_COUNT_LABEL} apps
-          </h1>
-          <p className="max-w-xl text-[clamp(2.75rem,5.5vw,4.25rem)] leading-[1.06] font-semibold tracking-[-0.065em]">
-            Less clicking.
-            <span className="block text-brand">More clacking.</span>
-          </p>
-          <p className="mt-6 max-w-md text-base leading-relaxed text-muted-foreground">
-            Find the right keyboard shortcuts for your favorite apps. Keep them
-            close. Make them second nature.
-          </p>
-          <div className="mt-8 flex flex-wrap items-center gap-3">
-            <Button asChild size="lg" className="rounded-xl">
-              <a href="#applications">
-                Explore apps <ArrowDown className="size-4" aria-hidden="true" />
-              </a>
+              Keyboard shortcuts for {APP_COUNT_LABEL} apps
+            </h1>
+            <p className="mt-4 max-w-md text-base leading-relaxed md:text-lg">
+              Free cheat sheets for Mac, Windows, and Linux. Look one up, search
+              it, print it.
+            </p>
+          </div>
+        </HeroKeyboard>
+      </section>
+      <ApplicationList applications={getAppSummaries()} />
+      <section className="full-band mt-16 -mb-8 bg-muted py-12 md:-mb-10 md:py-16">
+        <div className="grid gap-10 md:grid-cols-2 md:gap-16">
+          <div>
+            <h2 className="text-3xl font-bold tracking-tight">
+              Run shortcuts from Raycast
+            </h2>
+            <p className="mt-3 max-w-md leading-relaxed text-muted-foreground">
+              The free extension finds the shortcuts for the app you’re in, and
+              can press the keys for you.
+            </p>
+            <Button asChild size="lg" className="mt-6">
+              <Link href="/raycast-extension">See the Raycast extension</Link>
             </Button>
-            <Button asChild variant="ghost" className="rounded-xl">
-              <Link href="/raycast-extension">
-                Get the Raycast extension{" "}
+          </div>
+          <div>
+            <h2 className="text-3xl font-bold tracking-tight">
+              Spotted a missing shortcut?
+            </h2>
+            <p className="mt-3 max-w-md leading-relaxed text-muted-foreground">
+              The whole catalog is open source. Fix a key or add an app on
+              GitHub and it shows up here for everyone.
+            </p>
+            <Button asChild size="lg" variant="outline" className="mt-6">
+              <Link href="https://github.com/solomkinmv/hotkys">
+                Contribute on GitHub{" "}
                 <ArrowUpRight className="size-4" aria-hidden="true" />
               </Link>
             </Button>
           </div>
         </div>
-        <div className="relative mx-auto w-full max-w-lg md:max-w-none">
-          <HeroImage
-            alt="Angled Q, W, E, A, and S keycaps in staggered keyboard rows, with an orange A key"
-            sizes="(max-width: 767px) 85vw, 560px"
-            className="mx-auto h-52 w-auto object-contain sm:h-72 md:h-auto md:w-full"
-          />
-        </div>
-      </section>
-      <ApplicationList applications={getAppSummaries()} />
-      <section className="mt-12 flex flex-col gap-5 border-t pt-8 pb-4 sm:flex-row sm:items-center sm:justify-between">
-        <div>
-          <h2 className="text-lg font-semibold tracking-tight">
-            Built for your everyday apps.
-          </h2>
-          <p className="mt-1 text-sm text-muted-foreground">
-            Free to browse. Open source. Better with your contributions.
-          </p>
-        </div>
-        <Button asChild variant="outline" className="rounded-xl">
-          <Link href="https://github.com/solomkinmv/hotkys">
-            Contribute a shortcut{" "}
-            <ArrowUpRight className="size-4" aria-hidden="true" />
-          </Link>
-        </Button>
       </section>
     </div>
   );

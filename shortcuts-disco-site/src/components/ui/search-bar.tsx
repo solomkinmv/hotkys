@@ -39,7 +39,7 @@ const SearchBar = ({ onChange, className, ...props }: SearchBarProps) => {
         ref={inputRef}
         {...props}
       />
-      <KbdGroup className="absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none">
+      <KbdGroup className="hidden sm:inline-flex absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none">
         <Kbd>⌘</Kbd>
         <Kbd>K</Kbd>
       </KbdGroup>
