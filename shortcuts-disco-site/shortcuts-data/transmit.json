@@ -17,7 +17,7 @@
           "shortcuts": [
             {
               "title": "Preferences…",
-              "key": "cmd"
+              "key": "cmd+,"
             },
             {
               "title": "Hide Transmit",

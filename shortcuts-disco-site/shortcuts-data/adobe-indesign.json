@@ -168,11 +168,11 @@
           "shortcuts": [
             {
               "title": "Decrease scale by 1%",
-              "key": "cmd"
+              "key": "cmd+,"
             },
             {
               "title": "Decrease scale by 5%",
-              "key": "opt+cmd"
+              "key": "opt+cmd+,"
             },
             {
               "title": "Increase scale by 1%",
@@ -646,11 +646,11 @@
           "shortcuts": [
             {
               "title": "Decrease scale by 1%",
-              "key": "ctrl"
+              "key": "ctrl+,"
             },
             {
               "title": "Decrease scale by 5%",
-              "key": "ctrl+alt"
+              "key": "ctrl+alt+,"
             },
             {
               "title": "Increase scale by 1%",

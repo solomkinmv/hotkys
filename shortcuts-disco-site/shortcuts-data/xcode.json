@@ -254,7 +254,7 @@
           "shortcuts": [
             {
               "title": "Preferences",
-              "key": "cmd"
+              "key": "cmd+,"
             },
             {
               "title": "Tab",
@@ -276,7 +276,7 @@
           "shortcuts": [
             {
               "title": "Code sense complete list",
-              "key": "ctrl"
+              "key": "ctrl+,"
             }
           ]
         }

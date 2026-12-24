@@ -187,7 +187,7 @@
             },
             {
               "title": "Forward Cycle through Main Nodes",
-              "key": "opt"
+              "key": "opt+,"
             },
             {
               "title": "Backward Cycle through Main Nodes",
@@ -249,7 +249,7 @@
             },
             {
               "title": "Move All Nodes to Left/Top",
-              "key": "ctrl+opt+cmd"
+              "key": "ctrl+opt+cmd+,"
             },
             {
               "title": "Sort Nodes by Task State",

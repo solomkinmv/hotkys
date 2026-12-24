@@ -170,11 +170,11 @@
             },
             {
               "title": "Cycle to previous or next item in active viewer...",
-              "key": "shift"
+              "key": "shift+,"
             },
             {
               "title": "Cycle to previous or next panel in active frame...",
-              "key": "shift+opt"
+              "key": "shift+opt+,"
             }
           ]
         },
@@ -615,7 +615,7 @@
             },
             {
               "title": "Set In point or Out point by time-stretching",
-              "key": "shift+cmd"
+              "key": "shift+cmd+,"
             },
             {
               "title": "Move selected layers so that their In point is ...",
@@ -936,11 +936,11 @@
             },
             {
               "title": "Decrease or increase font size of selected text...",
-              "key": "shift+cmd"
+              "key": "shift+cmd+,"
             },
             {
               "title": "Decrease or increase font size of selected text...",
-              "key": "shift+opt+cmd"
+              "key": "shift+opt+cmd+,"
             },
             {
               "title": "Increase or decrease leading by 2 units",
@@ -1254,11 +1254,11 @@
             },
             {
               "title": "Cycle to previous or next item in active viewer...",
-              "key": "shift"
+              "key": "shift+,"
             },
             {
               "title": "Cycle to previous or next panel in active frame...",
-              "key": "shift+alt"
+              "key": "shift+alt+,"
             }
           ]
         },
@@ -1699,7 +1699,7 @@
             },
             {
               "title": "Set In point or Out point by time-stretching",
-              "key": "ctrl+shift"
+              "key": "ctrl+shift+,"
             },
             {
               "title": "Move selected layers so that their In point is ...",
@@ -2040,11 +2040,11 @@
             },
             {
               "title": "Decrease or increase font size of selected text...",
-              "key": "ctrl+shift"
+              "key": "ctrl+shift+,"
             },
             {
               "title": "Decrease or increase font size of selected text...",
-              "key": "ctrl+shift+alt"
+              "key": "ctrl+shift+alt+,"
             },
             {
               "title": "Increase or decrease leading by 2 units",

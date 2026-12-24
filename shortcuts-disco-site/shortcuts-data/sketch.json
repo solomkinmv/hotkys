@@ -93,7 +93,7 @@
             },
             {
               "title": "Open Preferences window",
-              "key": "cmd"
+              "key": "cmd+,"
             },
             {
               "title": "Hide Sketch",
@@ -291,7 +291,7 @@
             },
             {
               "title": "Decrease font size",
-              "key": "opt+cmd"
+              "key": "opt+cmd+-"
             },
             {
               "title": "Increase character spacing",
