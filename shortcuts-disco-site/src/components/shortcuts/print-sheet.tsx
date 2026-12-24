@@ -57,15 +57,17 @@ export function PrintSheet({
         <div key={columnIndex} className="print-column">
           {column.map((section) => (
             <section key={section.title}>
-              <h2>{section.title}</h2>
               {section.hotkeys.map((shortcut, index) => (
-                <div key={index} className="print-row">
-                  <span>{shortcut.title}</span>
-                  <ShortcutMethod
-                    shortcut={shortcut}
-                    platforms={platforms}
-                    compact
-                  />
+                <div key={index} className="print-line">
+                  {index === 0 && <h2>{section.title}</h2>}
+                  <div className="print-row">
+                    <span>{shortcut.title}</span>
+                    <ShortcutMethod
+                      shortcut={shortcut}
+                      platforms={platforms}
+                      compact
+                    />
+                  </div>
                 </div>
               ))}
             </section>
