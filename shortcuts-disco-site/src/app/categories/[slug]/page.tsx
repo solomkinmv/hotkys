@@ -75,14 +75,20 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-/** The first shortcut with keys from each of the app's first sections. */
+/**
+ * One shortcut from each of the app's first sections, then a second from each,
+ * and so on, until there are enough. Multi-step shortcuts are left out.
+ */
 function sampleShortcuts({ keymaps: [keymap] }: AppShortcuts) {
   return keymap.sections
-    .flatMap(
-      (section) =>
-        section.hotkeys.find((hotkey) => hotkey.sequence.length === 1) ?? [],
+    .flatMap((section, sectionIndex) =>
+      section.hotkeys
+        .filter((hotkey) => hotkey.sequence.length === 1)
+        .map((hotkey, round) => ({ hotkey, round, sectionIndex })),
     )
-    .slice(0, SAMPLE_SIZE);
+    .sort((a, b) => a.round - b.round || a.sectionIndex - b.sectionIndex)
+    .slice(0, SAMPLE_SIZE)
+    .map(({ hotkey }) => hotkey);
 }
 
 export default async function CategoryPage({ params }: Props) {

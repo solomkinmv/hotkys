@@ -260,12 +260,17 @@ describe("AppDetails", () => {
     });
     act(() => notifyResize());
     expect(sheet.getAttribute("data-columns")).toBe("3");
+    fireEvent.click(screen.getByLabelText("Column settings"));
+    const slider = screen.getByRole("slider");
+    expect(slider.getAttribute("aria-valuemax")).toBe("3");
+    expect(slider.getAttribute("aria-valuenow")).toBe("3");
     Object.defineProperty(sheet, "clientWidth", {
       configurable: true,
       value: 280,
     });
     act(() => notifyResize());
     expect(sheet.getAttribute("data-columns")).toBe("1");
+    expect(screen.queryByLabelText("Column settings")).toBeNull();
     expect(updatePreferences).not.toHaveBeenCalled();
     unmount();
     expect(disconnect).toHaveBeenCalled();

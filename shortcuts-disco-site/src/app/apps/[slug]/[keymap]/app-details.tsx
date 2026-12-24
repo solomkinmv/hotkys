@@ -10,6 +10,7 @@ import { serializeKeymap } from "@/lib/model/keymap-utils";
 import { matchesFavorite } from "@/lib/shortcut-core/favorites";
 import { useKeyboardNavigation } from "@/lib/hooks/use-keyboard-navigation";
 import { ShortcutMethod } from "@/components/shortcuts/shortcut-method";
+import { PrintSheet, usePrintSheet } from "@/components/shortcuts/print-sheet";
 import { ShortcutFields } from "@/components/shortcuts/shortcut-fields";
 import { Modifiers } from "@/lib/model/internal/modifiers";
 import React, { Suspense, useEffect, useMemo, useRef, useState } from "react";
@@ -173,6 +174,7 @@ export const AppDetails = ({
   keymap: Keymap;
 }) => {
   const { user } = useAuth();
+  const hasPrintSheet = usePrintSheet();
   const { favorites } = useFavorites();
   const { customizations, refetch: refetchCustomizations } =
     useCustomizations();
@@ -644,7 +646,7 @@ export const AppDetails = ({
       >
         <div className="flex items-baseline justify-between gap-4 border-b-2 border-foreground pb-2">
           <h2 className="text-2xl font-bold tracking-tight">{section.title}</h2>
-          <span className="no-print shrink-0 text-sm text-muted-foreground tabular-nums">
+          <span className="shrink-0 text-sm text-muted-foreground tabular-nums">
             {section.hotkeys.length}
           </span>
         </div>
@@ -676,7 +678,7 @@ export const AppDetails = ({
               key={hotkey.title + currentIndex}
               selected={selectedIndex === currentIndex}
               className={cn(
-                "grid grid-cols-[minmax(0,1fr)_auto] items-start gap-x-5 gap-y-2 border-b px-0 py-2.5 text-[15px] last:border-b hover:bg-muted sm:min-h-13 sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_auto] sm:items-center print-row",
+                "grid grid-cols-[minmax(0,1fr)_auto] items-start gap-x-5 gap-y-2 border-b px-0 py-2.5 text-[15px] last:border-b hover:bg-muted sm:min-h-13 sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_auto] sm:items-center",
                 !canCustomize && "cursor-default",
               )}
               onClick={canCustomize ? openShortcutDialog : undefined}
@@ -743,7 +745,7 @@ export const AppDetails = ({
               <h2 className="text-lg leading-tight font-bold">
                 {section.title}
               </h2>
-              <span className="no-print text-[13px] text-muted-foreground tabular-nums">
+              <span className="text-[13px] text-muted-foreground tabular-nums">
                 {section.hotkeys.length}
               </span>
             </div>
@@ -774,7 +776,7 @@ export const AppDetails = ({
                 return (
                   <div
                     key={hotkey.title + idx}
-                    className="print-row flex flex-wrap items-center gap-x-2 gap-y-1.5 text-sm"
+                    className="flex flex-wrap items-center gap-x-2 gap-y-1.5 text-sm"
                     onClick={canCustomize ? openShortcutDialog : undefined}
                   >
                     <div className="min-w-2/5 flex-1">
@@ -936,7 +938,7 @@ export const AppDetails = ({
             >
               <LayoutGrid className="size-3.5" aria-hidden="true" /> Cheat sheet
             </Button>
-            {viewMode === "cheatsheet" && (
+            {viewMode === "cheatsheet" && maxColumns > MIN_COLUMNS && (
               <Popover>
                 <PopoverTrigger asChild>
                   <Button
@@ -957,9 +959,9 @@ export const AppDetails = ({
                     <Slider
                       aria-label="Cheat sheet columns"
                       min={MIN_COLUMNS}
-                      max={MAX_COLUMNS}
+                      max={maxColumns}
                       step={1}
-                      value={[userColumnCount]}
+                      value={[effectiveColumnCount]}
                       onValueChange={([value]) => setColumnCount(value)}
                     />
                   </div>
@@ -969,44 +971,52 @@ export const AppDetails = ({
           </div>
         </div>
       </div>
-      {viewMode === "list" ? (
-        <>
-          <Sheet open={sectionSheetOpen} onOpenChange={setSectionSheetOpen}>
-            <SheetContent
-              side="left"
-              className="w-64 overflow-y-auto p-6 pt-12"
-            >
-              <SheetTitle className="sr-only">Sections</SheetTitle>
-              <TableOfContents
-                sections={displaySections}
-                sectionRefs={sectionRefs}
-                onSectionClick={() => setSectionSheetOpen(false)}
-              />
-            </SheetContent>
-          </Sheet>
-          {resultCount === 0 ? (
-            emptySearchState
-          ) : (
-            <div className="grid grid-cols-1 gap-6 md:grid-cols-[220px_minmax(0,1fr)] md:gap-10 lg:gap-14 print:block">
-              <div className="hidden min-w-0 md:block">
+      {hasPrintSheet && (
+        <PrintSheet
+          sections={searchResults}
+          platforms={displayKeymap.platforms}
+        />
+      )}
+      <div className={cn(hasPrintSheet && "print:hidden")}>
+        {viewMode === "list" ? (
+          <>
+            <Sheet open={sectionSheetOpen} onOpenChange={setSectionSheetOpen}>
+              <SheetContent
+                side="left"
+                className="w-64 overflow-y-auto p-6 pt-12"
+              >
+                <SheetTitle className="sr-only">Sections</SheetTitle>
                 <TableOfContents
                   sections={displaySections}
                   sectionRefs={sectionRefs}
+                  onSectionClick={() => setSectionSheetOpen(false)}
                 />
+              </SheetContent>
+            </Sheet>
+            {resultCount === 0 ? (
+              emptySearchState
+            ) : (
+              <div className="grid grid-cols-1 gap-6 md:grid-cols-[220px_minmax(0,1fr)] md:gap-10 lg:gap-14">
+                <div className="hidden min-w-0 md:block">
+                  <TableOfContents
+                    sections={displaySections}
+                    sectionRefs={sectionRefs}
+                  />
+                </div>
+                <div className="min-w-0 space-y-12">{appDetails}</div>
               </div>
-              <div className="print-sheet min-w-0 space-y-12">{appDetails}</div>
-            </div>
-          )}
-        </>
-      ) : (
-        <div
-          ref={cheatsheetContainerRef}
-          data-columns={effectiveColumnCount}
-          className="w-full min-w-0"
-        >
-          {resultCount === 0 ? emptySearchState : cheatsheetView}
-        </div>
-      )}
+            )}
+          </>
+        ) : (
+          <div
+            ref={cheatsheetContainerRef}
+            data-columns={effectiveColumnCount}
+            className="w-full min-w-0"
+          >
+            {resultCount === 0 ? emptySearchState : cheatsheetView}
+          </div>
+        )}
+      </div>
       <Dialog
         open={shortcutDialog !== null}
         onOpenChange={(open) => {

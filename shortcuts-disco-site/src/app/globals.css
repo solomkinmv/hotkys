@@ -246,7 +246,10 @@
   }
 }
 
-/* Any cheat sheet prints as a compact multi-column page of shortcuts. */
+/* Cheat sheets print as three compact columns, laid out by PrintSheet. */
+.print-sheet {
+  display: none;
+}
 @media print {
   @page {
     margin: 12mm;
@@ -263,39 +266,78 @@
     --key: 0 0% 100%;
     --key-edge: 0 0% 45%;
   }
-  main,
-  main header {
-    padding-top: 0 !important;
-    padding-bottom: 4mm !important;
-    margin-top: 0 !important;
-  }
   .no-print,
   body > header,
   body > footer {
     display: none !important;
   }
-  .print-sheet {
+  /* Safari sizes vw units by the window, not the paper, so bands go plain. */
+  main,
+  main header {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  /* Safari can only continue plain blocks on the next page. */
+  body {
     display: block !important;
-    columns: 3;
-    column-gap: 6mm;
-    font-size: 9pt;
+    min-height: 0 !important;
   }
-  .print-sheet > * {
-    margin: 0 0 5mm !important;
+  main header h1 {
+    font-size: 22pt !important;
   }
-  .print-sheet h2 {
+  /* Leftover screen spacing would push an empty page out of the printer. */
+  main > div > div {
+    padding-bottom: 0 !important;
+  }
+  .print-sheet {
+    display: block;
+    padding-top: 6mm;
+  }
+  .print-column {
+    float: left;
+    width: 31%;
+  }
+  .print-column + .print-column {
+    margin-left: 3.5%;
+  }
+  .print-column section {
+    margin-bottom: 5mm;
+  }
+  .print-column h2 {
+    margin-bottom: 1mm;
+    border-bottom: 1.5px solid;
+    font-size: 11pt;
+    font-weight: 700;
     break-after: avoid;
   }
   .print-row {
-    min-height: 0 !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2mm;
+    border-bottom: 0.5px solid hsl(var(--border));
+    padding: 2px 0;
+    font-size: 8pt;
+    line-height: 1.25;
     break-inside: avoid;
-    padding: 2px 0 !important;
-    font-size: 8.5pt !important;
+  }
+  .print-row > * {
+    min-width: 0;
+  }
+  .print-row > [role="group"] {
+    max-width: 65%;
+    align-items: flex-end;
+    text-align: right;
+  }
+  .print-row > [role="group"] * {
+    font-size: 7.5pt !important;
+    line-height: 1.2;
   }
   .print-row .keycap {
-    height: 16px;
-    min-width: 16px;
+    height: 15px !important;
+    min-width: 15px !important;
     border-width: 1px;
-    font-size: 8pt;
+    border-radius: 3px;
+    padding-inline: 3px;
   }
 }
