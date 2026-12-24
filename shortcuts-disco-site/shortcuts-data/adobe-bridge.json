@@ -3,6 +3,7 @@
   "name": "Adobe Bridge",
   "slug": "adobe-bridge",
   "source": "https://helpx.adobe.com/bridge/desktop/get-started/keyboard-shortcuts.html",
+  "icon": "icons/adobe-bridge.png",
   "windowsProcessName": "Adobe Bridge",
   "keymaps": [
     {

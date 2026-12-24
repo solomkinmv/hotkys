@@ -4,6 +4,7 @@
   "name": "Microsoft Excel",
   "slug": "microsoft-excel",
   "source": "https://support.microsoft.com/en-us/accessibility/excel/keyboard-shortcuts-in-excel",
+  "icon": "icons/microsoft-excel.png",
   "windowsProcessName": "EXCEL",
   "keymaps": [
     {

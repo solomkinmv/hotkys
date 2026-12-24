@@ -4,6 +4,7 @@
   "name": "Adobe Premiere Pro",
   "slug": "adobe-premiere-pro",
   "source": "https://helpx.adobe.com/premiere/desktop/get-started/keyboard-shortcuts/default-keyboard-shortcuts.html",
+  "icon": "icons/adobe-premiere-pro.png",
   "windowsProcessName": "Adobe Premiere Pro",
   "keymaps": [
     {

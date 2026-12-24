@@ -4,6 +4,7 @@
   "name": "Adobe InCopy",
   "slug": "adobe-incopy",
   "source": "https://helpx.adobe.com/incopy/desktop/get-started/settings-and-preferences/default-keyboard-shortcuts.html",
+  "icon": "icons/adobe-incopy.png",
   "windowsProcessName": "InCopy",
   "keymaps": [
     {

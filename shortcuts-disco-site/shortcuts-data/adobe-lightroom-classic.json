@@ -4,6 +4,7 @@
   "name": "Adobe Lightroom Classic",
   "slug": "adobe-lightroom-classic",
   "source": "https://helpx.adobe.com/lightroom-classic/desktop/introduction-to-lightroom-classic/keyboard-shortcuts.html",
+  "icon": "icons/adobe-lightroom-classic.png",
   "windowsProcessName": "Lightroom",
   "keymaps": [
     {

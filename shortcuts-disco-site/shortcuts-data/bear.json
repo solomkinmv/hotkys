@@ -4,6 +4,7 @@
   "name": "Bear",
   "slug": "bear",
   "source": "https://bear.app/faq/mac-keyboard-shortcuts",
+  "icon": "icons/bear.png",
   "keymaps": [
     {
       "title": "Default",

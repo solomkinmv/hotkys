@@ -4,6 +4,7 @@
   "name": "Adobe Acrobat",
   "slug": "adobe-acrobat",
   "source": "https://helpx.adobe.com/acrobat/desktop/get-started/preferences-and-settings/keyboard-shortcuts.html",
+  "icon": "icons/adobe-acrobat.png",
   "windowsProcessName": "Acrobat",
   "keymaps": [
     {

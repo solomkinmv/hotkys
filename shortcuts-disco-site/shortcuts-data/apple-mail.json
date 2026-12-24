@@ -4,6 +4,7 @@
   "name": "Apple Mail",
   "slug": "apple-mail",
   "source": "https://support.apple.com/guide/mail/keyboard-shortcuts-mlhlb94f262b/mac",
+  "icon": "icons/apple-mail.png",
   "keymaps": [
     {
       "title": "Default",

@@ -4,6 +4,7 @@
   "name": "Script Editor",
   "slug": "script-editor",
   "source": "https://support.apple.com/guide/script-editor/keyboard-shortcuts-scrptedshtcut/mac",
+  "icon": "icons/script-editor.png",
   "keymaps": [
     {
       "title": "Default",

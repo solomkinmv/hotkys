@@ -4,6 +4,7 @@
   "name": "Microsoft OneNote",
   "slug": "microsoft-onenote",
   "source": "https://support.microsoft.com/en-us/accessibility/onenote/keyboard-shortcuts-in-onenote",
+  "icon": "icons/microsoft-onenote.png",
   "windowsProcessName": "ONENOTE",
   "keymaps": [
     {

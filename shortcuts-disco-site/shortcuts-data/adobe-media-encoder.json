@@ -4,6 +4,7 @@
   "name": "Adobe Media Encoder",
   "slug": "adobe-media-encoder",
   "source": "https://helpx.adobe.com/media-encoder/using/default-keyboard-shortcuts.html",
+  "icon": "icons/adobe-media-encoder.png",
   "windowsProcessName": "Adobe Media Encoder",
   "keymaps": [
     {

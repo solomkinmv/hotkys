@@ -4,6 +4,7 @@
   "name": "Apple Podcasts",
   "slug": "apple-podcasts",
   "source": "https://support.apple.com/guide/podcasts/keyboard-shortcuts-podcd31cff4/mac",
+  "icon": "icons/apple-podcasts.png",
   "keymaps": [
     {
       "title": "Default",

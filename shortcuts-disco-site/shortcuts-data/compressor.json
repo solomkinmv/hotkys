@@ -4,6 +4,7 @@
   "name": "Compressor",
   "slug": "compressor",
   "source": "https://support.apple.com/guide/compressor/built-in-keyboard-shortcuts-cpsr9bd33dc0/mac",
+  "icon": "icons/compressor.png",
   "keymaps": [
     {
       "title": "Default",

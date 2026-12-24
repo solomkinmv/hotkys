@@ -4,6 +4,7 @@
   "name": "Photomator",
   "slug": "photomator",
   "source": "https://support.pixelmator.com/photomator-user-guide/keyboard-shortcuts",
+  "icon": "icons/photomator.png",
   "keymaps": [
     {
       "title": "Default",

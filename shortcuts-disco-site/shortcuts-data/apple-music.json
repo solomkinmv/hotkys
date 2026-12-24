@@ -4,6 +4,7 @@
   "name": "Apple Music",
   "slug": "apple-music",
   "source": "https://support.apple.com/guide/music/keyboard-shortcuts-mus1019/mac",
+  "icon": "icons/apple-music.png",
   "keymaps": [
     {
       "title": "Default",

@@ -4,6 +4,7 @@
   "name": "Pages",
   "slug": "pages",
   "source": "https://support.apple.com/guide/pages/keyboard-shortcuts-tanc0ffef022/mac",
+  "icon": "icons/pages.png",
   "keymaps": [
     {
       "title": "Default",

@@ -4,6 +4,7 @@
   "name": "Apple Preview",
   "slug": "apple-preview",
   "source": "https://support.apple.com/guide/preview/keyboard-shortcuts-cpprvw0003/mac",
+  "icon": "icons/apple-preview.png",
   "keymaps": [
     {
       "title": "Default",
