@@ -7,7 +7,7 @@
   },
   "scripts": {
     "dev": "node scripts/dev.mjs",
-    "build": "npm run export-data && npm run optimize-images && next build",
+    "build": "npm run export-data && npm run optimize-images && next build && node --import tsx ./src/lib/write/trailing-slash-pages.ts",
     "lint": "eslint .",
     "test": "jest",
     "test:rls": "node --test supabase/tests/oauth-rls.test.mjs supabase/tests/overlay-quota.test.mjs supabase/tests/private-apps.test.mjs supabase/tests/windows-identifiers.test.mjs",
