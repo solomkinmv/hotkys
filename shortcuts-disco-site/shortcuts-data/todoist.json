@@ -22,7 +22,11 @@
             },
             {
               "title": "Open task Quick Add",
-              "key": "ctrl+cmd+a"
+              "key": "opt+space"
+            },
+            {
+              "title": "Open Quick Ramble",
+              "key": "shift+opt+r"
             }
           ]
         },
@@ -47,7 +51,7 @@
             },
             {
               "title": "Add a task at the top of the list",
-              "comment": "Same key as bottom (verify with official docs)"
+              "key": "shift+a"
             },
             {
               "title": "Add a section",
@@ -56,6 +60,58 @@
             {
               "title": "Switch to the Board view",
               "key": "shift+v"
+            },
+            {
+              "title": "New project",
+              "key": "opt+p"
+            },
+            {
+              "title": "Search",
+              "key": "/"
+            },
+            {
+              "title": "Search",
+              "key": "f"
+            },
+            {
+              "title": "Open Quick Find",
+              "key": "cmd+k"
+            },
+            {
+              "title": "Undo",
+              "key": "cmd+z"
+            },
+            {
+              "title": "Show keyboard shortcuts",
+              "key": "shift+/"
+            },
+            {
+              "title": "Open settings",
+              "key": "cmd+,"
+            },
+            {
+              "title": "Sync",
+              "key": "cmd+s"
+            },
+            {
+              "title": "Print current view",
+              "key": "cmd+p"
+            },
+            {
+              "title": "Zoom in",
+              "key": "cmd+="
+            },
+            {
+              "title": "Zoom out",
+              "key": "cmd+-"
+            },
+            {
+              "title": "Reset zoom",
+              "key": "cmd+0"
+            },
+            {
+              "title": "Collapse or expand all",
+              "key": "opt+cmd+0"
             }
           ]
         },
@@ -93,11 +149,11 @@
           "shortcuts": [
             {
               "title": "Increase task indent (only works inside projects)",
-              "key": "cmd+right"
+              "key": "ctrl+]"
             },
             {
               "title": "Decrease task indent (only works inside projects)",
-              "key": "cmd+left"
+              "key": "ctrl+["
             }
           ]
         },
@@ -121,6 +177,268 @@
               "key": "r"
             }
           ]
+        },
+        {
+          "title": "Navigation",
+          "shortcuts": [
+            {
+              "title": "Go to Inbox",
+              "key": "g i"
+            },
+            {
+              "title": "Go to Today",
+              "key": "g t"
+            },
+            {
+              "title": "Go to Upcoming",
+              "key": "g u"
+            },
+            {
+              "title": "Go to labels",
+              "key": "g l"
+            },
+            {
+              "title": "Go to projects",
+              "key": "g p"
+            },
+            {
+              "title": "Go to section",
+              "key": "g /"
+            },
+            {
+              "title": "Go to Filters & Labels",
+              "key": "g v"
+            },
+            {
+              "title": "Go to Reporting",
+              "key": "g a"
+            },
+            {
+              "title": "Open Inbox",
+              "key": "cmd+1"
+            },
+            {
+              "title": "Open Today",
+              "key": "cmd+2"
+            },
+            {
+              "title": "Open Upcoming",
+              "key": "cmd+3"
+            },
+            {
+              "title": "Open Filters & Labels",
+              "key": "cmd+4"
+            },
+            {
+              "title": "Open Productivity",
+              "key": "o p"
+            },
+            {
+              "title": "Open notifications",
+              "key": "o n"
+            },
+            {
+              "title": "Open help",
+              "key": "o h"
+            },
+            {
+              "title": "Open settings",
+              "key": "o s"
+            },
+            {
+              "title": "Open theme",
+              "key": "o t"
+            },
+            {
+              "title": "Open profile menu",
+              "key": "o u"
+            },
+            {
+              "title": "Open task in its project",
+              "key": "shift+g"
+            },
+            {
+              "title": "Move focus up",
+              "key": "k"
+            },
+            {
+              "title": "Move focus up",
+              "key": "up"
+            },
+            {
+              "title": "Move focus down",
+              "key": "j"
+            },
+            {
+              "title": "Move focus down",
+              "key": "down"
+            },
+            {
+              "title": "Go back",
+              "key": "cmd+["
+            },
+            {
+              "title": "Go forward",
+              "key": "cmd+]"
+            }
+          ]
+        },
+        {
+          "title": "Managing tasks",
+          "shortcuts": [
+            {
+              "title": "Open task view",
+              "key": "enter"
+            },
+            {
+              "title": "Edit task",
+              "key": "cmd+e"
+            },
+            {
+              "title": "Complete task",
+              "key": "e"
+            },
+            {
+              "title": "Set date",
+              "key": "t"
+            },
+            {
+              "title": "Remove date",
+              "key": "shift+t"
+            },
+            {
+              "title": "Set priority 1",
+              "key": "1"
+            },
+            {
+              "title": "Set priority 2",
+              "key": "2"
+            },
+            {
+              "title": "Set priority 3",
+              "key": "3"
+            },
+            {
+              "title": "Set priority 4",
+              "key": "4"
+            },
+            {
+              "title": "Change priority",
+              "key": "y"
+            },
+            {
+              "title": "Comment on task",
+              "key": "c"
+            },
+            {
+              "title": "Add label",
+              "key": "l"
+            },
+            {
+              "title": "Assign task",
+              "key": "shift+r"
+            },
+            {
+              "title": "Move task to",
+              "key": "v"
+            },
+            {
+              "title": "More task actions",
+              "key": "."
+            },
+            {
+              "title": "Select focused task",
+              "key": "x"
+            },
+            {
+              "title": "Delete selected tasks",
+              "key": "cmd+backspace"
+            },
+            {
+              "title": "Copy link to task",
+              "key": "shift+cmd+c"
+            },
+            {
+              "title": "Show or hide sub-tasks",
+              "key": "shift+e"
+            }
+          ]
+        },
+        {
+          "title": "Projects",
+          "shortcuts": [
+            {
+              "title": "Share project",
+              "key": "shift+s"
+            },
+            {
+              "title": "More project actions",
+              "key": "w"
+            },
+            {
+              "title": "Open or close Insights",
+              "key": "i"
+            },
+            {
+              "title": "Scroll to top of task list",
+              "key": "cmd+up"
+            },
+            {
+              "title": "Scroll to bottom of task list",
+              "key": "cmd+down"
+            }
+          ]
+        },
+        {
+          "title": "Calendar and Upcoming",
+          "shortcuts": [
+            {
+              "title": "Go back to today",
+              "key": "shift+opt+y"
+            },
+            {
+              "title": "Next week",
+              "key": "shift+right"
+            },
+            {
+              "title": "Previous week",
+              "key": "shift+left"
+            }
+          ]
+        },
+        {
+          "title": "Move with the keyboard",
+          "shortcuts": [
+            {
+              "title": "Pick up item",
+              "key": "shift+space"
+            },
+            {
+              "title": "Drop item",
+              "key": "space"
+            },
+            {
+              "title": "Put item back",
+              "key": "esc"
+            }
+          ]
+        },
+        {
+          "title": "Windows",
+          "shortcuts": [
+            {
+              "title": "Open current view in new window",
+              "key": "shift+cmd+n"
+            },
+            {
+              "title": "Open Home view in new window",
+              "key": "shift+opt+cmd+n"
+            },
+            {
+              "title": "Keep window on top",
+              "key": "shift+cmd+f"
+            }
+          ]
         }
       ]
     },
@@ -139,7 +457,11 @@
             },
             {
               "title": "Open task Quick Add",
-              "key": "alt+win+q"
+              "key": "ctrl+space"
+            },
+            {
+              "title": "Open Quick Ramble",
+              "key": "shift+alt+r"
             }
           ]
         },
@@ -164,7 +486,7 @@
             },
             {
               "title": "Add a task at the top of the list",
-              "comment": "Same key as bottom (verify with official docs)"
+              "key": "shift+a"
             },
             {
               "title": "Add a section",
@@ -173,6 +495,58 @@
             {
               "title": "Switch to the Board view",
               "key": "shift+v"
+            },
+            {
+              "title": "New project",
+              "key": "alt+p"
+            },
+            {
+              "title": "Search",
+              "key": "/"
+            },
+            {
+              "title": "Search",
+              "key": "f"
+            },
+            {
+              "title": "Open Quick Find",
+              "key": "ctrl+k"
+            },
+            {
+              "title": "Undo",
+              "key": "ctrl+z"
+            },
+            {
+              "title": "Show keyboard shortcuts",
+              "key": "shift+/"
+            },
+            {
+              "title": "Open settings",
+              "key": "ctrl+,"
+            },
+            {
+              "title": "Sync",
+              "key": "ctrl+s"
+            },
+            {
+              "title": "Print current view",
+              "key": "ctrl+p"
+            },
+            {
+              "title": "Zoom in",
+              "key": "ctrl+="
+            },
+            {
+              "title": "Zoom out",
+              "key": "ctrl+-"
+            },
+            {
+              "title": "Reset zoom",
+              "key": "ctrl+0"
+            },
+            {
+              "title": "Collapse or expand all",
+              "key": "ctrl+alt+0"
             }
           ]
         },
@@ -210,11 +584,11 @@
           "shortcuts": [
             {
               "title": "Increase task indent (only works inside projects)",
-              "key": "ctrl+right"
+              "key": "ctrl+]"
             },
             {
               "title": "Decrease task indent (only works inside projects)",
-              "key": "ctrl+left"
+              "key": "ctrl+["
             }
           ]
         },
@@ -236,6 +610,268 @@
             {
               "title": "Sort by assignee",
               "key": "r"
+            }
+          ]
+        },
+        {
+          "title": "Navigation",
+          "shortcuts": [
+            {
+              "title": "Go to Inbox",
+              "key": "g i"
+            },
+            {
+              "title": "Go to Today",
+              "key": "g t"
+            },
+            {
+              "title": "Go to Upcoming",
+              "key": "g u"
+            },
+            {
+              "title": "Go to labels",
+              "key": "g l"
+            },
+            {
+              "title": "Go to projects",
+              "key": "g p"
+            },
+            {
+              "title": "Go to section",
+              "key": "g /"
+            },
+            {
+              "title": "Go to Filters & Labels",
+              "key": "g v"
+            },
+            {
+              "title": "Go to Reporting",
+              "key": "g a"
+            },
+            {
+              "title": "Open Inbox",
+              "key": "ctrl+1"
+            },
+            {
+              "title": "Open Today",
+              "key": "ctrl+2"
+            },
+            {
+              "title": "Open Upcoming",
+              "key": "ctrl+3"
+            },
+            {
+              "title": "Open Productivity",
+              "key": "o p"
+            },
+            {
+              "title": "Open notifications",
+              "key": "o n"
+            },
+            {
+              "title": "Open help",
+              "key": "o h"
+            },
+            {
+              "title": "Open settings",
+              "key": "o s"
+            },
+            {
+              "title": "Open theme",
+              "key": "o t"
+            },
+            {
+              "title": "Open profile menu",
+              "key": "o u"
+            },
+            {
+              "title": "Open task in its project",
+              "key": "shift+g"
+            },
+            {
+              "title": "Move focus up",
+              "key": "k"
+            },
+            {
+              "title": "Move focus up",
+              "key": "up"
+            },
+            {
+              "title": "Move focus down",
+              "key": "j"
+            },
+            {
+              "title": "Move focus down",
+              "key": "down"
+            },
+            {
+              "title": "Go back",
+              "key": "alt+left"
+            },
+            {
+              "title": "Go forward",
+              "key": "alt+right"
+            }
+          ]
+        },
+        {
+          "title": "Managing tasks",
+          "shortcuts": [
+            {
+              "title": "Open task view",
+              "key": "enter"
+            },
+            {
+              "title": "Edit task",
+              "key": "ctrl+e"
+            },
+            {
+              "title": "Complete task",
+              "key": "e"
+            },
+            {
+              "title": "Set date",
+              "key": "t"
+            },
+            {
+              "title": "Remove date",
+              "key": "shift+t"
+            },
+            {
+              "title": "Set priority 1",
+              "key": "1"
+            },
+            {
+              "title": "Set priority 2",
+              "key": "2"
+            },
+            {
+              "title": "Set priority 3",
+              "key": "3"
+            },
+            {
+              "title": "Set priority 4",
+              "key": "4"
+            },
+            {
+              "title": "Change priority",
+              "key": "y"
+            },
+            {
+              "title": "Comment on task",
+              "key": "c"
+            },
+            {
+              "title": "Add label",
+              "key": "l"
+            },
+            {
+              "title": "Assign task",
+              "key": "shift+r"
+            },
+            {
+              "title": "Move task to",
+              "key": "v"
+            },
+            {
+              "title": "More task actions",
+              "key": "."
+            },
+            {
+              "title": "Select focused task",
+              "key": "x"
+            },
+            {
+              "title": "Delete selected tasks",
+              "key": "shift+delete"
+            },
+            {
+              "title": "Copy link to task",
+              "key": "ctrl+shift+c"
+            },
+            {
+              "title": "Show or hide sub-tasks",
+              "key": "shift+e"
+            }
+          ]
+        },
+        {
+          "title": "Projects",
+          "shortcuts": [
+            {
+              "title": "Share project",
+              "key": "shift+s"
+            },
+            {
+              "title": "More project actions",
+              "key": "w"
+            },
+            {
+              "title": "Open or close Insights",
+              "key": "i"
+            },
+            {
+              "title": "Scroll to top of task list",
+              "key": "ctrl+home"
+            },
+            {
+              "title": "Scroll to bottom of task list",
+              "key": "ctrl+end"
+            }
+          ]
+        },
+        {
+          "title": "Calendar and Upcoming",
+          "shortcuts": [
+            {
+              "title": "Go back to today",
+              "key": "t"
+            },
+            {
+              "title": "Go back to today",
+              "key": "shift+alt+y"
+            },
+            {
+              "title": "Next week",
+              "key": "shift+right"
+            },
+            {
+              "title": "Previous week",
+              "key": "shift+left"
+            }
+          ]
+        },
+        {
+          "title": "Move with the keyboard",
+          "shortcuts": [
+            {
+              "title": "Pick up item",
+              "key": "shift+space"
+            },
+            {
+              "title": "Drop item",
+              "key": "space"
+            },
+            {
+              "title": "Put item back",
+              "key": "esc"
+            }
+          ]
+        },
+        {
+          "title": "Windows",
+          "shortcuts": [
+            {
+              "title": "Open current view in new window",
+              "key": "ctrl+shift+n"
+            },
+            {
+              "title": "Open Home view in new window",
+              "key": "ctrl+shift+alt+n"
+            },
+            {
+              "title": "Keep window on top",
+              "key": "ctrl+f11"
             }
           ]
         }

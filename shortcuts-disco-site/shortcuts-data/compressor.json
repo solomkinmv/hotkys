@@ -1,0 +1,135 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.apple.Compressor",
+  "name": "Compressor",
+  "slug": "compressor",
+  "source": "https://support.apple.com/guide/compressor/built-in-keyboard-shortcuts-cpsr9bd33dc0/mac",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "General",
+          "shortcuts": [
+            {
+              "title": "Add file",
+              "key": "cmd+i"
+            },
+            {
+              "title": "Add image sequence",
+              "key": "opt+cmd+i"
+            },
+            {
+              "title": "Add surround sound group",
+              "key": "ctrl+cmd+i"
+            },
+            {
+              "title": "Move up in job list",
+              "key": "up"
+            },
+            {
+              "title": "Move down in job list",
+              "key": "down"
+            },
+            {
+              "title": "Play or pause",
+              "key": "space"
+            },
+            {
+              "title": "Play in reverse",
+              "key": "j"
+            },
+            {
+              "title": "Stop playback",
+              "key": "k"
+            },
+            {
+              "title": "Play forward",
+              "key": "l"
+            },
+            {
+              "title": "Set In point",
+              "key": "i"
+            },
+            {
+              "title": "Set Out point",
+              "key": "o"
+            },
+            {
+              "title": "Add marker",
+              "key": "m"
+            },
+            {
+              "title": "Go to previous marker or In/Out point",
+              "key": "ctrl+;"
+            },
+            {
+              "title": "Go to next marker or In/Out point",
+              "key": "ctrl+'"
+            },
+            {
+              "title": "Start batch",
+              "key": "cmd+b"
+            }
+          ]
+        },
+        {
+          "title": "Windows",
+          "shortcuts": [
+            {
+              "title": "Show Current view",
+              "key": "cmd+1"
+            },
+            {
+              "title": "Show Active view",
+              "key": "cmd+2"
+            },
+            {
+              "title": "Show Completed view",
+              "key": "cmd+3"
+            },
+            {
+              "title": "Show or hide inspector",
+              "key": "cmd+4"
+            },
+            {
+              "title": "Show or hide Presets and Locations",
+              "key": "cmd+5"
+            },
+            {
+              "title": "Show Presets",
+              "key": "shift+cmd+1"
+            },
+            {
+              "title": "Show Locations",
+              "key": "shift+cmd+2"
+            },
+            {
+              "title": "Show Errors & Warnings",
+              "key": "cmd+e"
+            },
+            {
+              "title": "Open settings",
+              "key": "cmd+,"
+            },
+            {
+              "title": "Minimize window",
+              "key": "cmd+m"
+            },
+            {
+              "title": "Close window",
+              "key": "cmd+w"
+            },
+            {
+              "title": "Quit Compressor",
+              "key": "cmd+q"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

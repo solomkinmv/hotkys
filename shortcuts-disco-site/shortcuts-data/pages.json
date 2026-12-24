@@ -1,0 +1,832 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.apple.iWork.Pages",
+  "name": "Pages",
+  "slug": "pages",
+  "source": "https://support.apple.com/guide/pages/keyboard-shortcuts-tanc0ffef022/mac",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "General",
+          "shortcuts": [
+            {
+              "title": "New document",
+              "key": "cmd+n"
+            },
+            {
+              "title": "New document in another language",
+              "key": "opt+cmd+n"
+            },
+            {
+              "title": "Open document",
+              "key": "cmd+o"
+            },
+            {
+              "title": "Toggle Screen View",
+              "key": "shift+cmd+r"
+            },
+            {
+              "title": "Open Page Setup",
+              "key": "shift+cmd+p"
+            },
+            {
+              "title": "Show or hide layout boundaries",
+              "key": "shift+cmd+l"
+            },
+            {
+              "title": "Show or hide formatting characters",
+              "key": "shift+cmd+i"
+            },
+            {
+              "title": "Save",
+              "key": "cmd+s"
+            },
+            {
+              "title": "Save as",
+              "key": "shift+opt+cmd+s"
+            },
+            {
+              "title": "Duplicate",
+              "key": "shift+cmd+s"
+            },
+            {
+              "title": "Print",
+              "key": "cmd+p"
+            },
+            {
+              "title": "Close window",
+              "key": "cmd+w"
+            },
+            {
+              "title": "Close all windows",
+              "key": "opt+cmd+w"
+            },
+            {
+              "title": "Minimize window",
+              "key": "cmd+m"
+            },
+            {
+              "title": "Minimize all windows",
+              "key": "opt+cmd+m"
+            },
+            {
+              "title": "Enter full screen",
+              "key": "ctrl+cmd+f"
+            },
+            {
+              "title": "Zoom in",
+              "key": "shift+cmd+."
+            },
+            {
+              "title": "Zoom out",
+              "key": "shift+cmd+,"
+            },
+            {
+              "title": "Zoom to selection",
+              "key": "shift+cmd+0"
+            },
+            {
+              "title": "Actual size",
+              "key": "cmd+0"
+            },
+            {
+              "title": "Show or hide rulers",
+              "key": "cmd+r"
+            },
+            {
+              "title": "Choose file to insert",
+              "key": "shift+cmd+v"
+            },
+            {
+              "title": "Show Colors window",
+              "key": "shift+cmd+c"
+            },
+            {
+              "title": "Show or hide toolbar",
+              "key": "opt+cmd+t"
+            },
+            {
+              "title": "Show or hide right sidebars",
+              "key": "opt+cmd+i"
+            },
+            {
+              "title": "Open next sidebar tab",
+              "key": "ctrl+`"
+            },
+            {
+              "title": "Open previous sidebar tab",
+              "key": "ctrl+shift+`"
+            },
+            {
+              "title": "Undo",
+              "key": "cmd+z"
+            },
+            {
+              "title": "Redo",
+              "key": "shift+cmd+z"
+            },
+            {
+              "title": "Open settings",
+              "key": "cmd+,"
+            },
+            {
+              "title": "Open user guide",
+              "key": "shift+cmd+/"
+            },
+            {
+              "title": "Hide app",
+              "key": "cmd+h"
+            },
+            {
+              "title": "Hide other apps",
+              "key": "opt+cmd+h"
+            },
+            {
+              "title": "Quit",
+              "key": "cmd+q"
+            },
+            {
+              "title": "Quit and keep windows open",
+              "key": "opt+cmd+q"
+            },
+            {
+              "title": "Start dictation",
+              "comment": "Fn+d"
+            }
+          ]
+        },
+        {
+          "title": "Pages and navigation",
+          "shortcuts": [
+            {
+              "title": "Go to page",
+              "key": "ctrl+cmd+g"
+            },
+            {
+              "title": "Scroll up one page",
+              "key": "pageup"
+            },
+            {
+              "title": "Scroll down one page",
+              "key": "pagedown"
+            },
+            {
+              "title": "Scroll up one page and move cursor",
+              "key": "opt+pageup"
+            },
+            {
+              "title": "Scroll down one page and move cursor",
+              "key": "opt+pagedown"
+            },
+            {
+              "title": "Scroll down one page and move cursor",
+              "key": "ctrl+v"
+            },
+            {
+              "title": "Scroll to start of document",
+              "key": "home"
+            },
+            {
+              "title": "Scroll to end of document",
+              "key": "end"
+            },
+            {
+              "title": "Insert page break",
+              "key": "cmd+enter"
+            },
+            {
+              "title": "Add bookmark",
+              "key": "opt+cmd+b"
+            },
+            {
+              "title": "Add EndNote bibliography",
+              "key": "shift+opt+cmd+e"
+            },
+            {
+              "title": "Enter or exit page template editing",
+              "key": "shift+cmd+e"
+            }
+          ]
+        },
+        {
+          "title": "Review",
+          "shortcuts": [
+            {
+              "title": "Highlight text",
+              "key": "shift+cmd+h"
+            },
+            {
+              "title": "Accept change",
+              "key": "opt+cmd+a"
+            },
+            {
+              "title": "Reject change",
+              "key": "opt+cmd+r"
+            },
+            {
+              "title": "Show or hide word count",
+              "key": "shift+cmd+w"
+            }
+          ]
+        },
+        {
+          "title": "Move through text",
+          "shortcuts": [
+            {
+              "title": "Move one character backward",
+              "key": "left"
+            },
+            {
+              "title": "Move one character backward",
+              "key": "ctrl+b"
+            },
+            {
+              "title": "Move one character forward",
+              "key": "right"
+            },
+            {
+              "title": "Move one character forward",
+              "key": "ctrl+f"
+            },
+            {
+              "title": "Move to line above",
+              "key": "up"
+            },
+            {
+              "title": "Move to line below",
+              "key": "down"
+            },
+            {
+              "title": "Move to beginning of word",
+              "key": "opt+left"
+            },
+            {
+              "title": "Move to beginning of word",
+              "key": "ctrl+opt+b"
+            },
+            {
+              "title": "Move to end of word",
+              "key": "opt+right"
+            },
+            {
+              "title": "Move to end of word",
+              "key": "ctrl+opt+f"
+            },
+            {
+              "title": "Move to beginning of line",
+              "key": "cmd+left"
+            },
+            {
+              "title": "Move to end of line",
+              "key": "cmd+right"
+            },
+            {
+              "title": "Move to beginning of paragraph",
+              "key": "opt+up"
+            },
+            {
+              "title": "Move to end of paragraph",
+              "key": "opt+down"
+            },
+            {
+              "title": "Move to beginning of text area",
+              "key": "cmd+up"
+            },
+            {
+              "title": "Move to end of text area",
+              "key": "cmd+down"
+            },
+            {
+              "title": "Center insertion point in window",
+              "key": "ctrl+l"
+            }
+          ]
+        },
+        {
+          "title": "Select text",
+          "shortcuts": [
+            {
+              "title": "Select all objects and text",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Deselect all objects and text",
+              "key": "shift+cmd+a"
+            },
+            {
+              "title": "Extend selection one character right",
+              "key": "shift+right"
+            },
+            {
+              "title": "Extend selection one character left",
+              "key": "shift+left"
+            },
+            {
+              "title": "Extend selection to end of word",
+              "key": "shift+opt+right"
+            },
+            {
+              "title": "Extend selection to beginning of word",
+              "key": "shift+opt+left"
+            },
+            {
+              "title": "Extend selection to end of line",
+              "key": "shift+cmd+right"
+            },
+            {
+              "title": "Extend selection to beginning of line",
+              "key": "shift+cmd+left"
+            },
+            {
+              "title": "Extend selection to line above",
+              "key": "shift+up"
+            },
+            {
+              "title": "Extend selection to line below",
+              "key": "shift+down"
+            },
+            {
+              "title": "Extend selection to beginning of paragraph",
+              "key": "shift+opt+up"
+            },
+            {
+              "title": "Extend selection to end of paragraph",
+              "key": "shift+opt+down"
+            },
+            {
+              "title": "Extend selection to beginning of text",
+              "key": "shift+cmd+up"
+            },
+            {
+              "title": "Extend selection to beginning of text",
+              "key": "shift+home"
+            },
+            {
+              "title": "Extend selection to end of text",
+              "key": "shift+cmd+down"
+            },
+            {
+              "title": "Extend selection to end of text",
+              "key": "shift+end"
+            }
+          ]
+        },
+        {
+          "title": "Format text",
+          "shortcuts": [
+            {
+              "title": "Show Fonts window",
+              "key": "cmd+t"
+            },
+            {
+              "title": "Bold",
+              "key": "cmd+b"
+            },
+            {
+              "title": "Italic",
+              "key": "cmd+i"
+            },
+            {
+              "title": "Underline",
+              "key": "cmd+u"
+            },
+            {
+              "title": "Increase font size",
+              "key": "cmd+plus"
+            },
+            {
+              "title": "Decrease font size",
+              "key": "cmd+-"
+            },
+            {
+              "title": "Tighten character spacing",
+              "key": "opt+cmd+["
+            },
+            {
+              "title": "Loosen character spacing",
+              "key": "opt+cmd+]"
+            },
+            {
+              "title": "Superscript",
+              "key": "ctrl+cmd+plus"
+            },
+            {
+              "title": "Subscript",
+              "key": "ctrl+cmd+-"
+            },
+            {
+              "title": "Align left",
+              "key": "shift+cmd+["
+            },
+            {
+              "title": "Center text",
+              "key": "shift+cmd+\\"
+            },
+            {
+              "title": "Align right",
+              "key": "shift+cmd+]"
+            },
+            {
+              "title": "Justify text",
+              "key": "shift+opt+cmd+\\"
+            },
+            {
+              "title": "Decrease indent level",
+              "key": "cmd+["
+            },
+            {
+              "title": "Increase indent level",
+              "key": "cmd+]"
+            },
+            {
+              "title": "Decrease list item indent",
+              "key": "shift+tab"
+            },
+            {
+              "title": "Increase list item indent",
+              "key": "tab"
+            },
+            {
+              "title": "Turn text or object into link",
+              "key": "cmd+k"
+            },
+            {
+              "title": "Cut",
+              "key": "cmd+x"
+            },
+            {
+              "title": "Copy",
+              "key": "cmd+c"
+            },
+            {
+              "title": "Paste",
+              "key": "cmd+v"
+            },
+            {
+              "title": "Paste and match destination style",
+              "key": "shift+opt+cmd+v"
+            },
+            {
+              "title": "Copy style",
+              "key": "opt+cmd+c"
+            },
+            {
+              "title": "Paste style",
+              "key": "opt+cmd+v"
+            },
+            {
+              "title": "Insert nonbreaking space",
+              "key": "opt+space"
+            },
+            {
+              "title": "Insert soft line break",
+              "key": "shift+enter"
+            },
+            {
+              "title": "Insert new line after insertion point",
+              "key": "ctrl+o"
+            },
+            {
+              "title": "Show Character Viewer",
+              "key": "ctrl+cmd+space"
+            },
+            {
+              "title": "Transpose characters",
+              "key": "ctrl+t"
+            },
+            {
+              "title": "Insert equation",
+              "key": "opt+cmd+e"
+            }
+          ]
+        },
+        {
+          "title": "Delete text",
+          "shortcuts": [
+            {
+              "title": "Delete previous character",
+              "key": "backspace"
+            },
+            {
+              "title": "Delete previous character",
+              "key": "ctrl+h"
+            },
+            {
+              "title": "Delete next character",
+              "key": "delete"
+            },
+            {
+              "title": "Delete word before insertion point",
+              "key": "opt+backspace"
+            },
+            {
+              "title": "Delete word after insertion point",
+              "key": "opt+delete"
+            },
+            {
+              "title": "Delete text to next paragraph break",
+              "key": "ctrl+k"
+            }
+          ]
+        },
+        {
+          "title": "Find, spelling, and comments",
+          "shortcuts": [
+            {
+              "title": "Find",
+              "key": "cmd+f"
+            },
+            {
+              "title": "Find next",
+              "key": "cmd+g"
+            },
+            {
+              "title": "Find previous",
+              "key": "shift+cmd+g"
+            },
+            {
+              "title": "Use selection for find",
+              "key": "cmd+e"
+            },
+            {
+              "title": "Jump to selection",
+              "key": "cmd+j"
+            },
+            {
+              "title": "Hide Find window",
+              "key": "esc"
+            },
+            {
+              "title": "Look up word",
+              "key": "ctrl+cmd+d"
+            },
+            {
+              "title": "Show word completions",
+              "key": "opt+esc"
+            },
+            {
+              "title": "Check spelling and grammar",
+              "key": "cmd+;"
+            },
+            {
+              "title": "Show Spelling and Grammar window",
+              "key": "shift+cmd+;"
+            },
+            {
+              "title": "New comment",
+              "key": "shift+cmd+k"
+            },
+            {
+              "title": "Save comment",
+              "key": "cmd+enter"
+            },
+            {
+              "title": "Show next comment",
+              "key": "opt+cmd+k"
+            },
+            {
+              "title": "Show previous comment",
+              "key": "shift+opt+cmd+k"
+            }
+          ]
+        },
+        {
+          "title": "Arrange objects",
+          "shortcuts": [
+            {
+              "title": "Send to back",
+              "key": "shift+cmd+b"
+            },
+            {
+              "title": "Send backward",
+              "key": "shift+opt+cmd+b"
+            },
+            {
+              "title": "Bring to front",
+              "key": "shift+cmd+f"
+            },
+            {
+              "title": "Bring forward",
+              "key": "shift+opt+cmd+f"
+            },
+            {
+              "title": "Group",
+              "key": "opt+cmd+g"
+            },
+            {
+              "title": "Ungroup",
+              "key": "shift+opt+cmd+g"
+            },
+            {
+              "title": "Lock",
+              "key": "cmd+l"
+            },
+            {
+              "title": "Unlock",
+              "key": "opt+cmd+l"
+            },
+            {
+              "title": "Mask or unmask image",
+              "key": "shift+cmd+m"
+            },
+            {
+              "title": "Exit text editing and select object",
+              "key": "cmd+enter"
+            },
+            {
+              "title": "Select next object in group",
+              "key": "tab"
+            },
+            {
+              "title": "Select previous object",
+              "key": "shift+tab"
+            },
+            {
+              "title": "Move object ten points left",
+              "key": "shift+left"
+            },
+            {
+              "title": "Move object ten points right",
+              "key": "shift+right"
+            },
+            {
+              "title": "Move object ten points up",
+              "key": "shift+up"
+            },
+            {
+              "title": "Move object ten points down",
+              "key": "shift+down"
+            },
+            {
+              "title": "Draw shape with Pen tool",
+              "key": "shift+opt+cmd+p"
+            },
+            {
+              "title": "Define as text placeholder",
+              "key": "ctrl+opt+cmd+t"
+            },
+            {
+              "title": "Define as media placeholder",
+              "key": "ctrl+opt+cmd+i"
+            }
+          ]
+        },
+        {
+          "title": "Tables",
+          "shortcuts": [
+            {
+              "title": "Add row above",
+              "key": "opt+up"
+            },
+            {
+              "title": "Add row below",
+              "key": "opt+down"
+            },
+            {
+              "title": "Add column to the right",
+              "key": "opt+right"
+            },
+            {
+              "title": "Add column to the left",
+              "key": "opt+left"
+            },
+            {
+              "title": "Insert row at bottom of table",
+              "key": "opt+enter"
+            },
+            {
+              "title": "Select rows of selected cells",
+              "key": "opt+cmd+enter"
+            },
+            {
+              "title": "Select columns of selected cells",
+              "key": "ctrl+cmd+enter"
+            },
+            {
+              "title": "Delete selected rows",
+              "key": "opt+cmd+backspace"
+            },
+            {
+              "title": "Delete selected columns",
+              "key": "ctrl+cmd+backspace"
+            },
+            {
+              "title": "Select next cell",
+              "key": "tab"
+            },
+            {
+              "title": "Select previous cell",
+              "key": "shift+tab"
+            },
+            {
+              "title": "Stop editing and select cell",
+              "key": "cmd+enter"
+            },
+            {
+              "title": "Insert tab in cell",
+              "key": "opt+tab"
+            },
+            {
+              "title": "Open formula editor",
+              "key": "="
+            },
+            {
+              "title": "Auto-align cell content",
+              "key": "opt+cmd+u"
+            },
+            {
+              "title": "Select first populated cell in row",
+              "key": "opt+cmd+left"
+            },
+            {
+              "title": "Select last populated cell in row",
+              "key": "opt+cmd+right"
+            },
+            {
+              "title": "Select first populated cell in column",
+              "key": "opt+cmd+up"
+            },
+            {
+              "title": "Select last populated cell in column",
+              "key": "opt+cmd+down"
+            },
+            {
+              "title": "Extend to first populated cell in row",
+              "key": "shift+opt+cmd+left"
+            },
+            {
+              "title": "Extend to last populated cell in row",
+              "key": "shift+opt+cmd+right"
+            },
+            {
+              "title": "Extend to first populated cell in column",
+              "key": "shift+opt+cmd+up"
+            },
+            {
+              "title": "Extend to last populated cell in column",
+              "key": "shift+opt+cmd+down"
+            },
+            {
+              "title": "Merge cells",
+              "key": "ctrl+cmd+m"
+            },
+            {
+              "title": "Unmerge cells",
+              "key": "ctrl+shift+cmd+m"
+            },
+            {
+              "title": "Add or remove top border",
+              "key": "ctrl+opt+cmd+up"
+            },
+            {
+              "title": "Add or remove bottom border",
+              "key": "ctrl+opt+cmd+down"
+            },
+            {
+              "title": "Add or remove right border",
+              "key": "ctrl+opt+cmd+right"
+            },
+            {
+              "title": "Add or remove left border",
+              "key": "ctrl+opt+cmd+left"
+            },
+            {
+              "title": "Turn on autofill mode",
+              "key": "cmd+\\"
+            },
+            {
+              "title": "Autofill from column before",
+              "key": "ctrl+cmd+\\"
+            },
+            {
+              "title": "Autofill from row above",
+              "key": "opt+cmd+\\"
+            }
+          ]
+        },
+        {
+          "title": "Charts and formulas",
+          "shortcuts": [
+            {
+              "title": "Show or hide chart data editor",
+              "key": "shift+cmd+d"
+            },
+            {
+              "title": "Cycle reference attributes forward",
+              "key": "cmd+k"
+            },
+            {
+              "title": "Cycle reference attributes backward",
+              "key": "shift+cmd+k"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

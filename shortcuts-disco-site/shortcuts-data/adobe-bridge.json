@@ -1,0 +1,431 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "name": "Adobe Bridge",
+  "slug": "adobe-bridge",
+  "source": "https://helpx.adobe.com/bridge/desktop/get-started/keyboard-shortcuts.html",
+  "windowsProcessName": "Adobe Bridge",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "Views and panels",
+          "shortcuts": [
+            {
+              "title": "Go to next view",
+              "key": "cmd+\\"
+            },
+            {
+              "title": "Go to previous view",
+              "key": "shift+cmd+\\"
+            },
+            {
+              "title": "Show or hide panels",
+              "key": "tab"
+            },
+            {
+              "title": "Increase thumbnail size",
+              "key": "cmd+plus"
+            },
+            {
+              "title": "Decrease thumbnail size",
+              "key": "cmd+-"
+            },
+            {
+              "title": "Step up thumbnail size",
+              "key": "shift+cmd+plus"
+            },
+            {
+              "title": "Step down thumbnail size",
+              "key": "shift+cmd+-"
+            },
+            {
+              "title": "Refresh Content panel",
+              "key": "f5"
+            },
+            {
+              "title": "Open help",
+              "key": "cmd+/"
+            }
+          ]
+        },
+        {
+          "title": "Navigation",
+          "shortcuts": [
+            {
+              "title": "Move up a folder",
+              "key": "up"
+            },
+            {
+              "title": "Move down a folder",
+              "key": "down"
+            },
+            {
+              "title": "Move up a level in Folders panel",
+              "key": "cmd+up"
+            },
+            {
+              "title": "Move left one item",
+              "key": "left"
+            },
+            {
+              "title": "Move right one item",
+              "key": "right"
+            },
+            {
+              "title": "Move to first item",
+              "key": "home"
+            },
+            {
+              "title": "Move to last item",
+              "key": "end"
+            },
+            {
+              "title": "Extend selection to the right",
+              "key": "shift+right"
+            },
+            {
+              "title": "Extend selection to the left",
+              "key": "shift+left"
+            },
+            {
+              "title": "Extend selection up",
+              "key": "shift+up"
+            },
+            {
+              "title": "Extend selection down",
+              "key": "shift+down"
+            },
+            {
+              "title": "Rename next file",
+              "key": "tab",
+              "comment": "While renaming a file"
+            },
+            {
+              "title": "Rename previous file",
+              "key": "shift+tab",
+              "comment": "While renaming a file"
+            }
+          ]
+        },
+        {
+          "title": "Ratings and filters",
+          "shortcuts": [
+            {
+              "title": "Switch between 0 and 1 star rating",
+              "key": "cmd+'"
+            },
+            {
+              "title": "Filter by 1 star or higher",
+              "key": "opt+cmd+1"
+            },
+            {
+              "title": "Filter by 2 stars or higher",
+              "key": "opt+cmd+2"
+            },
+            {
+              "title": "Filter by 3 stars or higher",
+              "key": "opt+cmd+3"
+            },
+            {
+              "title": "Filter by 4 stars or higher",
+              "key": "opt+cmd+4"
+            },
+            {
+              "title": "Filter by 5 stars",
+              "key": "opt+cmd+5"
+            },
+            {
+              "title": "Filter by exactly 1 star",
+              "key": "shift+opt+cmd+1"
+            },
+            {
+              "title": "Filter by exactly 2 stars",
+              "key": "shift+opt+cmd+2"
+            },
+            {
+              "title": "Filter by exactly 3 stars",
+              "key": "shift+opt+cmd+3"
+            },
+            {
+              "title": "Filter by exactly 4 stars",
+              "key": "shift+opt+cmd+4"
+            },
+            {
+              "title": "Filter by exactly 5 stars",
+              "key": "shift+opt+cmd+5"
+            },
+            {
+              "title": "Filter by label 1",
+              "key": "opt+cmd+6"
+            },
+            {
+              "title": "Filter by label 2",
+              "key": "opt+cmd+7"
+            },
+            {
+              "title": "Filter by label 3",
+              "key": "opt+cmd+8"
+            },
+            {
+              "title": "Filter by label 4",
+              "key": "opt+cmd+9"
+            },
+            {
+              "title": "Clear filters",
+              "key": "opt+cmd+a"
+            }
+          ]
+        },
+        {
+          "title": "Loupe",
+          "shortcuts": [
+            {
+              "title": "Zoom in with Loupe",
+              "key": "plus"
+            },
+            {
+              "title": "Zoom out with Loupe",
+              "key": "-"
+            },
+            {
+              "title": "Zoom in with all Loupes",
+              "key": "cmd+plus"
+            },
+            {
+              "title": "Zoom out with all Loupes",
+              "key": "cmd+-"
+            }
+          ]
+        },
+        {
+          "title": "Keywords",
+          "shortcuts": [
+            {
+              "title": "Expand keyword",
+              "key": "cmd+right"
+            },
+            {
+              "title": "Collapse keyword",
+              "key": "cmd+left"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Default (Windows)",
+      "platforms": [
+        "windows"
+      ],
+      "sections": [
+        {
+          "title": "Views and panels",
+          "shortcuts": [
+            {
+              "title": "Go to next view",
+              "key": "ctrl+\\"
+            },
+            {
+              "title": "Go to previous view",
+              "key": "ctrl+shift+\\"
+            },
+            {
+              "title": "Show or hide panels",
+              "key": "tab"
+            },
+            {
+              "title": "Increase thumbnail size",
+              "key": "ctrl+plus"
+            },
+            {
+              "title": "Decrease thumbnail size",
+              "key": "ctrl+-"
+            },
+            {
+              "title": "Step up thumbnail size",
+              "key": "ctrl+shift+plus"
+            },
+            {
+              "title": "Step down thumbnail size",
+              "key": "ctrl+shift+-"
+            },
+            {
+              "title": "Refresh Content panel",
+              "key": "f5"
+            },
+            {
+              "title": "Open help",
+              "key": "f1"
+            }
+          ]
+        },
+        {
+          "title": "Navigation",
+          "shortcuts": [
+            {
+              "title": "Move up a folder",
+              "key": "up"
+            },
+            {
+              "title": "Move down a folder",
+              "key": "down"
+            },
+            {
+              "title": "Move up a level in Folders panel",
+              "key": "ctrl+up"
+            },
+            {
+              "title": "Move left one item",
+              "key": "left"
+            },
+            {
+              "title": "Move right one item",
+              "key": "right"
+            },
+            {
+              "title": "Move to first item",
+              "key": "home"
+            },
+            {
+              "title": "Move to last item",
+              "key": "end"
+            },
+            {
+              "title": "Extend selection to the right",
+              "key": "shift+right"
+            },
+            {
+              "title": "Extend selection to the left",
+              "key": "shift+left"
+            },
+            {
+              "title": "Extend selection up",
+              "key": "shift+up"
+            },
+            {
+              "title": "Extend selection down",
+              "key": "shift+down"
+            },
+            {
+              "title": "Rename next file",
+              "key": "tab",
+              "comment": "While renaming a file"
+            },
+            {
+              "title": "Rename previous file",
+              "key": "shift+tab",
+              "comment": "While renaming a file"
+            }
+          ]
+        },
+        {
+          "title": "Ratings and filters",
+          "shortcuts": [
+            {
+              "title": "Switch between 0 and 1 star rating",
+              "key": "ctrl+'"
+            },
+            {
+              "title": "Filter by 1 star or higher",
+              "key": "ctrl+alt+1"
+            },
+            {
+              "title": "Filter by 2 stars or higher",
+              "key": "ctrl+alt+2"
+            },
+            {
+              "title": "Filter by 3 stars or higher",
+              "key": "ctrl+alt+3"
+            },
+            {
+              "title": "Filter by 4 stars or higher",
+              "key": "ctrl+alt+4"
+            },
+            {
+              "title": "Filter by 5 stars",
+              "key": "ctrl+alt+5"
+            },
+            {
+              "title": "Filter by exactly 1 star",
+              "key": "ctrl+shift+alt+1"
+            },
+            {
+              "title": "Filter by exactly 2 stars",
+              "key": "ctrl+shift+alt+2"
+            },
+            {
+              "title": "Filter by exactly 3 stars",
+              "key": "ctrl+shift+alt+3"
+            },
+            {
+              "title": "Filter by exactly 4 stars",
+              "key": "ctrl+shift+alt+4"
+            },
+            {
+              "title": "Filter by exactly 5 stars",
+              "key": "ctrl+shift+alt+5"
+            },
+            {
+              "title": "Filter by label 1",
+              "key": "ctrl+alt+6"
+            },
+            {
+              "title": "Filter by label 2",
+              "key": "ctrl+alt+7"
+            },
+            {
+              "title": "Filter by label 3",
+              "key": "ctrl+alt+8"
+            },
+            {
+              "title": "Filter by label 4",
+              "key": "ctrl+alt+9"
+            },
+            {
+              "title": "Clear filters",
+              "key": "ctrl+alt+a"
+            }
+          ]
+        },
+        {
+          "title": "Loupe",
+          "shortcuts": [
+            {
+              "title": "Zoom in with Loupe",
+              "key": "plus"
+            },
+            {
+              "title": "Zoom out with Loupe",
+              "key": "-"
+            },
+            {
+              "title": "Zoom in with all Loupes",
+              "key": "ctrl+plus"
+            },
+            {
+              "title": "Zoom out with all Loupes",
+              "key": "ctrl+-"
+            }
+          ]
+        },
+        {
+          "title": "Keywords",
+          "shortcuts": [
+            {
+              "title": "Expand keyword",
+              "key": "ctrl+right"
+            },
+            {
+              "title": "Collapse keyword",
+              "key": "ctrl+left"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

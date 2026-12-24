@@ -1,0 +1,892 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.microsoft.onenote.mac",
+  "name": "Microsoft OneNote",
+  "slug": "microsoft-onenote",
+  "source": "https://support.microsoft.com/en-us/accessibility/onenote/keyboard-shortcuts-in-onenote",
+  "windowsProcessName": "ONENOTE",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "Frequently used",
+          "shortcuts": [
+            {
+              "title": "New page",
+              "key": "cmd+n"
+            },
+            {
+              "title": "Open notebook",
+              "key": "cmd+o"
+            },
+            {
+              "title": "Close current notebook",
+              "key": "shift+cmd+w"
+            },
+            {
+              "title": "Undo",
+              "key": "cmd+z"
+            },
+            {
+              "title": "Redo",
+              "key": "cmd+y"
+            },
+            {
+              "title": "Cut",
+              "key": "cmd+x"
+            },
+            {
+              "title": "Copy",
+              "key": "cmd+c"
+            },
+            {
+              "title": "Paste",
+              "key": "cmd+v"
+            },
+            {
+              "title": "Select all items on page",
+              "key": "cmd+a",
+              "comment": "Press again to expand the selection"
+            },
+            {
+              "title": "Select page title",
+              "key": "shift+cmd+t"
+            },
+            {
+              "title": "Sync this notebook",
+              "key": "cmd+s"
+            },
+            {
+              "title": "Sync all notebooks",
+              "key": "shift+cmd+s"
+            },
+            {
+              "title": "Find on page",
+              "key": "cmd+f"
+            },
+            {
+              "title": "Find in all open notebooks",
+              "key": "opt+cmd+f"
+            },
+            {
+              "title": "Full screen",
+              "key": "ctrl+cmd+f"
+            },
+            {
+              "title": "Zoom in",
+              "key": "cmd+plus"
+            },
+            {
+              "title": "Zoom out",
+              "key": "cmd+-"
+            },
+            {
+              "title": "Reset zoom",
+              "key": "cmd+0"
+            },
+            {
+              "title": "Collapse expanded outline",
+              "key": "ctrl+shift+plus"
+            },
+            {
+              "title": "Expand collapsed outline",
+              "key": "ctrl+shift+-"
+            },
+            {
+              "title": "Open selected link",
+              "key": "enter"
+            },
+            {
+              "title": "Open selected link",
+              "key": "shift+enter"
+            },
+            {
+              "title": "Open preferences",
+              "key": "cmd+,"
+            }
+          ]
+        },
+        {
+          "title": "Navigate within pages",
+          "shortcuts": [
+            {
+              "title": "Move one word left",
+              "key": "opt+left"
+            },
+            {
+              "title": "Move one word right",
+              "key": "opt+right"
+            },
+            {
+              "title": "Move to beginning of line",
+              "key": "cmd+left"
+            },
+            {
+              "title": "Move to end of line",
+              "key": "cmd+right"
+            },
+            {
+              "title": "Move up one paragraph",
+              "key": "cmd+up"
+            },
+            {
+              "title": "Move up one paragraph",
+              "key": "opt+up"
+            },
+            {
+              "title": "Move down one paragraph",
+              "key": "cmd+down"
+            },
+            {
+              "title": "Move down one paragraph",
+              "key": "opt+down"
+            },
+            {
+              "title": "Scroll up",
+              "key": "pageup"
+            },
+            {
+              "title": "Scroll down",
+              "key": "pagedown"
+            },
+            {
+              "title": "Move cursor up in current outline",
+              "key": "opt+cmd+up"
+            }
+          ]
+        },
+        {
+          "title": "Edit text and graphics",
+          "shortcuts": [
+            {
+              "title": "Copy formatting",
+              "key": "opt+cmd+c"
+            },
+            {
+              "title": "Paste formatting",
+              "key": "opt+cmd+v"
+            },
+            {
+              "title": "Start bulleted list",
+              "key": "shift+8 space"
+            },
+            {
+              "title": "Start numbered list",
+              "key": "1 space"
+            },
+            {
+              "title": "Start numbered list",
+              "key": "cmd+/"
+            },
+            {
+              "title": "Insert single bullet",
+              "key": "opt+8"
+            },
+            {
+              "title": "Increase indent",
+              "key": "cmd+]"
+            },
+            {
+              "title": "Increase indent",
+              "key": "opt+cmd+right"
+            },
+            {
+              "title": "Decrease indent",
+              "key": "cmd+["
+            },
+            {
+              "title": "Decrease indent",
+              "key": "opt+cmd+left"
+            },
+            {
+              "title": "Superscript",
+              "key": "shift+opt+cmd+="
+            },
+            {
+              "title": "Subscript",
+              "key": "ctrl+opt+cmd+="
+            },
+            {
+              "title": "Insert line break",
+              "key": "shift+enter"
+            },
+            {
+              "title": "Insert current date",
+              "key": "cmd+d"
+            },
+            {
+              "title": "Insert current date and time",
+              "key": "shift+cmd+d"
+            },
+            {
+              "title": "Insert equation",
+              "key": "ctrl+="
+            },
+            {
+              "title": "Smart Lookup",
+              "key": "ctrl+opt+cmd+l"
+            },
+            {
+              "title": "Insert emoji",
+              "key": "ctrl+cmd+space"
+            },
+            {
+              "title": "Delete character to the left",
+              "key": "backspace"
+            },
+            {
+              "title": "Delete character to the right",
+              "key": "delete"
+            },
+            {
+              "title": "Delete word to the left",
+              "key": "opt+backspace"
+            },
+            {
+              "title": "Delete word to the right",
+              "key": "opt+delete"
+            },
+            {
+              "title": "Move selected image or object up",
+              "key": "opt+cmd+up"
+            },
+            {
+              "title": "Move selected image or object down",
+              "key": "opt+cmd+down"
+            }
+          ]
+        },
+        {
+          "title": "Tables",
+          "shortcuts": [
+            {
+              "title": "Create another row",
+              "key": "enter",
+              "comment": "In the end cell of the table"
+            },
+            {
+              "title": "Insert column to the right",
+              "key": "ctrl+cmd+r"
+            },
+            {
+              "title": "Insert column to the left",
+              "key": "ctrl+cmd+l"
+            },
+            {
+              "title": "Insert row below",
+              "key": "cmd+enter"
+            },
+            {
+              "title": "New paragraph in the same cell",
+              "key": "opt+enter"
+            }
+          ]
+        },
+        {
+          "title": "Notebooks and sections",
+          "shortcuts": [
+            {
+              "title": "Previous section",
+              "key": "shift+cmd+["
+            },
+            {
+              "title": "Next section",
+              "key": "shift+cmd+]"
+            },
+            {
+              "title": "Previous page",
+              "key": "cmd+pageup"
+            },
+            {
+              "title": "Next page",
+              "key": "cmd+pagedown"
+            },
+            {
+              "title": "Review open notebooks",
+              "key": "ctrl+g"
+            },
+            {
+              "title": "Move page to another location",
+              "key": "shift+cmd+m"
+            },
+            {
+              "title": "Copy page to another location",
+              "key": "shift+cmd+c"
+            },
+            {
+              "title": "Move focus to page list",
+              "key": "ctrl+cmd+g"
+            },
+            {
+              "title": "Move focus to section list",
+              "key": "ctrl+shift+g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Default (Windows)",
+      "platforms": [
+        "windows"
+      ],
+      "sections": [
+        {
+          "title": "Frequently used",
+          "shortcuts": [
+            {
+              "title": "New OneNote window",
+              "key": "ctrl+m"
+            },
+            {
+              "title": "Create Quick Note",
+              "key": "ctrl+shift+m"
+            },
+            {
+              "title": "Create Quick Note",
+              "key": "alt+win+n"
+            },
+            {
+              "title": "Dock OneNote window",
+              "key": "ctrl+alt+d"
+            },
+            {
+              "title": "Undo",
+              "key": "ctrl+z"
+            },
+            {
+              "title": "Redo",
+              "key": "ctrl+y"
+            },
+            {
+              "title": "Select all on page",
+              "key": "ctrl+a",
+              "comment": "Press again to expand the selection"
+            },
+            {
+              "title": "Cut",
+              "key": "ctrl+x"
+            },
+            {
+              "title": "Copy",
+              "key": "ctrl+c"
+            },
+            {
+              "title": "Paste",
+              "key": "ctrl+v"
+            },
+            {
+              "title": "Paste text only",
+              "key": "ctrl+shift+v"
+            },
+            {
+              "title": "Insert line break",
+              "key": "shift+enter"
+            },
+            {
+              "title": "Check spelling",
+              "key": "f7"
+            },
+            {
+              "title": "Open thesaurus",
+              "key": "shift+f7"
+            },
+            {
+              "title": "Open context menu",
+              "key": "shift+f10"
+            },
+            {
+              "title": "Play audio recording",
+              "key": "ctrl+alt+p"
+            },
+            {
+              "title": "Stop audio recording",
+              "key": "ctrl+alt+s"
+            },
+            {
+              "title": "Skip audio back 10 seconds",
+              "key": "ctrl+alt+y"
+            },
+            {
+              "title": "Skip audio forward 10 seconds",
+              "key": "ctrl+alt+u"
+            }
+          ]
+        },
+        {
+          "title": "Format notes",
+          "shortcuts": [
+            {
+              "title": "Bold",
+              "key": "ctrl+b"
+            },
+            {
+              "title": "Italic",
+              "key": "ctrl+i"
+            },
+            {
+              "title": "Underline",
+              "key": "ctrl+u"
+            },
+            {
+              "title": "Strikethrough",
+              "key": "alt+-"
+            },
+            {
+              "title": "Highlight",
+              "key": "ctrl+alt+h"
+            },
+            {
+              "title": "Superscript",
+              "key": "ctrl+shift+plus"
+            },
+            {
+              "title": "Subscript",
+              "key": "ctrl+shift+-"
+            },
+            {
+              "title": "Copy formatting",
+              "key": "ctrl+alt+c"
+            },
+            {
+              "title": "Paste formatting",
+              "key": "ctrl+alt+v"
+            },
+            {
+              "title": "Insert hyperlink",
+              "key": "ctrl+k"
+            },
+            {
+              "title": "Bulleted list",
+              "key": "ctrl+."
+            },
+            {
+              "title": "Numbered list",
+              "key": "ctrl+/"
+            },
+            {
+              "title": "Heading 1",
+              "key": "ctrl+alt+1"
+            },
+            {
+              "title": "Heading 2",
+              "key": "ctrl+alt+2"
+            },
+            {
+              "title": "Heading 3",
+              "key": "ctrl+alt+3"
+            },
+            {
+              "title": "Heading 4",
+              "key": "ctrl+alt+4"
+            },
+            {
+              "title": "Heading 5",
+              "key": "ctrl+alt+5"
+            },
+            {
+              "title": "Heading 6",
+              "key": "ctrl+alt+6"
+            },
+            {
+              "title": "Clear formatting",
+              "key": "ctrl+shift+n"
+            },
+            {
+              "title": "Increase paragraph indent",
+              "key": "shift+alt+right"
+            },
+            {
+              "title": "Decrease paragraph indent",
+              "key": "shift+alt+left"
+            },
+            {
+              "title": "Align left",
+              "key": "ctrl+l"
+            },
+            {
+              "title": "Align right",
+              "key": "ctrl+r"
+            },
+            {
+              "title": "Increase font size",
+              "key": "ctrl+shift+."
+            },
+            {
+              "title": "Decrease font size",
+              "key": "ctrl+shift+,"
+            },
+            {
+              "title": "Show or hide rule lines",
+              "key": "ctrl+shift+r"
+            }
+          ]
+        },
+        {
+          "title": "Insert",
+          "shortcuts": [
+            {
+              "title": "Insert current date",
+              "key": "shift+alt+d"
+            },
+            {
+              "title": "Insert current date and time",
+              "key": "shift+alt+f"
+            },
+            {
+              "title": "Insert current time",
+              "key": "shift+alt+t"
+            },
+            {
+              "title": "Insert or convert equation",
+              "key": "alt+="
+            }
+          ]
+        },
+        {
+          "title": "Tables",
+          "shortcuts": [
+            {
+              "title": "Insert row below",
+              "key": "ctrl+enter"
+            },
+            {
+              "title": "New paragraph in cell",
+              "key": "alt+enter"
+            },
+            {
+              "title": "Insert column to the right",
+              "key": "ctrl+alt+r"
+            },
+            {
+              "title": "Insert column to the left",
+              "key": "ctrl+alt+e"
+            }
+          ]
+        },
+        {
+          "title": "Tags",
+          "shortcuts": [
+            {
+              "title": "To Do tag",
+              "key": "ctrl+1"
+            },
+            {
+              "title": "Important tag",
+              "key": "ctrl+2"
+            },
+            {
+              "title": "Question tag",
+              "key": "ctrl+3"
+            },
+            {
+              "title": "Remember for later tag",
+              "key": "ctrl+4"
+            },
+            {
+              "title": "Definition tag",
+              "key": "ctrl+5"
+            },
+            {
+              "title": "Highlight tag",
+              "key": "ctrl+6"
+            },
+            {
+              "title": "Contact tag",
+              "key": "ctrl+7"
+            },
+            {
+              "title": "Address tag",
+              "key": "ctrl+8"
+            },
+            {
+              "title": "Phone number tag",
+              "key": "ctrl+9"
+            },
+            {
+              "title": "Remove all tags",
+              "key": "ctrl+0"
+            }
+          ]
+        },
+        {
+          "title": "Outlines",
+          "shortcuts": [
+            {
+              "title": "Show level 1",
+              "key": "shift+alt+1"
+            },
+            {
+              "title": "Expand to level 2",
+              "key": "shift+alt+2"
+            },
+            {
+              "title": "Expand to level 3",
+              "key": "shift+alt+3"
+            },
+            {
+              "title": "Expand to level 4",
+              "key": "shift+alt+4"
+            },
+            {
+              "title": "Expand to level 5",
+              "key": "shift+alt+5"
+            },
+            {
+              "title": "Expand all levels",
+              "key": "shift+alt+0"
+            },
+            {
+              "title": "Expand selected heading",
+              "key": "shift+alt+plus"
+            },
+            {
+              "title": "Collapse selected heading",
+              "key": "shift+alt+-"
+            },
+            {
+              "title": "Move selected paragraphs up",
+              "key": "shift+alt+up"
+            },
+            {
+              "title": "Move selected paragraphs down",
+              "key": "shift+alt+down"
+            }
+          ]
+        },
+        {
+          "title": "Pages",
+          "shortcuts": [
+            {
+              "title": "New page",
+              "key": "ctrl+n"
+            },
+            {
+              "title": "New subpage",
+              "key": "ctrl+shift+alt+n"
+            },
+            {
+              "title": "Toggle full-page view",
+              "key": "f11"
+            },
+            {
+              "title": "Print page",
+              "key": "ctrl+p"
+            },
+            {
+              "title": "Go to page title",
+              "key": "ctrl+shift+t"
+            },
+            {
+              "title": "Expand or collapse page group",
+              "key": "ctrl+shift+8"
+            },
+            {
+              "title": "Increase page list width",
+              "key": "ctrl+shift+["
+            },
+            {
+              "title": "Decrease page list width",
+              "key": "ctrl+shift+]"
+            },
+            {
+              "title": "Increase page tab indent",
+              "key": "ctrl+alt+]"
+            },
+            {
+              "title": "Decrease page tab indent",
+              "key": "ctrl+alt+["
+            },
+            {
+              "title": "Select current page",
+              "key": "ctrl+shift+a"
+            },
+            {
+              "title": "Move or copy page",
+              "key": "ctrl+alt+m"
+            },
+            {
+              "title": "Mark page as unread",
+              "key": "ctrl+q"
+            },
+            {
+              "title": "Go to first visible page tab",
+              "key": "alt+pageup"
+            },
+            {
+              "title": "Go to last visible page tab",
+              "key": "alt+pagedown"
+            },
+            {
+              "title": "Scroll to top of page",
+              "key": "ctrl+home"
+            },
+            {
+              "title": "Scroll to bottom of page",
+              "key": "ctrl+end"
+            },
+            {
+              "title": "Go to next note container",
+              "key": "alt+down"
+            },
+            {
+              "title": "Go back to last page visited",
+              "key": "alt+left"
+            },
+            {
+              "title": "Go forward to next page visited",
+              "key": "alt+right"
+            },
+            {
+              "title": "Zoom in",
+              "key": "ctrl+plus"
+            },
+            {
+              "title": "Zoom out",
+              "key": "ctrl+-"
+            }
+          ]
+        },
+        {
+          "title": "Notebooks and sections",
+          "shortcuts": [
+            {
+              "title": "Open notebook",
+              "key": "ctrl+o"
+            },
+            {
+              "title": "Open section",
+              "key": "ctrl+shift+alt+o"
+            },
+            {
+              "title": "New section",
+              "key": "ctrl+t"
+            },
+            {
+              "title": "Next section",
+              "key": "ctrl+tab"
+            },
+            {
+              "title": "Previous section",
+              "key": "ctrl+shift+tab"
+            },
+            {
+              "title": "Next page in section",
+              "key": "ctrl+pagedown"
+            },
+            {
+              "title": "Previous page in section",
+              "key": "ctrl+pageup"
+            },
+            {
+              "title": "First page in section",
+              "key": "alt+home"
+            },
+            {
+              "title": "Last page in section",
+              "key": "alt+end"
+            },
+            {
+              "title": "Focus current page tab",
+              "key": "ctrl+alt+g"
+            },
+            {
+              "title": "Focus current section tab",
+              "key": "ctrl+shift+g"
+            },
+            {
+              "title": "Focus notebook navigation",
+              "key": "ctrl+g"
+            },
+            {
+              "title": "Sync current notebook",
+              "key": "shift+f9"
+            },
+            {
+              "title": "Sync current notebook",
+              "key": "ctrl+s"
+            },
+            {
+              "title": "Sync all notebooks",
+              "key": "f9"
+            },
+            {
+              "title": "Lock all password-protected sections",
+              "key": "ctrl+alt+l"
+            }
+          ]
+        },
+        {
+          "title": "Search",
+          "shortcuts": [
+            {
+              "title": "Search all notebooks",
+              "key": "ctrl+e"
+            },
+            {
+              "title": "Search current page",
+              "key": "ctrl+f"
+            },
+            {
+              "title": "Next result on page",
+              "key": "f3"
+            },
+            {
+              "title": "Next result on page",
+              "key": "enter"
+            },
+            {
+              "title": "Previous result on page",
+              "key": "shift+f3"
+            }
+          ]
+        },
+        {
+          "title": "Share and Outlook tasks",
+          "shortcuts": [
+            {
+              "title": "Email selected pages",
+              "key": "ctrl+shift+e"
+            },
+            {
+              "title": "Outlook task due today",
+              "key": "ctrl+shift+1"
+            },
+            {
+              "title": "Outlook task due tomorrow",
+              "key": "ctrl+shift+2"
+            },
+            {
+              "title": "Outlook task due this week",
+              "key": "ctrl+shift+3"
+            },
+            {
+              "title": "Outlook task due next week",
+              "key": "ctrl+shift+4"
+            },
+            {
+              "title": "Outlook task with no date",
+              "key": "ctrl+shift+5"
+            },
+            {
+              "title": "Open selected Outlook task",
+              "key": "ctrl+shift+k"
+            },
+            {
+              "title": "Mark Outlook task as complete",
+              "key": "ctrl+shift+9"
+            },
+            {
+              "title": "Delete Outlook task",
+              "key": "ctrl+shift+0"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

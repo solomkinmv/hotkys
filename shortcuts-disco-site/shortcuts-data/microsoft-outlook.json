@@ -3,7 +3,9 @@
   "bundleId": "com.microsoft.Outlook",
   "name": "Microsoft Outlook",
   "slug": "microsoft-outlook",
+  "source": "https://support.microsoft.com/en-us/accessibility/outlook/mac/keyboard-shortcuts-in-outlook-for-mac",
   "icon": "icons/microsoft-outlook.png",
+  "windowsProcessName": "olk",
   "keymaps": [
     {
       "title": "Default",
@@ -69,6 +71,94 @@
             {
               "title": "Switch to notes",
               "key": "cmd+5"
+            },
+            {
+              "title": "Save",
+              "key": "cmd+s"
+            },
+            {
+              "title": "Print",
+              "key": "cmd+p"
+            },
+            {
+              "title": "Undo",
+              "key": "cmd+z"
+            },
+            {
+              "title": "Redo",
+              "key": "cmd+y"
+            },
+            {
+              "title": "Minimize window",
+              "key": "cmd+m"
+            },
+            {
+              "title": "Toggle reading pane on the right",
+              "key": "cmd+\\"
+            },
+            {
+              "title": "Toggle reading pane below",
+              "key": "shift+cmd+\\"
+            },
+            {
+              "title": "Copy item to folder",
+              "key": "shift+cmd+c"
+            },
+            {
+              "title": "Select all items",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Open settings",
+              "key": "cmd+,"
+            },
+            {
+              "title": "Hide Outlook",
+              "key": "cmd+h"
+            },
+            {
+              "title": "Quit Outlook",
+              "key": "cmd+q"
+            },
+            {
+              "title": "Insert emoji",
+              "key": "ctrl+cmd+space"
+            },
+            {
+              "title": "Find text in item",
+              "key": "cmd+f"
+            },
+            {
+              "title": "Find next",
+              "key": "cmd+g"
+            },
+            {
+              "title": "Find previous",
+              "key": "shift+cmd+g"
+            },
+            {
+              "title": "Underline text",
+              "key": "cmd+u"
+            },
+            {
+              "title": "Strikethrough text",
+              "key": "shift+cmd+x"
+            },
+            {
+              "title": "Insert hyperlink",
+              "key": "cmd+k"
+            },
+            {
+              "title": "Increase indent",
+              "key": "shift+cmd+]"
+            },
+            {
+              "title": "Decrease indent",
+              "key": "shift+cmd+["
+            },
+            {
+              "title": "Paste and match style",
+              "key": "shift+opt+cmd+v"
             }
           ]
         },
@@ -118,6 +208,325 @@
             {
               "title": "Create a folder",
               "key": "shift+cmd+n"
+            },
+            {
+              "title": "Send and receive all",
+              "key": "ctrl+cmd+k"
+            },
+            {
+              "title": "Send all messages in Outbox",
+              "key": "shift+cmd+k"
+            },
+            {
+              "title": "Mark as junk",
+              "key": "shift+cmd+j"
+            },
+            {
+              "title": "Mark as not junk",
+              "key": "shift+opt+cmd+j"
+            },
+            {
+              "title": "Mark all messages in folder as read",
+              "key": "opt+cmd+t"
+            },
+            {
+              "title": "Show previous message",
+              "key": "ctrl+["
+            },
+            {
+              "title": "Show next message",
+              "key": "ctrl+]"
+            },
+            {
+              "title": "Go to previous pane",
+              "key": "ctrl+shift+["
+            },
+            {
+              "title": "Go to next pane",
+              "key": "ctrl+shift+]"
+            },
+            {
+              "title": "Increase text display size",
+              "key": "cmd+plus"
+            },
+            {
+              "title": "Decrease text display size",
+              "key": "cmd+-"
+            },
+            {
+              "title": "Delete message",
+              "key": "backspace"
+            },
+            {
+              "title": "Permanently delete message",
+              "key": "shift+backspace"
+            }
+          ]
+        },
+        {
+          "title": "Calendar",
+          "shortcuts": [
+            {
+              "title": "New appointment",
+              "key": "cmd+n"
+            },
+            {
+              "title": "Go to today",
+              "key": "cmd+t"
+            },
+            {
+              "title": "Go to previous day, week, or month",
+              "key": "opt+cmd+left"
+            },
+            {
+              "title": "Go to next day, week, or month",
+              "key": "opt+cmd+right"
+            }
+          ]
+        },
+        {
+          "title": "Follow up",
+          "shortcuts": [
+            {
+              "title": "Flag for today",
+              "key": "ctrl+1"
+            },
+            {
+              "title": "Flag for tomorrow",
+              "key": "ctrl+2"
+            },
+            {
+              "title": "Flag for this week",
+              "key": "ctrl+3"
+            },
+            {
+              "title": "Flag for next week",
+              "key": "ctrl+4"
+            },
+            {
+              "title": "Flag with no due date",
+              "key": "ctrl+5"
+            },
+            {
+              "title": "Flag with custom due date",
+              "key": "ctrl+6"
+            },
+            {
+              "title": "Add reminder",
+              "key": "ctrl+="
+            },
+            {
+              "title": "Mark as complete",
+              "key": "ctrl+0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "New Outlook (Windows)",
+      "platforms": [
+        "windows"
+      ],
+      "sections": [
+        {
+          "title": "Mail",
+          "shortcuts": [
+            {
+              "title": "New message",
+              "key": "ctrl+n"
+            },
+            {
+              "title": "Send message",
+              "key": "ctrl+enter"
+            },
+            {
+              "title": "Reply",
+              "key": "ctrl+r"
+            },
+            {
+              "title": "Reply all",
+              "key": "ctrl+shift+r"
+            },
+            {
+              "title": "Forward",
+              "key": "ctrl+f"
+            },
+            {
+              "title": "Open message in new window",
+              "key": "shift+enter"
+            },
+            {
+              "title": "Mark as read",
+              "key": "ctrl+q"
+            },
+            {
+              "title": "Mark as unread",
+              "key": "ctrl+u"
+            },
+            {
+              "title": "Flag message or mark complete",
+              "comment": "Insert"
+            },
+            {
+              "title": "Delete message",
+              "key": "delete"
+            },
+            {
+              "title": "Permanently delete message",
+              "key": "shift+delete"
+            },
+            {
+              "title": "Next message",
+              "key": "ctrl+shift+."
+            },
+            {
+              "title": "Previous message",
+              "key": "ctrl+shift+,"
+            },
+            {
+              "title": "Go to folder pane",
+              "key": "ctrl+y"
+            },
+            {
+              "title": "Select first message",
+              "key": "ctrl+home"
+            },
+            {
+              "title": "Close message or cancel search",
+              "key": "esc"
+            }
+          ]
+        },
+        {
+          "title": "Edit text",
+          "shortcuts": [
+            {
+              "title": "Bold",
+              "key": "ctrl+b"
+            },
+            {
+              "title": "Italic",
+              "key": "ctrl+i"
+            },
+            {
+              "title": "Underline",
+              "key": "ctrl+u"
+            },
+            {
+              "title": "Insert hyperlink",
+              "key": "ctrl+k"
+            },
+            {
+              "title": "Undo",
+              "key": "ctrl+z"
+            },
+            {
+              "title": "Repeat last action",
+              "key": "ctrl+y"
+            },
+            {
+              "title": "Cut",
+              "key": "ctrl+x"
+            },
+            {
+              "title": "Copy",
+              "key": "ctrl+c"
+            },
+            {
+              "title": "Paste",
+              "key": "ctrl+v"
+            },
+            {
+              "title": "Delete previous word",
+              "key": "ctrl+backspace"
+            }
+          ]
+        },
+        {
+          "title": "Go to",
+          "shortcuts": [
+            {
+              "title": "Mail",
+              "key": "ctrl+1"
+            },
+            {
+              "title": "Calendar",
+              "key": "ctrl+2"
+            },
+            {
+              "title": "Copilot",
+              "key": "ctrl+3"
+            },
+            {
+              "title": "People",
+              "key": "ctrl+4"
+            },
+            {
+              "title": "Show keyboard shortcuts",
+              "key": "shift+/"
+            }
+          ]
+        },
+        {
+          "title": "Calendar",
+          "shortcuts": [
+            {
+              "title": "New event",
+              "key": "ctrl+n"
+            },
+            {
+              "title": "Go to today",
+              "key": "shift+alt+y"
+            },
+            {
+              "title": "Next time period",
+              "key": "ctrl+alt+right"
+            },
+            {
+              "title": "Previous time period",
+              "key": "ctrl+alt+left"
+            },
+            {
+              "title": "Day view",
+              "key": "ctrl+alt+1"
+            },
+            {
+              "title": "Work week view",
+              "key": "ctrl+alt+2"
+            },
+            {
+              "title": "Month view",
+              "key": "ctrl+alt+4"
+            }
+          ]
+        },
+        {
+          "title": "People",
+          "shortcuts": [
+            {
+              "title": "New contact",
+              "key": "ctrl+n"
+            },
+            {
+              "title": "New contact list",
+              "key": "ctrl+l"
+            },
+            {
+              "title": "Search contacts",
+              "key": "ctrl+e"
+            },
+            {
+              "title": "Edit contact",
+              "key": "shift+e"
+            },
+            {
+              "title": "Save contact",
+              "key": "ctrl+s"
+            },
+            {
+              "title": "Select all contacts",
+              "key": "ctrl+a"
             }
           ]
         }

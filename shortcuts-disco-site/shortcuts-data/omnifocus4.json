@@ -3,6 +3,7 @@
   "bundleId": "com.omnigroup.OmniFocus4",
   "name": "OmniFocus 4",
   "slug": "omnifocus4",
+  "source": "https://support.omnigroup.com/documentation/omnifocus/universal/4.8.11/en/commands/",
   "icon": "icons/omnifocus4.png",
   "keymaps": [
     {
@@ -57,6 +58,10 @@
             {
               "title": "Print…",
               "key": "cmd+p"
+            },
+            {
+              "title": "New Folder",
+              "key": "shift+opt+cmd+n"
             }
           ]
         },
@@ -162,6 +167,14 @@
             {
               "title": "Emoji & Symbols",
               "comment": "fn+e"
+            },
+            {
+              "title": "Paste with Original Style",
+              "key": "ctrl+shift+cmd+v"
+            },
+            {
+              "title": "Delete",
+              "key": "cmd+backspace"
             }
           ]
         },
@@ -288,6 +301,18 @@
             {
               "title": "Enter Full Screen",
               "comment": "fn+f"
+            },
+            {
+              "title": "Go back in history",
+              "key": "opt+cmd+["
+            },
+            {
+              "title": "Go forward in history",
+              "key": "opt+cmd+]"
+            },
+            {
+              "title": "Show or hide perspectives bar",
+              "key": "opt+cmd+p"
             }
           ]
         },
@@ -320,6 +345,10 @@
             },
             {
               "title": "Review",
+              "key": "cmd+7"
+            },
+            {
+              "title": "Nearby",
               "key": "cmd+6"
             }
           ]
@@ -366,6 +395,18 @@
             {
               "title": "Smaller",
               "key": "cmd+-"
+            },
+            {
+              "title": "Align left",
+              "key": "shift+cmd+["
+            },
+            {
+              "title": "Align center",
+              "key": "shift+cmd+\\"
+            },
+            {
+              "title": "Align right",
+              "key": "shift+cmd+]"
             }
           ]
         },
@@ -382,7 +423,112 @@
             },
             {
               "title": "Show Quick Entry",
-              "key": "ctrl+shift+opt+space"
+              "key": "ctrl+opt+space"
+            },
+            {
+              "title": "Settings",
+              "key": "cmd+,"
+            },
+            {
+              "title": "Search menus",
+              "key": "shift+cmd+/"
+            },
+            {
+              "title": "Hide OmniFocus",
+              "key": "cmd+h"
+            },
+            {
+              "title": "Hide others",
+              "key": "opt+cmd+h"
+            },
+            {
+              "title": "Quit OmniFocus",
+              "key": "cmd+q"
+            }
+          ]
+        },
+        {
+          "title": "Quick edit",
+          "shortcuts": [
+            {
+              "title": "Mark completed or active",
+              "key": "space"
+            },
+            {
+              "title": "Mark dropped or active",
+              "key": "opt+space"
+            },
+            {
+              "title": "Mark flagged or unflagged",
+              "key": "f"
+            },
+            {
+              "title": "Edit title",
+              "key": "e"
+            },
+            {
+              "title": "Edit title",
+              "key": "cmd+enter"
+            },
+            {
+              "title": "Edit note",
+              "key": "n"
+            },
+            {
+              "title": "Edit project",
+              "key": "p"
+            },
+            {
+              "title": "Edit tags",
+              "key": "t"
+            },
+            {
+              "title": "Edit due date",
+              "key": "d"
+            },
+            {
+              "title": "Edit planned date",
+              "key": "shift+p"
+            },
+            {
+              "title": "Edit defer date",
+              "key": "shift+d"
+            },
+            {
+              "title": "Edit repeat",
+              "key": "r"
+            },
+            {
+              "title": "Edit estimated duration",
+              "key": "shift+t"
+            },
+            {
+              "title": "Edit notifications",
+              "key": "shift+n"
+            },
+            {
+              "title": "Edit completed date",
+              "key": "c"
+            },
+            {
+              "title": "Switch between note and title",
+              "key": "cmd+`"
+            },
+            {
+              "title": "Add item below or end editing",
+              "key": "enter"
+            },
+            {
+              "title": "Add item above selection",
+              "key": "shift+enter"
+            },
+            {
+              "title": "Move to next field",
+              "key": "tab"
+            },
+            {
+              "title": "Move to previous field",
+              "key": "shift+tab"
             }
           ]
         }

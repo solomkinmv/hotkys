@@ -3,6 +3,7 @@
   "bundleId": "com.apple.Notes",
   "name": "Apple Notes",
   "slug": "apple-notes",
+  "source": "https://support.apple.com/guide/notes/keyboard-shortcuts-and-gestures-apd46c25187e/mac",
   "icon": "icons/apple-notes.png",
   "keymaps": [
     {
@@ -28,7 +29,7 @@
             },
             {
               "title": "Show or Hide Folders",
-              "key": "opt+cmd+s"
+              "key": "ctrl+cmd+s"
             },
             {
               "title": "Show Main Notes Window",
@@ -69,6 +70,22 @@
             {
               "title": "Show or Hide Activity List in Shared Note",
               "key": "ctrl+cmd+k"
+            },
+            {
+              "title": "Return to Notes List from Editing",
+              "key": "cmd+enter"
+            },
+            {
+              "title": "Go to a Linked Note",
+              "key": "opt+cmd+]"
+            },
+            {
+              "title": "Return to Note Containing the Link",
+              "key": "opt+cmd+["
+            },
+            {
+              "title": "Create a Quick Note",
+              "comment": "Fn+q"
             }
           ]
         },
@@ -178,6 +195,14 @@
             {
               "title": "Reset Zoom to Default",
               "key": "shift+cmd+0"
+            },
+            {
+              "title": "Insert a Divider Line",
+              "key": "cmd+l"
+            },
+            {
+              "title": "Apply Block Quote Format",
+              "key": "cmd+'"
             }
           ]
         },
@@ -235,6 +260,18 @@
             {
               "title": "Select a Table",
               "key": "cmd+a"
+            },
+            {
+              "title": "Move Down One Row",
+              "key": "enter"
+            },
+            {
+              "title": "Move Up One Row",
+              "key": "shift+enter"
+            },
+            {
+              "title": "Insert Tab Character in Cell",
+              "key": "opt+tab"
             }
           ]
         },
@@ -276,6 +313,10 @@
             {
               "title": "Mark or Unmark a Checklist Item",
               "key": "shift+cmd+u"
+            },
+            {
+              "title": "Add a Soft Line Break in a List Item",
+              "key": "shift+enter"
             }
           ]
         },

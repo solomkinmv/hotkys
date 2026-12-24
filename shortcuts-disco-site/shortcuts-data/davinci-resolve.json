@@ -1,0 +1,2190 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.blackmagic-design.DaVinciResolve",
+  "name": "DaVinci Resolve",
+  "slug": "davinci-resolve",
+  "source": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-15-Keyboard-Shortcuts.pdf",
+  "windowsProcessName": "Resolve",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "Projects and app",
+          "shortcuts": [
+            {
+              "title": "Preferences",
+              "key": "cmd+,"
+            },
+            {
+              "title": "Hide DaVinci Resolve",
+              "key": "cmd+h"
+            },
+            {
+              "title": "Hide others",
+              "key": "opt+cmd+h"
+            },
+            {
+              "title": "Quit",
+              "key": "cmd+q"
+            },
+            {
+              "title": "New timeline",
+              "key": "cmd+n"
+            },
+            {
+              "title": "New bin",
+              "key": "shift+cmd+n"
+            },
+            {
+              "title": "Save project",
+              "key": "cmd+s"
+            },
+            {
+              "title": "Save project as",
+              "key": "shift+cmd+s"
+            },
+            {
+              "title": "Import media",
+              "key": "cmd+i"
+            },
+            {
+              "title": "Import AAF, EDL, or XML timeline",
+              "key": "shift+cmd+i"
+            },
+            {
+              "title": "Export project",
+              "key": "cmd+e"
+            },
+            {
+              "title": "Export AAF or XML",
+              "key": "shift+cmd+o"
+            },
+            {
+              "title": "Update all clips",
+              "key": "shift+opt+u"
+            },
+            {
+              "title": "Update selected clips",
+              "key": "shift+cmd+u"
+            },
+            {
+              "title": "Publish all changes",
+              "key": "shift+opt+t"
+            },
+            {
+              "title": "Publish selected clip changes",
+              "key": "shift+cmd+t"
+            },
+            {
+              "title": "Project Manager",
+              "key": "shift+1"
+            },
+            {
+              "title": "Media page",
+              "key": "shift+2"
+            },
+            {
+              "title": "Cut page",
+              "key": "shift+3"
+            },
+            {
+              "title": "Edit page",
+              "key": "shift+4"
+            },
+            {
+              "title": "Fusion page",
+              "key": "shift+5"
+            },
+            {
+              "title": "Color page",
+              "key": "shift+6"
+            },
+            {
+              "title": "Fairlight page",
+              "key": "shift+7"
+            },
+            {
+              "title": "Deliver page",
+              "key": "shift+8"
+            },
+            {
+              "title": "Project Settings",
+              "key": "shift+9"
+            },
+            {
+              "title": "Keyboard Customization",
+              "key": "opt+cmd+k"
+            }
+          ]
+        },
+        {
+          "title": "Edit",
+          "shortcuts": [
+            {
+              "title": "Undo",
+              "key": "cmd+z"
+            },
+            {
+              "title": "Redo",
+              "key": "shift+cmd+z"
+            },
+            {
+              "title": "Cut",
+              "key": "cmd+x"
+            },
+            {
+              "title": "Copy",
+              "key": "cmd+c"
+            },
+            {
+              "title": "Paste",
+              "key": "cmd+v"
+            },
+            {
+              "title": "Paste attributes",
+              "key": "opt+v"
+            },
+            {
+              "title": "Select all",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Deselect all",
+              "key": "shift+cmd+a"
+            },
+            {
+              "title": "Delete selected",
+              "key": "backspace"
+            },
+            {
+              "title": "Ripple delete",
+              "key": "shift+backspace"
+            },
+            {
+              "title": "Selection mode",
+              "key": "a"
+            },
+            {
+              "title": "Trim edit mode",
+              "key": "t"
+            },
+            {
+              "title": "Blade edit mode",
+              "key": "b"
+            },
+            {
+              "title": "Razor",
+              "key": "cmd+b"
+            },
+            {
+              "title": "Insert",
+              "key": "f9"
+            },
+            {
+              "title": "Overwrite",
+              "key": "f10"
+            },
+            {
+              "title": "Replace",
+              "key": "f11"
+            },
+            {
+              "title": "Place on top",
+              "key": "f12"
+            },
+            {
+              "title": "Fit to fill",
+              "key": "shift+f11"
+            },
+            {
+              "title": "Append at end",
+              "key": "shift+f12"
+            },
+            {
+              "title": "Select clips forward on this track",
+              "key": "y"
+            },
+            {
+              "title": "Select clips forward on all tracks",
+              "key": "opt+y"
+            },
+            {
+              "title": "Select nearest clip or gap",
+              "key": "shift+v"
+            },
+            {
+              "title": "Linked selection",
+              "key": "shift+cmd+l"
+            },
+            {
+              "title": "Link clips",
+              "key": "opt+cmd+l"
+            },
+            {
+              "title": "Enable or disable clip",
+              "key": "d"
+            },
+            {
+              "title": "Split clip",
+              "key": "cmd+\\"
+            },
+            {
+              "title": "Join clips",
+              "key": "opt+\\"
+            },
+            {
+              "title": "Retime clip",
+              "key": "cmd+r"
+            },
+            {
+              "title": "Reset retime",
+              "key": "opt+cmd+r"
+            },
+            {
+              "title": "Add transition",
+              "key": "cmd+t"
+            },
+            {
+              "title": "Match frame",
+              "key": "f"
+            },
+            {
+              "title": "Snapping",
+              "key": "n"
+            },
+            {
+              "title": "Audio scrubbing",
+              "key": "shift+s"
+            }
+          ]
+        },
+        {
+          "title": "Trim",
+          "shortcuts": [
+            {
+              "title": "Dynamic trim mode",
+              "key": "w"
+            },
+            {
+              "title": "Ripple start to playhead",
+              "key": "shift+cmd+["
+            },
+            {
+              "title": "Ripple end to playhead",
+              "key": "shift+cmd+]"
+            },
+            {
+              "title": "Select nearest edit point",
+              "key": "v"
+            },
+            {
+              "title": "Cycle edit point type",
+              "key": "u"
+            },
+            {
+              "title": "Toggle V+A, V, or A",
+              "key": "opt+u"
+            },
+            {
+              "title": "Nudge one frame left",
+              "key": ","
+            },
+            {
+              "title": "Nudge one frame right",
+              "key": "."
+            },
+            {
+              "title": "Multiframe nudge left",
+              "key": "shift+,"
+            },
+            {
+              "title": "Multiframe nudge right",
+              "key": "shift+."
+            },
+            {
+              "title": "Trim start",
+              "key": "shift+["
+            },
+            {
+              "title": "Trim end",
+              "key": "shift+]"
+            },
+            {
+              "title": "Extend edit",
+              "key": "e"
+            },
+            {
+              "title": "Slip audio one frame back",
+              "key": "opt+,"
+            },
+            {
+              "title": "Slip audio one frame forward",
+              "key": "opt+."
+            },
+            {
+              "title": "Slip opposite eye left",
+              "key": "opt+cmd+,"
+            },
+            {
+              "title": "Slip opposite eye right",
+              "key": "opt+cmd+."
+            }
+          ]
+        },
+        {
+          "title": "Track destination and locks",
+          "shortcuts": [
+            {
+              "title": "Video destination V1",
+              "key": "opt+1"
+            },
+            {
+              "title": "Video destination V2",
+              "key": "opt+2"
+            },
+            {
+              "title": "Video destination V3",
+              "key": "opt+3"
+            },
+            {
+              "title": "Video destination V4",
+              "key": "opt+4"
+            },
+            {
+              "title": "Video destination V5",
+              "key": "opt+5"
+            },
+            {
+              "title": "Video destination V6",
+              "key": "opt+6"
+            },
+            {
+              "title": "Video destination V7",
+              "key": "opt+7"
+            },
+            {
+              "title": "Video destination V8",
+              "key": "opt+8"
+            },
+            {
+              "title": "Audio destination A1",
+              "key": "opt+cmd+1"
+            },
+            {
+              "title": "Audio destination A2",
+              "key": "opt+cmd+2"
+            },
+            {
+              "title": "Audio destination A3",
+              "key": "opt+cmd+3"
+            },
+            {
+              "title": "Audio destination A4",
+              "key": "opt+cmd+4"
+            },
+            {
+              "title": "Audio destination A5",
+              "key": "opt+cmd+5"
+            },
+            {
+              "title": "Audio destination A6",
+              "key": "opt+cmd+6"
+            },
+            {
+              "title": "Audio destination A7",
+              "key": "opt+cmd+7"
+            },
+            {
+              "title": "Audio destination A8",
+              "key": "opt+cmd+8"
+            },
+            {
+              "title": "Lock or unlock V1",
+              "key": "shift+opt+1"
+            },
+            {
+              "title": "Lock or unlock V2",
+              "key": "shift+opt+2"
+            },
+            {
+              "title": "Lock or unlock V3",
+              "key": "shift+opt+3"
+            },
+            {
+              "title": "Lock or unlock V4",
+              "key": "shift+opt+4"
+            },
+            {
+              "title": "Lock or unlock V5",
+              "key": "shift+opt+5"
+            },
+            {
+              "title": "Lock or unlock V6",
+              "key": "shift+opt+6"
+            },
+            {
+              "title": "Lock or unlock V7",
+              "key": "shift+opt+7"
+            },
+            {
+              "title": "Lock or unlock V8",
+              "key": "shift+opt+8"
+            },
+            {
+              "title": "Lock or unlock all video tracks",
+              "key": "shift+opt+9"
+            },
+            {
+              "title": "Lock or unlock A1",
+              "key": "shift+opt+f1"
+            },
+            {
+              "title": "Lock or unlock A2",
+              "key": "shift+opt+f2"
+            },
+            {
+              "title": "Lock or unlock A3",
+              "key": "shift+opt+f3"
+            },
+            {
+              "title": "Lock or unlock A4",
+              "key": "shift+opt+f4"
+            },
+            {
+              "title": "Lock or unlock A5",
+              "key": "shift+opt+f5"
+            },
+            {
+              "title": "Lock or unlock A6",
+              "key": "shift+opt+f6"
+            },
+            {
+              "title": "Lock or unlock A7",
+              "key": "shift+opt+f7"
+            },
+            {
+              "title": "Lock or unlock A8",
+              "key": "shift+opt+f8"
+            },
+            {
+              "title": "Lock or unlock all audio tracks",
+              "key": "shift+opt+f9"
+            },
+            {
+              "title": "Auto select V1",
+              "key": "opt+f1"
+            },
+            {
+              "title": "Auto select V2",
+              "key": "opt+f2"
+            },
+            {
+              "title": "Auto select V3",
+              "key": "opt+f3"
+            },
+            {
+              "title": "Auto select V4",
+              "key": "opt+f4"
+            },
+            {
+              "title": "Auto select V5",
+              "key": "opt+f5"
+            },
+            {
+              "title": "Auto select V6",
+              "key": "opt+f6"
+            },
+            {
+              "title": "Auto select V7",
+              "key": "opt+f7"
+            },
+            {
+              "title": "Auto select V8",
+              "key": "opt+f8"
+            },
+            {
+              "title": "Auto select all video tracks",
+              "key": "opt+f9"
+            },
+            {
+              "title": "Auto select A1",
+              "key": "opt+cmd+f1"
+            },
+            {
+              "title": "Auto select A2",
+              "key": "opt+cmd+f2"
+            },
+            {
+              "title": "Auto select A3",
+              "key": "opt+cmd+f3"
+            },
+            {
+              "title": "Auto select A4",
+              "key": "opt+cmd+f4"
+            },
+            {
+              "title": "Auto select A5",
+              "key": "opt+cmd+f5"
+            },
+            {
+              "title": "Auto select A6",
+              "key": "opt+cmd+f6"
+            },
+            {
+              "title": "Auto select A7",
+              "key": "opt+cmd+f7"
+            },
+            {
+              "title": "Auto select A8",
+              "key": "opt+cmd+f8"
+            },
+            {
+              "title": "Auto select all audio tracks",
+              "key": "opt+cmd+f9"
+            }
+          ]
+        },
+        {
+          "title": "Playback",
+          "shortcuts": [
+            {
+              "title": "Play forward",
+              "key": "l"
+            },
+            {
+              "title": "Play reverse",
+              "key": "j"
+            },
+            {
+              "title": "Stop",
+              "key": "k"
+            },
+            {
+              "title": "Fast forward",
+              "key": "shift+l"
+            },
+            {
+              "title": "Fast reverse",
+              "key": "shift+j"
+            },
+            {
+              "title": "Play or pause",
+              "key": "space"
+            },
+            {
+              "title": "Loop or unloop",
+              "key": "cmd+/"
+            },
+            {
+              "title": "Play around current frame",
+              "key": "/"
+            },
+            {
+              "title": "Play in to out",
+              "key": "opt+/"
+            },
+            {
+              "title": "Play to out",
+              "key": "opt+cmd+/"
+            },
+            {
+              "title": "Play around in",
+              "key": "opt+space"
+            },
+            {
+              "title": "Play around out",
+              "key": "shift+space"
+            },
+            {
+              "title": "Step one frame back",
+              "key": "left"
+            },
+            {
+              "title": "Step one frame forward",
+              "key": "right"
+            },
+            {
+              "title": "Step one second back",
+              "key": "shift+left"
+            },
+            {
+              "title": "Step one second forward",
+              "key": "shift+right"
+            },
+            {
+              "title": "Previous clip or edit",
+              "key": "up"
+            },
+            {
+              "title": "Next clip or edit",
+              "key": "down"
+            },
+            {
+              "title": "First frame of clip",
+              "key": ";"
+            },
+            {
+              "title": "Last frame of clip",
+              "key": "'"
+            },
+            {
+              "title": "Previous keyframe",
+              "key": "["
+            },
+            {
+              "title": "Next keyframe",
+              "key": "]"
+            },
+            {
+              "title": "Previous marker",
+              "key": "shift+up"
+            },
+            {
+              "title": "Next marker",
+              "key": "shift+down"
+            },
+            {
+              "title": "Previous gap",
+              "key": "opt+cmd+;"
+            },
+            {
+              "title": "Next gap",
+              "key": "opt+cmd+'"
+            },
+            {
+              "title": "Timeline start",
+              "key": "home"
+            },
+            {
+              "title": "Timeline end",
+              "key": "end"
+            },
+            {
+              "title": "Go to in",
+              "key": "shift+i"
+            },
+            {
+              "title": "Go to out",
+              "key": "shift+o"
+            }
+          ]
+        },
+        {
+          "title": "Mark",
+          "shortcuts": [
+            {
+              "title": "Mark in",
+              "key": "i"
+            },
+            {
+              "title": "Mark out",
+              "key": "o"
+            },
+            {
+              "title": "Clear in",
+              "key": "opt+i"
+            },
+            {
+              "title": "Clear out",
+              "key": "opt+o"
+            },
+            {
+              "title": "Clear in and out",
+              "key": "opt+x"
+            },
+            {
+              "title": "Mark clip",
+              "key": "x"
+            },
+            {
+              "title": "Mark selection",
+              "key": "shift+a"
+            },
+            {
+              "title": "Add keyframe",
+              "key": "cmd+["
+            },
+            {
+              "title": "Add static keyframe",
+              "key": "cmd+]"
+            },
+            {
+              "title": "Delete keyframe",
+              "key": "opt+]"
+            },
+            {
+              "title": "Add marker",
+              "key": "m"
+            },
+            {
+              "title": "Modify marker",
+              "key": "shift+m"
+            },
+            {
+              "title": "Delete marker",
+              "key": "opt+m"
+            },
+            {
+              "title": "Add flag",
+              "key": "g"
+            }
+          ]
+        },
+        {
+          "title": "View",
+          "shortcuts": [
+            {
+              "title": "Source or timeline viewer",
+              "key": "q"
+            },
+            {
+              "title": "Source viewer",
+              "key": "cmd+1"
+            },
+            {
+              "title": "Timeline viewer",
+              "key": "cmd+2"
+            },
+            {
+              "title": "Timeline",
+              "key": "cmd+3"
+            },
+            {
+              "title": "Media folders",
+              "key": "cmd+4"
+            },
+            {
+              "title": "Media clips",
+              "key": "cmd+5"
+            },
+            {
+              "title": "Effects",
+              "key": "cmd+6"
+            },
+            {
+              "title": "Edit index",
+              "key": "cmd+7"
+            },
+            {
+              "title": "Inspector",
+              "key": "cmd+9"
+            },
+            {
+              "title": "Zoom to fit",
+              "key": "shift+z"
+            },
+            {
+              "title": "Zoom in",
+              "key": "cmd+="
+            },
+            {
+              "title": "Zoom out",
+              "key": "cmd+-"
+            },
+            {
+              "title": "Viewer actual size",
+              "key": "shift+opt+z"
+            },
+            {
+              "title": "Cinema viewer",
+              "key": "cmd+f"
+            },
+            {
+              "title": "Enhanced viewer",
+              "key": "opt+f"
+            },
+            {
+              "title": "Full screen viewer",
+              "key": "shift+f"
+            },
+            {
+              "title": "Lightbox",
+              "key": "shift+cmd+f"
+            },
+            {
+              "title": "Split screen",
+              "key": "opt+cmd+w"
+            },
+            {
+              "title": "Video scopes on or off",
+              "key": "shift+cmd+w"
+            },
+            {
+              "title": "Proxy on the fly",
+              "key": "cmd+p"
+            },
+            {
+              "title": "Remote grading",
+              "key": "cmd+g"
+            }
+          ]
+        },
+        {
+          "title": "Stills, wipes, and highlight",
+          "shortcuts": [
+            {
+              "title": "Grab still",
+              "key": "opt+cmd+g"
+            },
+            {
+              "title": "Play still",
+              "key": "opt+cmd+f"
+            },
+            {
+              "title": "Previous still",
+              "key": "opt+cmd+p"
+            },
+            {
+              "title": "Next still",
+              "key": "opt+cmd+n"
+            },
+            {
+              "title": "Highlight",
+              "key": "shift+h"
+            },
+            {
+              "title": "Highlight black and white",
+              "key": "shift+opt+h"
+            },
+            {
+              "title": "Highlight difference",
+              "key": "shift+cmd+h"
+            },
+            {
+              "title": "Bypass all grades",
+              "key": "shift+d"
+            },
+            {
+              "title": "Show reference wipe",
+              "key": "cmd+w"
+            },
+            {
+              "title": "Reference wipe mode",
+              "key": "shift+opt+w"
+            },
+            {
+              "title": "Wipe style",
+              "key": "shift+w"
+            },
+            {
+              "title": "Invert wipe",
+              "key": "opt+w"
+            },
+            {
+              "title": "Reference reposition",
+              "key": "shift+opt+r"
+            },
+            {
+              "title": "Window outline",
+              "key": "shift+cmd+c"
+            }
+          ]
+        },
+        {
+          "title": "Color",
+          "shortcuts": [
+            {
+              "title": "Primaries or log color wheels",
+              "key": "opt+z"
+            },
+            {
+              "title": "Reset selected node grade",
+              "key": "shift+home"
+            },
+            {
+              "title": "Reset grades and keep nodes",
+              "key": "shift+cmd+home"
+            },
+            {
+              "title": "Reset all grades and nodes",
+              "key": "cmd+home"
+            },
+            {
+              "title": "Add version",
+              "key": "cmd+y"
+            },
+            {
+              "title": "Default version",
+              "key": "cmd+u"
+            },
+            {
+              "title": "Previous version",
+              "key": "cmd+b"
+            },
+            {
+              "title": "Next version",
+              "key": "cmd+n"
+            },
+            {
+              "title": "Preview memory",
+              "key": "shift+opt+p"
+            },
+            {
+              "title": "Original memory",
+              "key": "shift+opt+o"
+            },
+            {
+              "title": "Apply grade from one clip prior",
+              "key": "="
+            },
+            {
+              "title": "Apply grade from two clips prior",
+              "key": "-"
+            },
+            {
+              "title": "Auto color",
+              "key": "opt+a"
+            },
+            {
+              "title": "Load memory A",
+              "key": "cmd+1"
+            },
+            {
+              "title": "Load memory B",
+              "key": "cmd+2"
+            },
+            {
+              "title": "Load memory C",
+              "key": "cmd+3"
+            },
+            {
+              "title": "Load memory D",
+              "key": "cmd+4"
+            },
+            {
+              "title": "Load memory E",
+              "key": "cmd+5"
+            },
+            {
+              "title": "Load memory F",
+              "key": "cmd+6"
+            },
+            {
+              "title": "Load memory G",
+              "key": "cmd+7"
+            },
+            {
+              "title": "Load memory H",
+              "key": "cmd+8"
+            },
+            {
+              "title": "Save memory A",
+              "key": "opt+1"
+            },
+            {
+              "title": "Save memory B",
+              "key": "opt+2"
+            },
+            {
+              "title": "Save memory C",
+              "key": "opt+3"
+            },
+            {
+              "title": "Save memory D",
+              "key": "opt+4"
+            },
+            {
+              "title": "Save memory E",
+              "key": "opt+5"
+            },
+            {
+              "title": "Save memory F",
+              "key": "opt+6"
+            },
+            {
+              "title": "Save memory G",
+              "key": "opt+7"
+            },
+            {
+              "title": "Save memory H",
+              "key": "opt+8"
+            },
+            {
+              "title": "Track reverse",
+              "key": "opt+t"
+            },
+            {
+              "title": "Track forward",
+              "key": "cmd+t"
+            },
+            {
+              "title": "Stop tracking",
+              "key": "opt+cmd+t"
+            },
+            {
+              "title": "Track one frame reverse",
+              "key": "opt+left"
+            },
+            {
+              "title": "Track one frame forward",
+              "key": "opt+right"
+            },
+            {
+              "title": "Resolve Live on or off",
+              "key": "cmd+r"
+            },
+            {
+              "title": "Resolve Live freeze",
+              "key": "shift+cmd+r"
+            },
+            {
+              "title": "Resolve Live snapshot",
+              "key": "opt+cmd+r"
+            },
+            {
+              "title": "Printer light hotkeys",
+              "key": "opt+cmd+`"
+            }
+          ]
+        },
+        {
+          "title": "Nodes",
+          "shortcuts": [
+            {
+              "title": "Add serial node",
+              "key": "opt+s"
+            },
+            {
+              "title": "Add serial node before current",
+              "key": "shift+s"
+            },
+            {
+              "title": "Add parallel node",
+              "key": "opt+p"
+            },
+            {
+              "title": "Add layer node",
+              "key": "opt+l"
+            },
+            {
+              "title": "Append node",
+              "key": "opt+k"
+            },
+            {
+              "title": "Add outside node",
+              "key": "opt+o"
+            },
+            {
+              "title": "Add splitter combiner node",
+              "key": "opt+y"
+            },
+            {
+              "title": "Add serial node with circular window",
+              "key": "opt+c"
+            },
+            {
+              "title": "Add serial node with linear window",
+              "key": "opt+q"
+            },
+            {
+              "title": "Add serial node with polygon window",
+              "key": "opt+g"
+            },
+            {
+              "title": "Add serial node with curve window",
+              "key": "opt+b"
+            },
+            {
+              "title": "Enable or disable current node",
+              "key": "cmd+d"
+            },
+            {
+              "title": "Enable or disable all nodes",
+              "key": "opt+d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Default (Windows)",
+      "platforms": [
+        "windows"
+      ],
+      "sections": [
+        {
+          "title": "Projects and app",
+          "shortcuts": [
+            {
+              "title": "Preferences",
+              "key": "ctrl+,"
+            },
+            {
+              "title": "Quit",
+              "key": "ctrl+q"
+            },
+            {
+              "title": "New timeline",
+              "key": "ctrl+n"
+            },
+            {
+              "title": "New bin",
+              "key": "ctrl+shift+n"
+            },
+            {
+              "title": "Save project",
+              "key": "ctrl+s"
+            },
+            {
+              "title": "Save project as",
+              "key": "ctrl+shift+s"
+            },
+            {
+              "title": "Import media",
+              "key": "ctrl+i"
+            },
+            {
+              "title": "Import AAF, EDL, or XML timeline",
+              "key": "ctrl+shift+i"
+            },
+            {
+              "title": "Export project",
+              "key": "ctrl+e"
+            },
+            {
+              "title": "Export AAF or XML",
+              "key": "ctrl+shift+o"
+            },
+            {
+              "title": "Update all clips",
+              "key": "shift+alt+u"
+            },
+            {
+              "title": "Update selected clips",
+              "key": "ctrl+shift+u"
+            },
+            {
+              "title": "Publish all changes",
+              "key": "shift+alt+t"
+            },
+            {
+              "title": "Publish selected clip changes",
+              "key": "ctrl+shift+t"
+            },
+            {
+              "title": "Project Manager",
+              "key": "shift+1"
+            },
+            {
+              "title": "Media page",
+              "key": "shift+2"
+            },
+            {
+              "title": "Cut page",
+              "key": "shift+3"
+            },
+            {
+              "title": "Edit page",
+              "key": "shift+4"
+            },
+            {
+              "title": "Fusion page",
+              "key": "shift+5"
+            },
+            {
+              "title": "Color page",
+              "key": "shift+6"
+            },
+            {
+              "title": "Fairlight page",
+              "key": "shift+7"
+            },
+            {
+              "title": "Deliver page",
+              "key": "shift+8"
+            },
+            {
+              "title": "Project Settings",
+              "key": "shift+9"
+            },
+            {
+              "title": "Keyboard Customization",
+              "key": "ctrl+alt+k"
+            }
+          ]
+        },
+        {
+          "title": "Edit",
+          "shortcuts": [
+            {
+              "title": "Undo",
+              "key": "ctrl+z"
+            },
+            {
+              "title": "Redo",
+              "key": "ctrl+shift+z"
+            },
+            {
+              "title": "Cut",
+              "key": "ctrl+x"
+            },
+            {
+              "title": "Copy",
+              "key": "ctrl+c"
+            },
+            {
+              "title": "Paste",
+              "key": "ctrl+v"
+            },
+            {
+              "title": "Paste attributes",
+              "key": "alt+v"
+            },
+            {
+              "title": "Select all",
+              "key": "ctrl+a"
+            },
+            {
+              "title": "Deselect all",
+              "key": "ctrl+shift+a"
+            },
+            {
+              "title": "Delete selected",
+              "key": "backspace"
+            },
+            {
+              "title": "Ripple delete",
+              "key": "shift+backspace"
+            },
+            {
+              "title": "Selection mode",
+              "key": "a"
+            },
+            {
+              "title": "Trim edit mode",
+              "key": "t"
+            },
+            {
+              "title": "Blade edit mode",
+              "key": "b"
+            },
+            {
+              "title": "Razor",
+              "key": "ctrl+b"
+            },
+            {
+              "title": "Insert",
+              "key": "f9"
+            },
+            {
+              "title": "Overwrite",
+              "key": "f10"
+            },
+            {
+              "title": "Replace",
+              "key": "f11"
+            },
+            {
+              "title": "Place on top",
+              "key": "f12"
+            },
+            {
+              "title": "Fit to fill",
+              "key": "shift+f11"
+            },
+            {
+              "title": "Append at end",
+              "key": "shift+f12"
+            },
+            {
+              "title": "Select clips forward on this track",
+              "key": "y"
+            },
+            {
+              "title": "Select clips forward on all tracks",
+              "key": "alt+y"
+            },
+            {
+              "title": "Select nearest clip or gap",
+              "key": "shift+v"
+            },
+            {
+              "title": "Linked selection",
+              "key": "ctrl+shift+l"
+            },
+            {
+              "title": "Link clips",
+              "key": "ctrl+alt+l"
+            },
+            {
+              "title": "Enable or disable clip",
+              "key": "d"
+            },
+            {
+              "title": "Split clip",
+              "key": "ctrl+\\"
+            },
+            {
+              "title": "Join clips",
+              "key": "alt+\\"
+            },
+            {
+              "title": "Retime clip",
+              "key": "ctrl+r"
+            },
+            {
+              "title": "Reset retime",
+              "key": "ctrl+alt+r"
+            },
+            {
+              "title": "Add transition",
+              "key": "ctrl+t"
+            },
+            {
+              "title": "Match frame",
+              "key": "f"
+            },
+            {
+              "title": "Snapping",
+              "key": "n"
+            },
+            {
+              "title": "Audio scrubbing",
+              "key": "shift+s"
+            }
+          ]
+        },
+        {
+          "title": "Trim",
+          "shortcuts": [
+            {
+              "title": "Dynamic trim mode",
+              "key": "w"
+            },
+            {
+              "title": "Ripple start to playhead",
+              "key": "ctrl+shift+["
+            },
+            {
+              "title": "Ripple end to playhead",
+              "key": "ctrl+shift+]"
+            },
+            {
+              "title": "Select nearest edit point",
+              "key": "v"
+            },
+            {
+              "title": "Cycle edit point type",
+              "key": "u"
+            },
+            {
+              "title": "Toggle V+A, V, or A",
+              "key": "alt+u"
+            },
+            {
+              "title": "Nudge one frame left",
+              "key": ","
+            },
+            {
+              "title": "Nudge one frame right",
+              "key": "."
+            },
+            {
+              "title": "Multiframe nudge left",
+              "key": "shift+,"
+            },
+            {
+              "title": "Multiframe nudge right",
+              "key": "shift+."
+            },
+            {
+              "title": "Trim start",
+              "key": "shift+["
+            },
+            {
+              "title": "Trim end",
+              "key": "shift+]"
+            },
+            {
+              "title": "Extend edit",
+              "key": "e"
+            },
+            {
+              "title": "Slip audio one frame back",
+              "key": "alt+,"
+            },
+            {
+              "title": "Slip audio one frame forward",
+              "key": "alt+."
+            },
+            {
+              "title": "Slip opposite eye left",
+              "key": "ctrl+alt+,"
+            },
+            {
+              "title": "Slip opposite eye right",
+              "key": "ctrl+alt+."
+            }
+          ]
+        },
+        {
+          "title": "Track destination and locks",
+          "shortcuts": [
+            {
+              "title": "Video destination V1",
+              "key": "alt+1"
+            },
+            {
+              "title": "Video destination V2",
+              "key": "alt+2"
+            },
+            {
+              "title": "Video destination V3",
+              "key": "alt+3"
+            },
+            {
+              "title": "Video destination V4",
+              "key": "alt+4"
+            },
+            {
+              "title": "Video destination V5",
+              "key": "alt+5"
+            },
+            {
+              "title": "Video destination V6",
+              "key": "alt+6"
+            },
+            {
+              "title": "Video destination V7",
+              "key": "alt+7"
+            },
+            {
+              "title": "Video destination V8",
+              "key": "alt+8"
+            },
+            {
+              "title": "Audio destination A1",
+              "key": "ctrl+alt+1"
+            },
+            {
+              "title": "Audio destination A2",
+              "key": "ctrl+alt+2"
+            },
+            {
+              "title": "Audio destination A3",
+              "key": "ctrl+alt+3"
+            },
+            {
+              "title": "Audio destination A4",
+              "key": "ctrl+alt+4"
+            },
+            {
+              "title": "Audio destination A5",
+              "key": "ctrl+alt+5"
+            },
+            {
+              "title": "Audio destination A6",
+              "key": "ctrl+alt+6"
+            },
+            {
+              "title": "Audio destination A7",
+              "key": "ctrl+alt+7"
+            },
+            {
+              "title": "Audio destination A8",
+              "key": "ctrl+alt+8"
+            },
+            {
+              "title": "Lock or unlock V1",
+              "key": "shift+alt+1"
+            },
+            {
+              "title": "Lock or unlock V2",
+              "key": "shift+alt+2"
+            },
+            {
+              "title": "Lock or unlock V3",
+              "key": "shift+alt+3"
+            },
+            {
+              "title": "Lock or unlock V4",
+              "key": "shift+alt+4"
+            },
+            {
+              "title": "Lock or unlock V5",
+              "key": "shift+alt+5"
+            },
+            {
+              "title": "Lock or unlock V6",
+              "key": "shift+alt+6"
+            },
+            {
+              "title": "Lock or unlock V7",
+              "key": "shift+alt+7"
+            },
+            {
+              "title": "Lock or unlock V8",
+              "key": "shift+alt+8"
+            },
+            {
+              "title": "Lock or unlock all video tracks",
+              "key": "shift+alt+9"
+            },
+            {
+              "title": "Lock or unlock A1",
+              "key": "shift+alt+f1"
+            },
+            {
+              "title": "Lock or unlock A2",
+              "key": "shift+alt+f2"
+            },
+            {
+              "title": "Lock or unlock A3",
+              "key": "shift+alt+f3"
+            },
+            {
+              "title": "Lock or unlock A4",
+              "key": "shift+alt+f4"
+            },
+            {
+              "title": "Lock or unlock A5",
+              "key": "shift+alt+f5"
+            },
+            {
+              "title": "Lock or unlock A6",
+              "key": "shift+alt+f6"
+            },
+            {
+              "title": "Lock or unlock A7",
+              "key": "shift+alt+f7"
+            },
+            {
+              "title": "Lock or unlock A8",
+              "key": "shift+alt+f8"
+            },
+            {
+              "title": "Lock or unlock all audio tracks",
+              "key": "shift+alt+f9"
+            },
+            {
+              "title": "Auto select V1",
+              "key": "alt+f1"
+            },
+            {
+              "title": "Auto select V2",
+              "key": "alt+f2"
+            },
+            {
+              "title": "Auto select V3",
+              "key": "alt+f3"
+            },
+            {
+              "title": "Auto select V4",
+              "key": "alt+f4"
+            },
+            {
+              "title": "Auto select V5",
+              "key": "alt+f5"
+            },
+            {
+              "title": "Auto select V6",
+              "key": "alt+f6"
+            },
+            {
+              "title": "Auto select V7",
+              "key": "alt+f7"
+            },
+            {
+              "title": "Auto select V8",
+              "key": "alt+f8"
+            },
+            {
+              "title": "Auto select all video tracks",
+              "key": "alt+f9"
+            },
+            {
+              "title": "Auto select A1",
+              "key": "ctrl+alt+f1"
+            },
+            {
+              "title": "Auto select A2",
+              "key": "ctrl+alt+f2"
+            },
+            {
+              "title": "Auto select A3",
+              "key": "ctrl+alt+f3"
+            },
+            {
+              "title": "Auto select A4",
+              "key": "ctrl+alt+f4"
+            },
+            {
+              "title": "Auto select A5",
+              "key": "ctrl+alt+f5"
+            },
+            {
+              "title": "Auto select A6",
+              "key": "ctrl+alt+f6"
+            },
+            {
+              "title": "Auto select A7",
+              "key": "ctrl+alt+f7"
+            },
+            {
+              "title": "Auto select A8",
+              "key": "ctrl+alt+f8"
+            },
+            {
+              "title": "Auto select all audio tracks",
+              "key": "ctrl+alt+f9"
+            }
+          ]
+        },
+        {
+          "title": "Playback",
+          "shortcuts": [
+            {
+              "title": "Play forward",
+              "key": "l"
+            },
+            {
+              "title": "Play reverse",
+              "key": "j"
+            },
+            {
+              "title": "Stop",
+              "key": "k"
+            },
+            {
+              "title": "Fast forward",
+              "key": "shift+l"
+            },
+            {
+              "title": "Fast reverse",
+              "key": "shift+j"
+            },
+            {
+              "title": "Play or pause",
+              "key": "space"
+            },
+            {
+              "title": "Loop or unloop",
+              "key": "ctrl+/"
+            },
+            {
+              "title": "Play around current frame",
+              "key": "/"
+            },
+            {
+              "title": "Play in to out",
+              "key": "alt+/"
+            },
+            {
+              "title": "Play to out",
+              "key": "ctrl+alt+/"
+            },
+            {
+              "title": "Play around in",
+              "key": "alt+space"
+            },
+            {
+              "title": "Play around out",
+              "key": "shift+space"
+            },
+            {
+              "title": "Step one frame back",
+              "key": "left"
+            },
+            {
+              "title": "Step one frame forward",
+              "key": "right"
+            },
+            {
+              "title": "Step one second back",
+              "key": "shift+left"
+            },
+            {
+              "title": "Step one second forward",
+              "key": "shift+right"
+            },
+            {
+              "title": "Previous clip or edit",
+              "key": "up"
+            },
+            {
+              "title": "Next clip or edit",
+              "key": "down"
+            },
+            {
+              "title": "First frame of clip",
+              "key": ";"
+            },
+            {
+              "title": "Last frame of clip",
+              "key": "'"
+            },
+            {
+              "title": "Previous keyframe",
+              "key": "["
+            },
+            {
+              "title": "Next keyframe",
+              "key": "]"
+            },
+            {
+              "title": "Previous marker",
+              "key": "shift+up"
+            },
+            {
+              "title": "Next marker",
+              "key": "shift+down"
+            },
+            {
+              "title": "Previous gap",
+              "key": "ctrl+alt+;"
+            },
+            {
+              "title": "Next gap",
+              "key": "ctrl+alt+'"
+            },
+            {
+              "title": "Timeline start",
+              "key": "home"
+            },
+            {
+              "title": "Timeline end",
+              "key": "end"
+            },
+            {
+              "title": "Go to in",
+              "key": "shift+i"
+            },
+            {
+              "title": "Go to out",
+              "key": "shift+o"
+            }
+          ]
+        },
+        {
+          "title": "Mark",
+          "shortcuts": [
+            {
+              "title": "Mark in",
+              "key": "i"
+            },
+            {
+              "title": "Mark out",
+              "key": "o"
+            },
+            {
+              "title": "Clear in",
+              "key": "alt+i"
+            },
+            {
+              "title": "Clear out",
+              "key": "alt+o"
+            },
+            {
+              "title": "Clear in and out",
+              "key": "alt+x"
+            },
+            {
+              "title": "Mark clip",
+              "key": "x"
+            },
+            {
+              "title": "Mark selection",
+              "key": "shift+a"
+            },
+            {
+              "title": "Add keyframe",
+              "key": "ctrl+["
+            },
+            {
+              "title": "Add static keyframe",
+              "key": "ctrl+]"
+            },
+            {
+              "title": "Delete keyframe",
+              "key": "alt+]"
+            },
+            {
+              "title": "Add marker",
+              "key": "m"
+            },
+            {
+              "title": "Modify marker",
+              "key": "shift+m"
+            },
+            {
+              "title": "Delete marker",
+              "key": "alt+m"
+            },
+            {
+              "title": "Add flag",
+              "key": "g"
+            }
+          ]
+        },
+        {
+          "title": "View",
+          "shortcuts": [
+            {
+              "title": "Source or timeline viewer",
+              "key": "q"
+            },
+            {
+              "title": "Source viewer",
+              "key": "ctrl+1"
+            },
+            {
+              "title": "Timeline viewer",
+              "key": "ctrl+2"
+            },
+            {
+              "title": "Timeline",
+              "key": "ctrl+3"
+            },
+            {
+              "title": "Media folders",
+              "key": "ctrl+4"
+            },
+            {
+              "title": "Media clips",
+              "key": "ctrl+5"
+            },
+            {
+              "title": "Effects",
+              "key": "ctrl+6"
+            },
+            {
+              "title": "Edit index",
+              "key": "ctrl+7"
+            },
+            {
+              "title": "Inspector",
+              "key": "ctrl+9"
+            },
+            {
+              "title": "Zoom to fit",
+              "key": "shift+z"
+            },
+            {
+              "title": "Zoom in",
+              "key": "ctrl+="
+            },
+            {
+              "title": "Zoom out",
+              "key": "ctrl+-"
+            },
+            {
+              "title": "Viewer actual size",
+              "key": "shift+alt+z"
+            },
+            {
+              "title": "Cinema viewer",
+              "key": "ctrl+f"
+            },
+            {
+              "title": "Enhanced viewer",
+              "key": "alt+f"
+            },
+            {
+              "title": "Full screen viewer",
+              "key": "shift+f"
+            },
+            {
+              "title": "Lightbox",
+              "key": "ctrl+shift+f"
+            },
+            {
+              "title": "Split screen",
+              "key": "ctrl+alt+w"
+            },
+            {
+              "title": "Video scopes on or off",
+              "key": "ctrl+shift+w"
+            },
+            {
+              "title": "Proxy on the fly",
+              "key": "ctrl+p"
+            },
+            {
+              "title": "Remote grading",
+              "key": "ctrl+g"
+            }
+          ]
+        },
+        {
+          "title": "Stills, wipes, and highlight",
+          "shortcuts": [
+            {
+              "title": "Grab still",
+              "key": "ctrl+alt+g"
+            },
+            {
+              "title": "Play still",
+              "key": "ctrl+alt+f"
+            },
+            {
+              "title": "Previous still",
+              "key": "ctrl+alt+p"
+            },
+            {
+              "title": "Next still",
+              "key": "ctrl+alt+n"
+            },
+            {
+              "title": "Highlight",
+              "key": "shift+h"
+            },
+            {
+              "title": "Highlight black and white",
+              "key": "shift+alt+h"
+            },
+            {
+              "title": "Highlight difference",
+              "key": "ctrl+shift+h"
+            },
+            {
+              "title": "Bypass all grades",
+              "key": "shift+d"
+            },
+            {
+              "title": "Show reference wipe",
+              "key": "ctrl+w"
+            },
+            {
+              "title": "Reference wipe mode",
+              "key": "shift+alt+w"
+            },
+            {
+              "title": "Wipe style",
+              "key": "shift+w"
+            },
+            {
+              "title": "Invert wipe",
+              "key": "alt+w"
+            },
+            {
+              "title": "Reference reposition",
+              "key": "shift+alt+r"
+            },
+            {
+              "title": "Window outline",
+              "key": "ctrl+shift+c"
+            }
+          ]
+        },
+        {
+          "title": "Color",
+          "shortcuts": [
+            {
+              "title": "Primaries or log color wheels",
+              "key": "alt+z"
+            },
+            {
+              "title": "Reset selected node grade",
+              "key": "shift+home"
+            },
+            {
+              "title": "Reset grades and keep nodes",
+              "key": "ctrl+shift+home"
+            },
+            {
+              "title": "Reset all grades and nodes",
+              "key": "ctrl+home"
+            },
+            {
+              "title": "Add version",
+              "key": "ctrl+y"
+            },
+            {
+              "title": "Default version",
+              "key": "ctrl+u"
+            },
+            {
+              "title": "Previous version",
+              "key": "ctrl+b"
+            },
+            {
+              "title": "Next version",
+              "key": "ctrl+n"
+            },
+            {
+              "title": "Preview memory",
+              "key": "shift+alt+p"
+            },
+            {
+              "title": "Original memory",
+              "key": "shift+alt+o"
+            },
+            {
+              "title": "Apply grade from one clip prior",
+              "key": "="
+            },
+            {
+              "title": "Apply grade from two clips prior",
+              "key": "-"
+            },
+            {
+              "title": "Auto color",
+              "key": "alt+a"
+            },
+            {
+              "title": "Load memory A",
+              "key": "ctrl+1"
+            },
+            {
+              "title": "Load memory B",
+              "key": "ctrl+2"
+            },
+            {
+              "title": "Load memory C",
+              "key": "ctrl+3"
+            },
+            {
+              "title": "Load memory D",
+              "key": "ctrl+4"
+            },
+            {
+              "title": "Load memory E",
+              "key": "ctrl+5"
+            },
+            {
+              "title": "Load memory F",
+              "key": "ctrl+6"
+            },
+            {
+              "title": "Load memory G",
+              "key": "ctrl+7"
+            },
+            {
+              "title": "Load memory H",
+              "key": "ctrl+8"
+            },
+            {
+              "title": "Save memory A",
+              "key": "alt+1"
+            },
+            {
+              "title": "Save memory B",
+              "key": "alt+2"
+            },
+            {
+              "title": "Save memory C",
+              "key": "alt+3"
+            },
+            {
+              "title": "Save memory D",
+              "key": "alt+4"
+            },
+            {
+              "title": "Save memory E",
+              "key": "alt+5"
+            },
+            {
+              "title": "Save memory F",
+              "key": "alt+6"
+            },
+            {
+              "title": "Save memory G",
+              "key": "alt+7"
+            },
+            {
+              "title": "Save memory H",
+              "key": "alt+8"
+            },
+            {
+              "title": "Track reverse",
+              "key": "alt+t"
+            },
+            {
+              "title": "Track forward",
+              "key": "ctrl+t"
+            },
+            {
+              "title": "Stop tracking",
+              "key": "ctrl+alt+t"
+            },
+            {
+              "title": "Track one frame reverse",
+              "key": "alt+left"
+            },
+            {
+              "title": "Track one frame forward",
+              "key": "alt+right"
+            },
+            {
+              "title": "Resolve Live on or off",
+              "key": "ctrl+r"
+            },
+            {
+              "title": "Resolve Live freeze",
+              "key": "ctrl+shift+r"
+            },
+            {
+              "title": "Resolve Live snapshot",
+              "key": "ctrl+alt+r"
+            },
+            {
+              "title": "Printer light hotkeys",
+              "key": "ctrl+alt+`"
+            }
+          ]
+        },
+        {
+          "title": "Nodes",
+          "shortcuts": [
+            {
+              "title": "Add serial node",
+              "key": "alt+s"
+            },
+            {
+              "title": "Add serial node before current",
+              "key": "shift+s"
+            },
+            {
+              "title": "Add parallel node",
+              "key": "alt+p"
+            },
+            {
+              "title": "Add layer node",
+              "key": "alt+l"
+            },
+            {
+              "title": "Append node",
+              "key": "alt+k"
+            },
+            {
+              "title": "Add outside node",
+              "key": "alt+o"
+            },
+            {
+              "title": "Add splitter combiner node",
+              "key": "alt+y"
+            },
+            {
+              "title": "Add serial node with circular window",
+              "key": "alt+c"
+            },
+            {
+              "title": "Add serial node with linear window",
+              "key": "alt+q"
+            },
+            {
+              "title": "Add serial node with polygon window",
+              "key": "alt+g"
+            },
+            {
+              "title": "Add serial node with curve window",
+              "key": "alt+b"
+            },
+            {
+              "title": "Enable or disable current node",
+              "key": "ctrl+d"
+            },
+            {
+              "title": "Enable or disable all nodes",
+              "key": "alt+d"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

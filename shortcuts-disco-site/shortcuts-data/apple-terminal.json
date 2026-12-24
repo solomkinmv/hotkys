@@ -1,0 +1,402 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.apple.Terminal",
+  "name": "Apple Terminal",
+  "slug": "apple-terminal",
+  "source": "https://support.apple.com/guide/terminal/keyboard-shortcuts-trmlshtcts/mac",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "Windows and tabs",
+          "shortcuts": [
+            {
+              "title": "New window",
+              "key": "cmd+n"
+            },
+            {
+              "title": "New window with same command",
+              "key": "ctrl+cmd+n"
+            },
+            {
+              "title": "New tab",
+              "key": "cmd+t"
+            },
+            {
+              "title": "New tab with same command",
+              "key": "ctrl+cmd+t"
+            },
+            {
+              "title": "Show or hide tab bar",
+              "key": "shift+cmd+t"
+            },
+            {
+              "title": "Show all tabs or exit tab overview",
+              "key": "shift+cmd+\\"
+            },
+            {
+              "title": "New command",
+              "key": "shift+cmd+n"
+            },
+            {
+              "title": "New remote connection",
+              "key": "shift+cmd+k"
+            },
+            {
+              "title": "Show or hide Inspector",
+              "key": "cmd+i"
+            },
+            {
+              "title": "Edit title",
+              "key": "shift+cmd+i"
+            },
+            {
+              "title": "Edit background color",
+              "key": "opt+cmd+i"
+            },
+            {
+              "title": "Make fonts bigger",
+              "key": "cmd+plus"
+            },
+            {
+              "title": "Make fonts smaller",
+              "key": "cmd+-"
+            },
+            {
+              "title": "Next window",
+              "key": "cmd+`"
+            },
+            {
+              "title": "Previous window",
+              "key": "shift+cmd+`"
+            },
+            {
+              "title": "Next tab",
+              "key": "ctrl+tab"
+            },
+            {
+              "title": "Previous tab",
+              "key": "ctrl+shift+tab"
+            },
+            {
+              "title": "Split window into two panes",
+              "key": "cmd+d"
+            },
+            {
+              "title": "Close split pane",
+              "key": "shift+cmd+d"
+            },
+            {
+              "title": "Close tab",
+              "key": "cmd+w"
+            },
+            {
+              "title": "Close window",
+              "key": "shift+cmd+w"
+            },
+            {
+              "title": "Close other tabs",
+              "key": "opt+cmd+w"
+            },
+            {
+              "title": "Close all",
+              "key": "shift+opt+cmd+w"
+            },
+            {
+              "title": "Scroll to top",
+              "key": "cmd+home"
+            },
+            {
+              "title": "Scroll to bottom",
+              "key": "cmd+end"
+            },
+            {
+              "title": "Page up",
+              "key": "cmd+pageup"
+            },
+            {
+              "title": "Page down",
+              "key": "cmd+pagedown"
+            },
+            {
+              "title": "Line up",
+              "key": "opt+cmd+pageup"
+            },
+            {
+              "title": "Line down",
+              "key": "opt+cmd+pagedown"
+            }
+          ]
+        },
+        {
+          "title": "Edit a command line",
+          "shortcuts": [
+            {
+              "title": "Move to beginning of line",
+              "key": "ctrl+a"
+            },
+            {
+              "title": "Move to end of line",
+              "key": "ctrl+e"
+            },
+            {
+              "title": "Move forward one character",
+              "key": "right"
+            },
+            {
+              "title": "Move backward one character",
+              "key": "left"
+            },
+            {
+              "title": "Move forward one word",
+              "key": "opt+right"
+            },
+            {
+              "title": "Move backward one word",
+              "key": "opt+left"
+            },
+            {
+              "title": "Delete the line",
+              "key": "ctrl+u"
+            },
+            {
+              "title": "Delete to end of line",
+              "key": "ctrl+k"
+            },
+            {
+              "title": "Delete forward to end of word",
+              "key": "opt+d"
+            },
+            {
+              "title": "Delete backward to start of word",
+              "key": "ctrl+w"
+            },
+            {
+              "title": "Delete one character",
+              "key": "backspace"
+            },
+            {
+              "title": "Forward-delete one character",
+              "key": "delete"
+            },
+            {
+              "title": "Transpose two characters",
+              "key": "ctrl+t"
+            },
+            {
+              "title": "Complete directory or file name",
+              "key": "tab"
+            },
+            {
+              "title": "List possible completions",
+              "key": "tab tab"
+            },
+            {
+              "title": "Reverse search command history",
+              "key": "ctrl+r"
+            }
+          ]
+        },
+        {
+          "title": "Select and find text",
+          "shortcuts": [
+            {
+              "title": "Cut",
+              "key": "cmd+x"
+            },
+            {
+              "title": "Copy",
+              "key": "cmd+c"
+            },
+            {
+              "title": "Copy without background color",
+              "key": "ctrl+shift+cmd+c"
+            },
+            {
+              "title": "Copy plain text",
+              "key": "shift+opt+cmd+c"
+            },
+            {
+              "title": "Paste",
+              "key": "cmd+v"
+            },
+            {
+              "title": "Paste the selection",
+              "key": "shift+cmd+v"
+            },
+            {
+              "title": "Paste escaped text",
+              "key": "ctrl+cmd+v"
+            },
+            {
+              "title": "Paste escaped selection",
+              "key": "ctrl+shift+cmd+v"
+            },
+            {
+              "title": "Find",
+              "key": "cmd+f"
+            },
+            {
+              "title": "Find next",
+              "key": "cmd+g"
+            },
+            {
+              "title": "Find previous",
+              "key": "shift+cmd+g"
+            },
+            {
+              "title": "Find using selected text",
+              "key": "cmd+e"
+            },
+            {
+              "title": "Jump to selected text",
+              "key": "cmd+j"
+            },
+            {
+              "title": "Select all",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Open Character Viewer",
+              "key": "ctrl+cmd+space"
+            }
+          ]
+        },
+        {
+          "title": "Marks and bookmarks",
+          "shortcuts": [
+            {
+              "title": "Mark",
+              "key": "cmd+u"
+            },
+            {
+              "title": "Mark as bookmark",
+              "key": "opt+cmd+u"
+            },
+            {
+              "title": "Unmark",
+              "key": "shift+cmd+u"
+            },
+            {
+              "title": "Mark line and send return",
+              "key": "cmd+enter"
+            },
+            {
+              "title": "Send return without marking",
+              "key": "shift+cmd+enter"
+            },
+            {
+              "title": "Insert bookmark",
+              "key": "shift+cmd+m"
+            },
+            {
+              "title": "Insert bookmark with name",
+              "key": "shift+opt+cmd+m"
+            },
+            {
+              "title": "Jump to previous mark",
+              "key": "cmd+up"
+            },
+            {
+              "title": "Jump to next mark",
+              "key": "cmd+down"
+            },
+            {
+              "title": "Jump to previous bookmark",
+              "key": "opt+cmd+up"
+            },
+            {
+              "title": "Jump to next bookmark",
+              "key": "opt+cmd+down"
+            },
+            {
+              "title": "Clear to previous mark",
+              "key": "cmd+l"
+            },
+            {
+              "title": "Clear to previous bookmark",
+              "key": "opt+cmd+l"
+            },
+            {
+              "title": "Clear to start",
+              "key": "cmd+k"
+            },
+            {
+              "title": "Select between marks",
+              "key": "shift+cmd+a"
+            }
+          ]
+        },
+        {
+          "title": "Other",
+          "shortcuts": [
+            {
+              "title": "Enter or exit full screen",
+              "key": "ctrl+cmd+f"
+            },
+            {
+              "title": "Show or hide colors",
+              "key": "shift+cmd+c"
+            },
+            {
+              "title": "Open settings",
+              "key": "cmd+,"
+            },
+            {
+              "title": "Break",
+              "key": "cmd+."
+            },
+            {
+              "title": "Print",
+              "key": "cmd+p"
+            },
+            {
+              "title": "Soft reset terminal emulator",
+              "key": "opt+cmd+r"
+            },
+            {
+              "title": "Hard reset terminal emulator",
+              "key": "ctrl+opt+cmd+r"
+            },
+            {
+              "title": "Export text as",
+              "key": "cmd+s"
+            },
+            {
+              "title": "Export selected text as",
+              "key": "shift+cmd+s"
+            },
+            {
+              "title": "Toggle Allow Mouse Reporting",
+              "key": "cmd+r"
+            },
+            {
+              "title": "Toggle Use Option as Meta Key",
+              "key": "opt+cmd+o"
+            },
+            {
+              "title": "Show alternate screen",
+              "key": "shift+cmd+down"
+            },
+            {
+              "title": "Hide alternate screen",
+              "key": "shift+cmd+up"
+            },
+            {
+              "title": "Open man page for selection",
+              "key": "ctrl+shift+cmd+/"
+            },
+            {
+              "title": "Search man page index for selection",
+              "key": "ctrl+opt+cmd+/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,556 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.adobe.ame.application",
+  "name": "Adobe Media Encoder",
+  "slug": "adobe-media-encoder",
+  "source": "https://helpx.adobe.com/media-encoder/using/default-keyboard-shortcuts.html",
+  "windowsProcessName": "Adobe Media Encoder",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "Application",
+          "shortcuts": [
+            {
+              "title": "Preferences",
+              "key": "cmd+,"
+            },
+            {
+              "title": "Keyboard Shortcuts dialog",
+              "key": "shift+opt+cmd+k"
+            },
+            {
+              "title": "Quit",
+              "key": "cmd+q"
+            },
+            {
+              "title": "Add source",
+              "key": "cmd+i"
+            },
+            {
+              "title": "Add watch folder",
+              "key": "opt+cmd+i"
+            },
+            {
+              "title": "Start or pause queue",
+              "key": "enter"
+            },
+            {
+              "title": "Stop queue",
+              "key": "esc"
+            },
+            {
+              "title": "Stop current item",
+              "key": "cmd+-"
+            },
+            {
+              "title": "Save queue",
+              "key": "cmd+s"
+            },
+            {
+              "title": "Show log",
+              "key": "cmd+l"
+            },
+            {
+              "title": "Show errors",
+              "key": "opt+cmd+l"
+            },
+            {
+              "title": "Undo",
+              "key": "cmd+z"
+            },
+            {
+              "title": "Redo",
+              "key": "shift+cmd+z"
+            },
+            {
+              "title": "Redo",
+              "key": "cmd+y"
+            },
+            {
+              "title": "Cut",
+              "key": "cmd+x"
+            },
+            {
+              "title": "Copy",
+              "key": "cmd+c"
+            },
+            {
+              "title": "Paste",
+              "key": "cmd+v"
+            },
+            {
+              "title": "Clear",
+              "key": "backspace"
+            },
+            {
+              "title": "Duplicate",
+              "key": "cmd+d"
+            },
+            {
+              "title": "Select all",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Deselect all",
+              "key": "shift+cmd+a"
+            },
+            {
+              "title": "Skip selection",
+              "key": "shift+cmd+."
+            },
+            {
+              "title": "Reset status",
+              "key": "cmd+."
+            },
+            {
+              "title": "Export settings",
+              "key": "cmd+e"
+            },
+            {
+              "title": "Open help",
+              "key": "f1"
+            }
+          ]
+        },
+        {
+          "title": "Presets",
+          "shortcuts": [
+            {
+              "title": "Preset settings",
+              "key": "opt+cmd+e"
+            },
+            {
+              "title": "Apply to queue",
+              "key": "cmd+u"
+            },
+            {
+              "title": "Apply to watch folders",
+              "key": "opt+cmd+u"
+            },
+            {
+              "title": "Create encoding preset",
+              "key": "cmd+n"
+            },
+            {
+              "title": "Create ingest preset",
+              "key": "opt+cmd+n"
+            },
+            {
+              "title": "Create preset group",
+              "key": "cmd+g"
+            },
+            {
+              "title": "Create alias to preset",
+              "key": "cmd+b"
+            },
+            {
+              "title": "Rename preset or group",
+              "key": "cmd+r"
+            }
+          ]
+        },
+        {
+          "title": "Media Browser",
+          "shortcuts": [
+            {
+              "title": "Set in point",
+              "key": "i"
+            },
+            {
+              "title": "Set out point",
+              "key": "o"
+            },
+            {
+              "title": "Clear in and out points",
+              "key": "c"
+            },
+            {
+              "title": "Play or stop clip",
+              "key": "space"
+            },
+            {
+              "title": "Fast-backward",
+              "key": "j"
+            },
+            {
+              "title": "Pause",
+              "key": "k"
+            },
+            {
+              "title": "Fast-forward",
+              "key": "l"
+            },
+            {
+              "title": "Slow backward",
+              "key": "shift+j"
+            },
+            {
+              "title": "Slow forward",
+              "key": "shift+l"
+            }
+          ]
+        },
+        {
+          "title": "Workspace",
+          "shortcuts": [
+            {
+              "title": "Show or hide Queue panel",
+              "key": "cmd+1"
+            },
+            {
+              "title": "Show or hide Encoding panel",
+              "key": "cmd+2"
+            },
+            {
+              "title": "Show or hide Watch Folders panel",
+              "key": "cmd+3"
+            },
+            {
+              "title": "Show or hide Preset Browser",
+              "key": "cmd+4"
+            },
+            {
+              "title": "Show or hide Media Browser",
+              "key": "cmd+5"
+            },
+            {
+              "title": "Close current panel",
+              "key": "cmd+w"
+            },
+            {
+              "title": "Maximize or restore panel under cursor",
+              "key": "`"
+            },
+            {
+              "title": "Maximize or restore current panel",
+              "key": "shift+`"
+            }
+          ]
+        },
+        {
+          "title": "Export settings",
+          "shortcuts": [
+            {
+              "title": "Move playhead one frame earlier",
+              "key": "left"
+            },
+            {
+              "title": "Move playhead one frame later",
+              "key": "right"
+            },
+            {
+              "title": "Move playhead to first frame",
+              "key": "home"
+            },
+            {
+              "title": "Move playhead to last frame",
+              "key": "end"
+            },
+            {
+              "title": "Set source range in point",
+              "key": "i"
+            },
+            {
+              "title": "Set source range out point",
+              "key": "o"
+            },
+            {
+              "title": "Move playhead to in point",
+              "key": "q"
+            },
+            {
+              "title": "Move playhead to out point",
+              "key": "w"
+            },
+            {
+              "title": "Zoom in frame preview",
+              "key": "cmd+plus"
+            },
+            {
+              "title": "Zoom out frame preview",
+              "key": "cmd+-"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Default (Windows)",
+      "platforms": [
+        "windows"
+      ],
+      "sections": [
+        {
+          "title": "Application",
+          "shortcuts": [
+            {
+              "title": "Preferences",
+              "key": "ctrl+,"
+            },
+            {
+              "title": "Keyboard Shortcuts dialog",
+              "key": "ctrl+shift+alt+k"
+            },
+            {
+              "title": "Quit",
+              "key": "ctrl+q"
+            },
+            {
+              "title": "Add source",
+              "key": "ctrl+i"
+            },
+            {
+              "title": "Add watch folder",
+              "key": "ctrl+alt+i"
+            },
+            {
+              "title": "Start or pause queue",
+              "key": "enter"
+            },
+            {
+              "title": "Stop queue",
+              "key": "esc"
+            },
+            {
+              "title": "Stop current item",
+              "key": "ctrl+-"
+            },
+            {
+              "title": "Save queue",
+              "key": "ctrl+s"
+            },
+            {
+              "title": "Show log",
+              "key": "ctrl+l"
+            },
+            {
+              "title": "Show errors",
+              "key": "ctrl+alt+l"
+            },
+            {
+              "title": "Undo",
+              "key": "ctrl+z"
+            },
+            {
+              "title": "Redo",
+              "key": "ctrl+shift+z"
+            },
+            {
+              "title": "Redo",
+              "key": "ctrl+y"
+            },
+            {
+              "title": "Cut",
+              "key": "ctrl+x"
+            },
+            {
+              "title": "Copy",
+              "key": "ctrl+c"
+            },
+            {
+              "title": "Paste",
+              "key": "ctrl+v"
+            },
+            {
+              "title": "Clear",
+              "key": "delete"
+            },
+            {
+              "title": "Duplicate",
+              "key": "ctrl+d"
+            },
+            {
+              "title": "Select all",
+              "key": "ctrl+a"
+            },
+            {
+              "title": "Deselect all",
+              "key": "ctrl+shift+a"
+            },
+            {
+              "title": "Skip selection",
+              "key": "ctrl+shift+."
+            },
+            {
+              "title": "Reset status",
+              "key": "ctrl+."
+            },
+            {
+              "title": "Export settings",
+              "key": "ctrl+e"
+            },
+            {
+              "title": "Open help",
+              "key": "f1"
+            }
+          ]
+        },
+        {
+          "title": "Presets",
+          "shortcuts": [
+            {
+              "title": "Preset settings",
+              "key": "ctrl+alt+e"
+            },
+            {
+              "title": "Apply to queue",
+              "key": "ctrl+u"
+            },
+            {
+              "title": "Apply to watch folders",
+              "key": "ctrl+alt+u"
+            },
+            {
+              "title": "Create encoding preset",
+              "key": "ctrl+n"
+            },
+            {
+              "title": "Create ingest preset",
+              "key": "ctrl+alt+n"
+            },
+            {
+              "title": "Create preset group",
+              "key": "ctrl+g"
+            },
+            {
+              "title": "Create alias to preset",
+              "key": "ctrl+b"
+            },
+            {
+              "title": "Rename preset or group",
+              "key": "ctrl+r"
+            }
+          ]
+        },
+        {
+          "title": "Media Browser",
+          "shortcuts": [
+            {
+              "title": "Set in point",
+              "key": "i"
+            },
+            {
+              "title": "Set out point",
+              "key": "o"
+            },
+            {
+              "title": "Clear in and out points",
+              "key": "c"
+            },
+            {
+              "title": "Play or stop clip",
+              "key": "space"
+            },
+            {
+              "title": "Fast-backward",
+              "key": "j"
+            },
+            {
+              "title": "Pause",
+              "key": "k"
+            },
+            {
+              "title": "Fast-forward",
+              "key": "l"
+            },
+            {
+              "title": "Slow backward",
+              "key": "shift+j"
+            },
+            {
+              "title": "Slow forward",
+              "key": "shift+l"
+            }
+          ]
+        },
+        {
+          "title": "Workspace",
+          "shortcuts": [
+            {
+              "title": "Show or hide Queue panel",
+              "key": "ctrl+1"
+            },
+            {
+              "title": "Show or hide Encoding panel",
+              "key": "ctrl+2"
+            },
+            {
+              "title": "Show or hide Watch Folders panel",
+              "key": "ctrl+3"
+            },
+            {
+              "title": "Show or hide Preset Browser",
+              "key": "ctrl+4"
+            },
+            {
+              "title": "Show or hide Media Browser",
+              "key": "ctrl+5"
+            },
+            {
+              "title": "Close current panel",
+              "key": "ctrl+w"
+            },
+            {
+              "title": "Maximize or restore panel under cursor",
+              "key": "`"
+            },
+            {
+              "title": "Maximize or restore current panel",
+              "key": "shift+`"
+            }
+          ]
+        },
+        {
+          "title": "Export settings",
+          "shortcuts": [
+            {
+              "title": "Move playhead one frame earlier",
+              "key": "left"
+            },
+            {
+              "title": "Move playhead one frame later",
+              "key": "right"
+            },
+            {
+              "title": "Move playhead to first frame",
+              "key": "home"
+            },
+            {
+              "title": "Move playhead to last frame",
+              "key": "end"
+            },
+            {
+              "title": "Set source range in point",
+              "key": "i"
+            },
+            {
+              "title": "Set source range out point",
+              "key": "o"
+            },
+            {
+              "title": "Move playhead to in point",
+              "key": "q"
+            },
+            {
+              "title": "Move playhead to out point",
+              "key": "w"
+            },
+            {
+              "title": "Zoom in frame preview",
+              "key": "ctrl+plus"
+            },
+            {
+              "title": "Zoom out frame preview",
+              "key": "ctrl+-"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

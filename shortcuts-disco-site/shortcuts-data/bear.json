@@ -1,0 +1,407 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "net.shinyfrog.bear",
+  "name": "Bear",
+  "slug": "bear",
+  "source": "https://bear.app/faq/mac-keyboard-shortcuts",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "Notes and navigation",
+          "shortcuts": [
+            {
+              "title": "Create new note",
+              "key": "cmd+n"
+            },
+            {
+              "title": "Create new note in new window",
+              "key": "opt+cmd+n"
+            },
+            {
+              "title": "Open Quick Open panel",
+              "key": "cmd+o"
+            },
+            {
+              "title": "Edit selected note",
+              "key": "enter"
+            },
+            {
+              "title": "Delete selected note",
+              "key": "cmd+backspace"
+            },
+            {
+              "title": "Restore selected note",
+              "key": "shift+cmd+r"
+            },
+            {
+              "title": "Pin or unpin selected note",
+              "key": "shift+cmd+p"
+            },
+            {
+              "title": "Select all notes in list",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Empty trash",
+              "key": "shift+cmd+backspace"
+            },
+            {
+              "title": "Select previous note or tag",
+              "key": "up"
+            },
+            {
+              "title": "Select next note or tag",
+              "key": "down"
+            },
+            {
+              "title": "Move focus left between sidebar, list, and editor",
+              "key": "left"
+            },
+            {
+              "title": "Move focus right between sidebar, list, and editor",
+              "key": "right"
+            },
+            {
+              "title": "Go back in notes history",
+              "key": "cmd+["
+            },
+            {
+              "title": "Go forward in notes history",
+              "key": "cmd+]"
+            }
+          ]
+        },
+        {
+          "title": "Sidebar",
+          "shortcuts": [
+            {
+              "title": "Go to Notes",
+              "key": "opt+cmd+1"
+            },
+            {
+              "title": "Go to Untagged",
+              "key": "opt+cmd+2"
+            },
+            {
+              "title": "Go to Todo",
+              "key": "opt+cmd+3"
+            },
+            {
+              "title": "Go to Today",
+              "key": "opt+cmd+4"
+            },
+            {
+              "title": "Go to Locked",
+              "key": "opt+cmd+5"
+            },
+            {
+              "title": "Go to Pinned",
+              "key": "opt+cmd+6"
+            },
+            {
+              "title": "Go to Archive",
+              "key": "opt+cmd+9"
+            },
+            {
+              "title": "Go to Trash",
+              "key": "opt+cmd+0"
+            }
+          ]
+        },
+        {
+          "title": "Text styles",
+          "shortcuts": [
+            {
+              "title": "Heading 1",
+              "key": "cmd+1"
+            },
+            {
+              "title": "Heading 2",
+              "key": "cmd+2"
+            },
+            {
+              "title": "Heading 3",
+              "key": "cmd+3"
+            },
+            {
+              "title": "Heading 4",
+              "key": "cmd+4"
+            },
+            {
+              "title": "Heading 5",
+              "key": "cmd+5"
+            },
+            {
+              "title": "Heading 6",
+              "key": "cmd+6"
+            },
+            {
+              "title": "Line separator",
+              "key": "opt+cmd+s"
+            },
+            {
+              "title": "Bold",
+              "key": "cmd+b"
+            },
+            {
+              "title": "Italic",
+              "key": "cmd+i"
+            },
+            {
+              "title": "Underline",
+              "key": "cmd+u"
+            },
+            {
+              "title": "Strikethrough",
+              "key": "shift+cmd+u"
+            },
+            {
+              "title": "Link",
+              "key": "cmd+k"
+            },
+            {
+              "title": "Wiki link",
+              "key": "cmd+d"
+            },
+            {
+              "title": "Unordered list",
+              "key": "cmd+l"
+            },
+            {
+              "title": "Ordered list",
+              "key": "shift+cmd+l"
+            },
+            {
+              "title": "Quote",
+              "key": "shift+cmd+t"
+            },
+            {
+              "title": "Inline code",
+              "key": "opt+cmd+c"
+            },
+            {
+              "title": "Code block",
+              "key": "ctrl+cmd+c"
+            },
+            {
+              "title": "Highlight",
+              "key": "shift+cmd+m"
+            },
+            {
+              "title": "Footnote",
+              "key": "shift+cmd+e"
+            },
+            {
+              "title": "Insert file",
+              "key": "shift+cmd+v"
+            }
+          ]
+        },
+        {
+          "title": "Tables",
+          "shortcuts": [
+            {
+              "title": "Create table",
+              "key": "opt+cmd+t"
+            },
+            {
+              "title": "Add row",
+              "key": "ctrl+cmd+down"
+            },
+            {
+              "title": "Add column",
+              "key": "ctrl+cmd+right"
+            },
+            {
+              "title": "Delete row",
+              "key": "ctrl+cmd+backspace"
+            },
+            {
+              "title": "Delete column",
+              "key": "ctrl+shift+cmd+backspace"
+            }
+          ]
+        },
+        {
+          "title": "Todos, lists, and structure",
+          "shortcuts": [
+            {
+              "title": "Insert todo",
+              "key": "cmd+t"
+            },
+            {
+              "title": "Toggle todo",
+              "key": "cmd+."
+            },
+            {
+              "title": "Indent list item",
+              "key": "tab"
+            },
+            {
+              "title": "Outdent list item",
+              "key": "shift+tab"
+            },
+            {
+              "title": "Shift line right",
+              "key": "opt+cmd+right"
+            },
+            {
+              "title": "Shift line left",
+              "key": "opt+cmd+left"
+            },
+            {
+              "title": "Move line up",
+              "key": "opt+cmd+up"
+            },
+            {
+              "title": "Move line down",
+              "key": "opt+cmd+down"
+            }
+          ]
+        },
+        {
+          "title": "Dates",
+          "shortcuts": [
+            {
+              "title": "Insert long date with time",
+              "key": "shift+cmd+7"
+            },
+            {
+              "title": "Insert long date",
+              "key": "shift+cmd+8"
+            },
+            {
+              "title": "Insert short date",
+              "key": "shift+cmd+9"
+            },
+            {
+              "title": "Insert time",
+              "key": "shift+cmd+0"
+            }
+          ]
+        },
+        {
+          "title": "Editor",
+          "shortcuts": [
+            {
+              "title": "Select all",
+              "key": "cmd+a"
+            },
+            {
+              "title": "End editing",
+              "key": "cmd+enter"
+            },
+            {
+              "title": "Print note",
+              "key": "cmd+p"
+            },
+            {
+              "title": "Open link",
+              "key": "shift+cmd+k"
+            },
+            {
+              "title": "Toggle folding",
+              "key": "cmd+'"
+            },
+            {
+              "title": "Copy link to note",
+              "key": "shift+opt+cmd+l"
+            },
+            {
+              "title": "Copy note identifier",
+              "key": "shift+opt+cmd+i"
+            },
+            {
+              "title": "Zoom in",
+              "key": "cmd+plus"
+            },
+            {
+              "title": "Zoom out",
+              "key": "cmd+-"
+            },
+            {
+              "title": "Actual size",
+              "key": "cmd+0"
+            }
+          ]
+        },
+        {
+          "title": "Panels and search",
+          "shortcuts": [
+            {
+              "title": "Show or hide statistics panel",
+              "key": "shift+cmd+i"
+            },
+            {
+              "title": "Show or hide table of contents",
+              "key": "shift+cmd+a"
+            },
+            {
+              "title": "Show or hide backlinks panel",
+              "key": "shift+cmd+b"
+            },
+            {
+              "title": "Search in current note",
+              "key": "cmd+f"
+            },
+            {
+              "title": "Search and replace in note",
+              "key": "opt+cmd+f"
+            },
+            {
+              "title": "Search in note list",
+              "key": "shift+cmd+f"
+            }
+          ]
+        },
+        {
+          "title": "Import and export",
+          "shortcuts": [
+            {
+              "title": "Export selected notes",
+              "key": "shift+cmd+s"
+            },
+            {
+              "title": "Import notes",
+              "key": "shift+cmd+o"
+            }
+          ]
+        },
+        {
+          "title": "Window",
+          "shortcuts": [
+            {
+              "title": "Show editor only",
+              "key": "ctrl+1"
+            },
+            {
+              "title": "Show note list and editor",
+              "key": "ctrl+2"
+            },
+            {
+              "title": "Show sidebar, note list, and editor",
+              "key": "ctrl+3"
+            },
+            {
+              "title": "Open settings",
+              "key": "cmd+,"
+            },
+            {
+              "title": "Toggle full screen",
+              "key": "ctrl+cmd+f"
+            },
+            {
+              "title": "Open main window",
+              "key": "cmd+\\"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

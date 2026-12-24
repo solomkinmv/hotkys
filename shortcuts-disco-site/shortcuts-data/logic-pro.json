@@ -1,0 +1,3303 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.apple.logic10",
+  "name": "Logic Pro",
+  "slug": "logic-pro",
+  "source": "https://support.apple.com/guide/logicpro/global-commands-lgcp02bf31b6/mac",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "Transport",
+          "shortcuts": [
+            {
+              "title": "Record",
+              "key": "r"
+            },
+            {
+              "title": "Record toggle",
+              "comment": "* on numeric keypad"
+            },
+            {
+              "title": "Discard recording and return",
+              "key": "cmd+."
+            },
+            {
+              "title": "Record into cell",
+              "key": "opt+r"
+            },
+            {
+              "title": "Capture as recording",
+              "key": "shift+r"
+            },
+            {
+              "title": "Play or stop",
+              "key": "space"
+            },
+            {
+              "title": "Play",
+              "comment": "Enter on numeric keypad"
+            },
+            {
+              "title": "Pause",
+              "comment": ". on numeric keypad"
+            },
+            {
+              "title": "Stop",
+              "comment": "0 on numeric keypad"
+            },
+            {
+              "title": "Preview selection-based processing",
+              "key": "shift+opt+space"
+            },
+            {
+              "title": "Rewind",
+              "key": ","
+            },
+            {
+              "title": "Forward",
+              "key": "."
+            },
+            {
+              "title": "Fast rewind",
+              "key": "shift+,"
+            },
+            {
+              "title": "Fast forward",
+              "key": "shift+."
+            },
+            {
+              "title": "Rewind by transient",
+              "key": "ctrl+,"
+            },
+            {
+              "title": "Forward by transient",
+              "key": "ctrl+."
+            },
+            {
+              "title": "Play from left window edge",
+              "key": "shift+enter"
+            },
+            {
+              "title": "Play from selection",
+              "key": "shift+space"
+            },
+            {
+              "title": "Go to beginning",
+              "key": "enter"
+            },
+            {
+              "title": "Go to end of last region",
+              "key": "opt+enter"
+            },
+            {
+              "title": "Go to position",
+              "key": "/"
+            },
+            {
+              "title": "Go to left locator",
+              "key": "ctrl+shift+,"
+            },
+            {
+              "title": "Go to right locator",
+              "key": "ctrl+shift+."
+            },
+            {
+              "title": "Go to selection start",
+              "key": "ctrl+home"
+            },
+            {
+              "title": "Go to selection end",
+              "key": "ctrl+end"
+            }
+          ]
+        },
+        {
+          "title": "Cycle and locators",
+          "shortcuts": [
+            {
+              "title": "Turn cycle mode on or off",
+              "key": "c"
+            },
+            {
+              "title": "Toggle cycle preview",
+              "key": "ctrl+c"
+            },
+            {
+              "title": "Set locators by selection and enable cycle",
+              "key": "cmd+u"
+            },
+            {
+              "title": "Set rounded locators and enable cycle",
+              "key": "u"
+            },
+            {
+              "title": "Move locators forward by cycle length",
+              "key": "shift+cmd+."
+            },
+            {
+              "title": "Move locators backward by cycle length",
+              "key": "shift+cmd+,"
+            },
+            {
+              "title": "Double cycle length",
+              "key": "shift+opt+cmd+."
+            },
+            {
+              "title": "Halve cycle length",
+              "key": "shift+opt+cmd+,"
+            },
+            {
+              "title": "Set punch in locator by playhead",
+              "key": "ctrl+opt+cmd+i"
+            },
+            {
+              "title": "Set punch in locator by rounded playhead",
+              "key": "ctrl+shift+opt+cmd+i"
+            },
+            {
+              "title": "Set punch out locator by playhead",
+              "key": "ctrl+opt+cmd+o"
+            },
+            {
+              "title": "Set punch out locator by rounded playhead",
+              "key": "ctrl+shift+opt+cmd+o"
+            }
+          ]
+        },
+        {
+          "title": "Markers",
+          "shortcuts": [
+            {
+              "title": "Create marker",
+              "key": "opt+'"
+            },
+            {
+              "title": "Create marker without rounding",
+              "key": "ctrl+opt+'"
+            },
+            {
+              "title": "Create marker for selection",
+              "key": "shift+opt+'"
+            },
+            {
+              "title": "Delete marker",
+              "key": "opt+backspace"
+            },
+            {
+              "title": "Rename marker",
+              "key": "shift+'"
+            },
+            {
+              "title": "Go to marker number",
+              "key": "opt+/"
+            },
+            {
+              "title": "Go to previous marker and set locators",
+              "key": "opt+,"
+            },
+            {
+              "title": "Go to next marker and set locators",
+              "key": "opt+."
+            },
+            {
+              "title": "Set locators by marker and enable cycle",
+              "key": "ctrl+opt+c"
+            },
+            {
+              "title": "Set locators by previous marker",
+              "key": "ctrl+opt+,"
+            },
+            {
+              "title": "Set locators by next marker",
+              "key": "ctrl+opt+."
+            }
+          ]
+        },
+        {
+          "title": "Modes",
+          "shortcuts": [
+            {
+              "title": "Toggle autopunch mode",
+              "key": "ctrl+opt+cmd+p"
+            },
+            {
+              "title": "Solo tracks of selected regions or cells",
+              "key": "ctrl+s"
+            },
+            {
+              "title": "Clear or recall solo",
+              "key": "opt+s"
+            },
+            {
+              "title": "Mute off for all",
+              "key": "ctrl+shift+m"
+            },
+            {
+              "title": "Toggle metronome click",
+              "key": "k"
+            },
+            {
+              "title": "Toggle count-in",
+              "key": "shift+k"
+            },
+            {
+              "title": "Toggle activation of all tracks",
+              "key": "ctrl+shift+opt+a"
+            },
+            {
+              "title": "Stop all cells",
+              "key": "cmd+enter"
+            },
+            {
+              "title": "Free tempo recording",
+              "key": "ctrl+opt+cmd+r"
+            },
+            {
+              "title": "Sustain inserted notes",
+              "key": "-"
+            }
+          ]
+        },
+        {
+          "title": "Windows and editors",
+          "shortcuts": [
+            {
+              "title": "Open main window",
+              "key": "cmd+1"
+            },
+            {
+              "title": "Open mixer",
+              "key": "cmd+2"
+            },
+            {
+              "title": "Open step sequencer",
+              "key": "cmd+3"
+            },
+            {
+              "title": "Open piano roll",
+              "key": "cmd+4"
+            },
+            {
+              "title": "Open score editor",
+              "key": "cmd+5"
+            },
+            {
+              "title": "Open audio file editor",
+              "key": "cmd+6"
+            },
+            {
+              "title": "Open event list",
+              "key": "cmd+7"
+            },
+            {
+              "title": "Open project audio",
+              "key": "cmd+8"
+            },
+            {
+              "title": "Open transform",
+              "key": "cmd+9"
+            },
+            {
+              "title": "Open MIDI environment",
+              "key": "cmd+0"
+            },
+            {
+              "title": "Open tempo list",
+              "key": "shift+opt+t"
+            },
+            {
+              "title": "Open automation settings",
+              "key": "opt+a"
+            },
+            {
+              "title": "Open movie",
+              "key": "opt+cmd+o"
+            },
+            {
+              "title": "Open in external sample editor",
+              "key": "shift+w"
+            },
+            {
+              "title": "Open settings",
+              "key": "cmd+,"
+            },
+            {
+              "title": "Open key command assignments",
+              "key": "opt+k"
+            },
+            {
+              "title": "Show or hide mixer",
+              "key": "x"
+            },
+            {
+              "title": "Show or hide Smart Controls",
+              "key": "y"
+            },
+            {
+              "title": "Show or hide score editor",
+              "key": "n"
+            },
+            {
+              "title": "Show or hide piano roll",
+              "key": "p"
+            },
+            {
+              "title": "Show or hide audio file editor",
+              "key": "w"
+            },
+            {
+              "title": "Show or hide browser",
+              "key": "b"
+            },
+            {
+              "title": "Search in browser",
+              "key": "cmd+f"
+            },
+            {
+              "title": "Show or hide play surface",
+              "key": "cmd+k"
+            },
+            {
+              "title": "Show or hide step input keyboard",
+              "key": "opt+cmd+k"
+            },
+            {
+              "title": "Show or hide event float",
+              "key": "opt+e"
+            },
+            {
+              "title": "Show or hide region inspector float",
+              "key": "shift+opt+r"
+            },
+            {
+              "title": "Show or hide staff styles",
+              "key": "ctrl+shift+opt+s"
+            },
+            {
+              "title": "Show or hide score sets",
+              "key": "ctrl+shift+opt+i"
+            },
+            {
+              "title": "Show or hide colors",
+              "key": "opt+c"
+            },
+            {
+              "title": "Show or hide all plug-in windows",
+              "key": "v"
+            },
+            {
+              "title": "Show or hide Quick Help",
+              "key": "shift+/"
+            },
+            {
+              "title": "Show detailed help",
+              "key": "cmd+/"
+            },
+            {
+              "title": "Note repeat",
+              "key": "ctrl+opt+enter"
+            },
+            {
+              "title": "Spot erase",
+              "key": "ctrl+opt+backspace"
+            }
+          ]
+        },
+        {
+          "title": "Automation",
+          "shortcuts": [
+            {
+              "title": "Toggle track automation off or read",
+              "key": "ctrl+cmd+o"
+            },
+            {
+              "title": "Toggle track automation latch or read",
+              "key": "ctrl+cmd+a"
+            },
+            {
+              "title": "Set all tracks to automation off",
+              "key": "ctrl+shift+cmd+o"
+            },
+            {
+              "title": "Set all tracks to automation read",
+              "key": "ctrl+shift+cmd+r"
+            },
+            {
+              "title": "Set all tracks to automation touch",
+              "key": "ctrl+shift+cmd+t"
+            },
+            {
+              "title": "Set all tracks to automation latch",
+              "key": "ctrl+shift+cmd+l"
+            },
+            {
+              "title": "Open track automation event list",
+              "key": "ctrl+cmd+e"
+            },
+            {
+              "title": "Toggle Automation Quick Access",
+              "key": "ctrl+opt+cmd+a"
+            }
+          ]
+        },
+        {
+          "title": "Groups",
+          "shortcuts": [
+            {
+              "title": "Enable or disable groups",
+              "key": "shift+g"
+            },
+            {
+              "title": "Show or hide groups window",
+              "key": "shift+opt+g"
+            },
+            {
+              "title": "Create group for selected tracks",
+              "key": "ctrl+cmd+g"
+            },
+            {
+              "title": "Toggle hide group 1",
+              "key": "ctrl+shift+1"
+            },
+            {
+              "title": "Toggle hide group 2",
+              "key": "ctrl+shift+2"
+            },
+            {
+              "title": "Toggle hide group 3",
+              "key": "ctrl+shift+3"
+            },
+            {
+              "title": "Toggle hide group 4",
+              "key": "ctrl+shift+4"
+            },
+            {
+              "title": "Toggle hide group 5",
+              "key": "ctrl+shift+5"
+            },
+            {
+              "title": "Toggle hide group 6",
+              "key": "ctrl+shift+6"
+            },
+            {
+              "title": "Toggle hide group 7",
+              "key": "ctrl+shift+7"
+            },
+            {
+              "title": "Toggle hide group 8",
+              "key": "ctrl+shift+8"
+            },
+            {
+              "title": "Toggle hide group 9",
+              "key": "ctrl+shift+9"
+            }
+          ]
+        },
+        {
+          "title": "Tracks and channel strips",
+          "shortcuts": [
+            {
+              "title": "Select previous track",
+              "key": "up"
+            },
+            {
+              "title": "Select next track",
+              "key": "down"
+            },
+            {
+              "title": "Toggle channel strip mute",
+              "key": "m"
+            },
+            {
+              "title": "Toggle channel strip solo",
+              "key": "s"
+            },
+            {
+              "title": "Toggle input monitoring",
+              "key": "ctrl+i"
+            },
+            {
+              "title": "Toggle channel strip format",
+              "key": "ctrl+shift+s"
+            },
+            {
+              "title": "Next channel strip setting",
+              "key": "shift+]"
+            },
+            {
+              "title": "Previous channel strip setting",
+              "key": "shift+["
+            },
+            {
+              "title": "Copy channel strip setting",
+              "key": "opt+cmd+c"
+            },
+            {
+              "title": "Paste channel strip setting",
+              "key": "opt+cmd+v"
+            },
+            {
+              "title": "Next patch or plug-in setting",
+              "key": "]"
+            },
+            {
+              "title": "Previous patch or plug-in setting",
+              "key": "["
+            },
+            {
+              "title": "Undo plug-in change",
+              "key": "ctrl+cmd+z"
+            },
+            {
+              "title": "Redo plug-in change",
+              "key": "ctrl+shift+cmd+z"
+            }
+          ]
+        },
+        {
+          "title": "Nudge values",
+          "shortcuts": [
+            {
+              "title": "Set nudge value to bar",
+              "key": "ctrl+opt+m"
+            },
+            {
+              "title": "Set nudge value to beat",
+              "key": "ctrl+opt+b"
+            },
+            {
+              "title": "Set nudge value to division",
+              "key": "ctrl+opt+d"
+            },
+            {
+              "title": "Set nudge value to tick",
+              "key": "ctrl+opt+t"
+            },
+            {
+              "title": "Set nudge value to SMPTE frame",
+              "key": "ctrl+opt+f"
+            },
+            {
+              "title": "Set nudge value to 0.5 SMPTE frame",
+              "key": "ctrl+opt+h"
+            },
+            {
+              "title": "Set nudge value to sample",
+              "key": "ctrl+opt+s"
+            },
+            {
+              "title": "Set nudge value to 1 ms",
+              "key": "ctrl+opt+1"
+            },
+            {
+              "title": "Set nudge value to 10 ms",
+              "key": "ctrl+opt+0"
+            }
+          ]
+        },
+        {
+          "title": "Projects and files",
+          "shortcuts": [
+            {
+              "title": "New empty project",
+              "key": "shift+cmd+n"
+            },
+            {
+              "title": "New project from template",
+              "key": "cmd+n"
+            },
+            {
+              "title": "Open project",
+              "key": "cmd+o"
+            },
+            {
+              "title": "Project settings",
+              "key": "opt+p"
+            },
+            {
+              "title": "Save",
+              "key": "cmd+s"
+            },
+            {
+              "title": "Save project as",
+              "key": "shift+cmd+s"
+            },
+            {
+              "title": "Close project",
+              "key": "opt+cmd+w"
+            },
+            {
+              "title": "Print",
+              "key": "cmd+p"
+            },
+            {
+              "title": "Import",
+              "key": "cmd+i"
+            },
+            {
+              "title": "Export selection as MIDI file",
+              "key": "opt+cmd+e"
+            },
+            {
+              "title": "Export track as audio file",
+              "key": "cmd+e"
+            },
+            {
+              "title": "Export all tracks as audio files",
+              "key": "shift+cmd+e"
+            }
+          ]
+        },
+        {
+          "title": "App and windows",
+          "shortcuts": [
+            {
+              "title": "Close window",
+              "key": "cmd+w"
+            },
+            {
+              "title": "Cycle through windows",
+              "key": "cmd+`"
+            },
+            {
+              "title": "Cycle through windows backward",
+              "key": "shift+cmd+`"
+            },
+            {
+              "title": "Cycle through key focus areas",
+              "key": "tab"
+            },
+            {
+              "title": "Cycle through key focus areas backward",
+              "key": "shift+tab"
+            },
+            {
+              "title": "Enter or exit full screen",
+              "key": "ctrl+cmd+f"
+            },
+            {
+              "title": "Zoom window",
+              "key": "ctrl+cmd+m"
+            },
+            {
+              "title": "Minimize window",
+              "key": "cmd+m"
+            },
+            {
+              "title": "Minimize all windows",
+              "key": "opt+cmd+m"
+            },
+            {
+              "title": "Hide Logic Pro",
+              "key": "cmd+h"
+            },
+            {
+              "title": "Hide other apps",
+              "key": "opt+cmd+h"
+            },
+            {
+              "title": "Quit Logic Pro",
+              "key": "cmd+q"
+            }
+          ]
+        },
+        {
+          "title": "Various windows",
+          "shortcuts": [
+            {
+              "title": "Undo",
+              "key": "cmd+z"
+            },
+            {
+              "title": "Redo",
+              "key": "shift+cmd+z"
+            },
+            {
+              "title": "Undo History",
+              "key": "ctrl+opt+cmd+z"
+            },
+            {
+              "title": "Cut",
+              "key": "cmd+x"
+            },
+            {
+              "title": "Copy",
+              "key": "cmd+c"
+            },
+            {
+              "title": "Paste",
+              "key": "cmd+v"
+            },
+            {
+              "title": "Select All",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Deselect All",
+              "key": "shift+d"
+            },
+            {
+              "title": "Invert Selection",
+              "key": "shift+i"
+            },
+            {
+              "title": "Show Tool Menu",
+              "key": "t"
+            },
+            {
+              "title": "Set Next Tool or Edit Mode",
+              "key": "opt+pagedown"
+            },
+            {
+              "title": "Set Previous Tool or Edit Mode",
+              "key": "opt+pageup"
+            },
+            {
+              "title": "Zoom Horizontal Out",
+              "key": "cmd+left"
+            },
+            {
+              "title": "Zoom Horizontal In",
+              "key": "cmd+right"
+            },
+            {
+              "title": "Zoom Vertical Out",
+              "key": "cmd+up"
+            },
+            {
+              "title": "Zoom Vertical In",
+              "key": "cmd+down"
+            },
+            {
+              "title": "Recall Zoom 1",
+              "key": "ctrl+opt+cmd+1"
+            },
+            {
+              "title": "Recall Zoom 2",
+              "key": "ctrl+opt+cmd+2"
+            },
+            {
+              "title": "Recall Zoom 3",
+              "key": "ctrl+opt+cmd+3"
+            },
+            {
+              "title": "Save as Zoom 1",
+              "key": "ctrl+shift+opt+cmd+1"
+            },
+            {
+              "title": "Save as Zoom 2",
+              "key": "ctrl+shift+opt+cmd+2"
+            },
+            {
+              "title": "Save as Zoom 3",
+              "key": "ctrl+shift+opt+cmd+3"
+            },
+            {
+              "title": "Zoom to Fit Locators, Store Navigation Snapshot",
+              "key": "ctrl+shift+z"
+            },
+            {
+              "title": "Toggle Zoom to Fit Selection or All Contents",
+              "key": "z"
+            },
+            {
+              "title": "Store Navigation Snapshot",
+              "key": "shift+z"
+            },
+            {
+              "title": "Navigation: Back",
+              "key": "opt+z"
+            },
+            {
+              "title": "Navigation: Forward",
+              "key": "shift+opt+z"
+            },
+            {
+              "title": "Toggle Zoom Focused Track or Row",
+              "key": "ctrl+z"
+            },
+            {
+              "title": "Page Up",
+              "key": "pageup"
+            },
+            {
+              "title": "Page Down",
+              "key": "pagedown"
+            },
+            {
+              "title": "Page Left",
+              "key": "home"
+            },
+            {
+              "title": "Page Right",
+              "key": "end"
+            },
+            {
+              "title": "Catch Playhead Position",
+              "key": "`"
+            },
+            {
+              "title": "Show/Hide Local Inspector",
+              "key": "shift+opt+i"
+            },
+            {
+              "title": "Toggle MIDI Out (Note Preview)",
+              "key": "opt+o"
+            },
+            {
+              "title": "Toggle MIDI In (Step Record)",
+              "key": "opt+i"
+            },
+            {
+              "title": "Increase Last Clicked Parameter by 1",
+              "key": "="
+            },
+            {
+              "title": "Decrease Last Clicked Parameter by 1",
+              "key": "-"
+            },
+            {
+              "title": "Increase Last Clicked Parameter by 10",
+              "key": "shift+="
+            },
+            {
+              "title": "Decrease Last Clicked Parameter by 10",
+              "key": "shift+-"
+            },
+            {
+              "title": "Preview",
+              "key": "opt+space"
+            },
+            {
+              "title": "Search and Add Plug-in",
+              "key": "ctrl+cmd+p"
+            }
+          ]
+        },
+        {
+          "title": "Windows showing audio files",
+          "shortcuts": [
+            {
+              "title": "Show Files in Finder",
+              "key": "shift+cmd+r"
+            },
+            {
+              "title": "Toggle Snap Edits to Zero Crossings",
+              "comment": "Ctrl+0 on numeric keypad"
+            },
+            {
+              "title": "Add to Tracks",
+              "key": "cmd+;"
+            },
+            {
+              "title": "Remove Silence from Audio Region",
+              "key": "ctrl+x"
+            },
+            {
+              "title": "Show/Hide Selection-based Processing",
+              "key": "shift+opt+p"
+            },
+            {
+              "title": "Apply Selection-based Processing Again",
+              "key": "ctrl+opt+p"
+            }
+          ]
+        },
+        {
+          "title": "Main window tracks and editors",
+          "shortcuts": [
+            {
+              "title": "Show/Hide Automation",
+              "key": "a"
+            },
+            {
+              "title": "New Tracks",
+              "key": "opt+cmd+n"
+            },
+            {
+              "title": "New Audio Track",
+              "key": "opt+cmd+a"
+            },
+            {
+              "title": "New Software Instrument Track",
+              "key": "opt+cmd+s"
+            },
+            {
+              "title": "New Session Player SI Track",
+              "key": "opt+cmd+p"
+            },
+            {
+              "title": "New External MIDI Track",
+              "key": "opt+cmd+x"
+            },
+            {
+              "title": "New Track with Duplicate Settings",
+              "key": "cmd+d"
+            },
+            {
+              "title": "New Track with Duplicate Settings and Content",
+              "key": "shift+opt+cmd+d"
+            },
+            {
+              "title": "New Track with Next Channel / MIDI Channel",
+              "key": "ctrl+enter"
+            },
+            {
+              "title": "New Track with Same Channel Strip/Instrument",
+              "key": "ctrl+shift+enter"
+            },
+            {
+              "title": "Delete Track",
+              "key": "cmd+backspace"
+            },
+            {
+              "title": "Delete unused Tracks",
+              "key": "opt+cmd+backspace"
+            },
+            {
+              "title": "Search and Select Track",
+              "key": "ctrl+cmd+t"
+            },
+            {
+              "title": "Import Audio File",
+              "key": "shift+cmd+i"
+            },
+            {
+              "title": "Select All Following",
+              "key": "shift+f"
+            },
+            {
+              "title": "Select All Following of Same Track/Pitch",
+              "key": "ctrl+shift+f"
+            },
+            {
+              "title": "Select All Inside Locators",
+              "key": "shift+l"
+            },
+            {
+              "title": "Select Overlapped Regions/Events",
+              "key": "shift+o"
+            },
+            {
+              "title": "Select Equal Regions/Events",
+              "key": "shift+e"
+            },
+            {
+              "title": "Select Similar Regions/Events",
+              "key": "shift+s"
+            },
+            {
+              "title": "Select Same Subpositions",
+              "key": "shift+p"
+            },
+            {
+              "title": "Select Muted Regions/Cells/Events",
+              "key": "shift+m"
+            },
+            {
+              "title": "Select Same-Colored Regions/Cells/Events",
+              "key": "shift+c"
+            },
+            {
+              "title": "Select First, or Shift Marquee Selection Left",
+              "key": "shift+home"
+            },
+            {
+              "title": "Select Last, or Shift Marquee Selection Right",
+              "key": "shift+end"
+            },
+            {
+              "title": "Previous region/event, or marquee end left",
+              "key": "left"
+            },
+            {
+              "title": "Next region/event, or marquee end right",
+              "key": "right"
+            },
+            {
+              "title": "Toggle previous region or extend marquee left",
+              "key": "shift+left"
+            },
+            {
+              "title": "Toggle next region or extend marquee right",
+              "key": "shift+right"
+            },
+            {
+              "title": "Scroll to Selection",
+              "key": "shift+`"
+            },
+            {
+              "title": "Loop Regions/Cells/Folder On/Off",
+              "key": "ctrl+l"
+            },
+            {
+              "title": "Flex On/Off",
+              "key": "ctrl+f"
+            },
+            {
+              "title": "Reverse On/Off",
+              "key": "ctrl+shift+r"
+            },
+            {
+              "title": "Quantize Selected Regions/Cells/Events",
+              "key": "q"
+            },
+            {
+              "title": "Dequantize",
+              "key": "opt+cmd+q"
+            },
+            {
+              "title": "Delete Duplicated MIDI Events",
+              "key": "opt+d"
+            },
+            {
+              "title": "Paste Replace",
+              "key": "shift+cmd+v"
+            },
+            {
+              "title": "Repeat Regions/Cells/Events",
+              "key": "cmd+r"
+            },
+            {
+              "title": "Set Optimal Region/Cell Lengths Rounded by Bar",
+              "key": "ctrl+\\"
+            },
+            {
+              "title": "Convert to MIDI Region/Cell",
+              "key": "ctrl+opt+cmd+m"
+            },
+            {
+              "title": "Join Regions/Notes",
+              "key": "cmd+j"
+            },
+            {
+              "title": "Split regions/events at locators or marquee",
+              "key": "opt+cmd+t"
+            },
+            {
+              "title": "Split Regions/Events at Playhead Position",
+              "key": "cmd+t"
+            },
+            {
+              "title": "Transpose +1 semitone or nudge automation up",
+              "key": "opt+up"
+            },
+            {
+              "title": "Transpose -1 semitone or nudge automation down",
+              "key": "opt+down"
+            },
+            {
+              "title": "Transpose +12 semitones or automation up 10",
+              "key": "shift+opt+up"
+            },
+            {
+              "title": "Transpose -12 semitones or automation down 10",
+              "key": "shift+opt+down"
+            },
+            {
+              "title": "Move region/event to playhead (Pickup Clock)",
+              "key": ";"
+            },
+            {
+              "title": "Move to playhead and select next (Pickup Clock+)",
+              "key": "shift+;"
+            },
+            {
+              "title": "Set region/event start to playhead",
+              "key": "cmd+["
+            },
+            {
+              "title": "Set Region/Event/Marquee End to Playhead Position",
+              "key": "cmd+]"
+            },
+            {
+              "title": "Nudge region/event position right",
+              "key": "opt+right"
+            },
+            {
+              "title": "Nudge region/event position left",
+              "key": "opt+left"
+            },
+            {
+              "title": "Nudge region/event length right",
+              "key": "shift+opt+right"
+            },
+            {
+              "title": "Nudge region/event length left",
+              "key": "shift+opt+left"
+            },
+            {
+              "title": "Slip Right by Nudge Value",
+              "key": "ctrl+opt+right"
+            },
+            {
+              "title": "Slip Left by Nudge Value",
+              "key": "ctrl+opt+left"
+            },
+            {
+              "title": "Rotate Right by Nudge Value",
+              "key": "ctrl+opt+cmd+right"
+            },
+            {
+              "title": "Rotate Left by Nudge Value",
+              "key": "ctrl+opt+cmd+left"
+            },
+            {
+              "title": "Open Track Stack",
+              "key": "ctrl+cmd+right"
+            },
+            {
+              "title": "Close Track Stack",
+              "key": "ctrl+cmd+left"
+            },
+            {
+              "title": "Mute Notes/Regions/Cells/Folders On/Off",
+              "key": "ctrl+m"
+            },
+            {
+              "title": "Unlock SMPTE Position",
+              "key": "cmd+pageup"
+            },
+            {
+              "title": "Lock SMPTE Position",
+              "key": "cmd+pagedown"
+            },
+            {
+              "title": "Toggle Snap to Grid",
+              "key": "cmd+g"
+            },
+            {
+              "title": "Shuffle Left",
+              "key": "opt+["
+            },
+            {
+              "title": "Shuffle Right",
+              "key": "opt+]"
+            },
+            {
+              "title": "Bounce",
+              "key": "cmd+b"
+            },
+            {
+              "title": "Create Time Signature Change",
+              "key": "ctrl+shift+opt+t"
+            },
+            {
+              "title": "Create Key Signature Change",
+              "key": "ctrl+shift+opt+k"
+            }
+          ]
+        },
+        {
+          "title": "Various editors",
+          "shortcuts": [
+            {
+              "title": "Select Same Channels",
+              "key": "shift+h"
+            },
+            {
+              "title": "Select Same Articulation",
+              "key": "shift+a"
+            },
+            {
+              "title": "Trim note end to remove overlaps (8 ticks gap)",
+              "key": "\\"
+            },
+            {
+              "title": "Trim Note End to Following Notes (8 Ticks Gap)",
+              "key": "shift+\\"
+            },
+            {
+              "title": "Select Highest Notes",
+              "key": "shift+up"
+            },
+            {
+              "title": "Select Lowest Notes",
+              "key": "shift+down"
+            },
+            {
+              "title": "Show event position/length as time or bars",
+              "key": "ctrl+opt+r"
+            }
+          ]
+        },
+        {
+          "title": "Views showing time ruler",
+          "shortcuts": [
+            {
+              "title": "Secondary Ruler",
+              "key": "ctrl+shift+opt+r"
+            },
+            {
+              "title": "Scroll in Play",
+              "key": "ctrl+`"
+            },
+            {
+              "title": "Show/Hide Global Tracks",
+              "key": "g"
+            },
+            {
+              "title": "Configure Global Tracks",
+              "key": "opt+g"
+            },
+            {
+              "title": "Show Single Global Track On/Off",
+              "key": "ctrl+opt+cmd+g"
+            },
+            {
+              "title": "Show/Hide Arrangement Track",
+              "key": "shift+cmd+a"
+            },
+            {
+              "title": "Show/Hide Marker Track",
+              "key": "shift+cmd+k"
+            },
+            {
+              "title": "Show/Hide Movie Track",
+              "key": "shift+cmd+o"
+            },
+            {
+              "title": "Show/Hide Tempo Track",
+              "key": "shift+cmd+t"
+            },
+            {
+              "title": "Show/Hide Chord Track",
+              "key": "shift+cmd+c"
+            },
+            {
+              "title": "Show/Hide Beat Mapping Track",
+              "key": "shift+cmd+b"
+            },
+            {
+              "title": "Show/Hide Marker Track Only",
+              "key": "'"
+            },
+            {
+              "title": "Transpose Chords +1 Semitone",
+              "key": "shift+opt+cmd+up"
+            },
+            {
+              "title": "Transpose Chords –1 Semitone",
+              "key": "shift+opt+cmd+down"
+            }
+          ]
+        },
+        {
+          "title": "Views showing automation",
+          "shortcuts": [
+            {
+              "title": "Automation: Cycle Through Used Parameters",
+              "key": "cmd+y"
+            },
+            {
+              "title": "Automation: Display Off",
+              "key": "shift+cmd+y"
+            }
+          ]
+        },
+        {
+          "title": "Main window tracks",
+          "shortcuts": [
+            {
+              "title": "Extend Track Selection Up",
+              "key": "shift+up"
+            },
+            {
+              "title": "Extend Track Selection Down",
+              "key": "shift+down"
+            },
+            {
+              "title": "Select Previous Region/Cell on Focused Track",
+              "key": "left"
+            },
+            {
+              "title": "Select Next Region/Cell on Focused Track",
+              "key": "right"
+            },
+            {
+              "title": "Pack Take Folder",
+              "key": "ctrl+shift+cmd+f"
+            },
+            {
+              "title": "Unpack Take Folder to Existing Tracks",
+              "key": "ctrl+cmd+u"
+            },
+            {
+              "title": "Unpack Take Folder to New Tracks",
+              "key": "ctrl+shift+cmd+u"
+            },
+            {
+              "title": "Create 1 Track Automation Point at Region Borders",
+              "key": "ctrl+shift+cmd+1"
+            },
+            {
+              "title": "Create 2 Track Automation Points at Region Borders",
+              "key": "ctrl+shift+cmd+2"
+            },
+            {
+              "title": "Create 1 automation point at region borders",
+              "key": "ctrl+cmd+1"
+            },
+            {
+              "title": "Create 2 automation points at region borders",
+              "key": "ctrl+cmd+2"
+            },
+            {
+              "title": "Delete Redundant Automation Points",
+              "key": "ctrl+backspace"
+            },
+            {
+              "title": "Delete Visible Automation on Selected Track",
+              "key": "ctrl+cmd+backspace"
+            },
+            {
+              "title": "Delete All Automation on Selected Track",
+              "key": "ctrl+shift+cmd+backspace"
+            },
+            {
+              "title": "Delete Orphaned Automation on Selected Track",
+              "key": "ctrl+shift+backspace"
+            },
+            {
+              "title": "Move Visible Region Data to Track Automation",
+              "key": "ctrl+cmd+up"
+            },
+            {
+              "title": "Move Visible Track Automation to Region",
+              "key": "ctrl+cmd+down"
+            },
+            {
+              "title": "Move All Region Data to Track Automation",
+              "key": "ctrl+shift+cmd+up"
+            },
+            {
+              "title": "Move All Track Automation to Region",
+              "key": "ctrl+shift+cmd+down"
+            },
+            {
+              "title": "Un/disclose Take Folder",
+              "key": "opt+f"
+            },
+            {
+              "title": "Flatten Take Folder/Cell",
+              "key": "shift+opt+u"
+            },
+            {
+              "title": "Flatten and Merge Take Folder/Cell",
+              "key": "opt+u"
+            },
+            {
+              "title": "Rename Take or Comp",
+              "key": "shift+t"
+            },
+            {
+              "title": "Delete Take or Comp",
+              "key": "shift+opt+backspace"
+            },
+            {
+              "title": "Toggle Take Folder Quick Swipe Comping Mode",
+              "key": "opt+q"
+            },
+            {
+              "title": "Select Previous Take or Comp",
+              "key": "shift+cmd+up"
+            },
+            {
+              "title": "Select Next Take or Comp",
+              "key": "shift+cmd+down"
+            },
+            {
+              "title": "Create Track Stack",
+              "key": "shift+cmd+d"
+            },
+            {
+              "title": "Create Folder Stack",
+              "key": "shift+cmd+f"
+            },
+            {
+              "title": "Create Summing Stack",
+              "key": "shift+cmd+g"
+            },
+            {
+              "title": "Flatten Stack",
+              "key": "shift+cmd+u"
+            },
+            {
+              "title": "Bounce Regions/Cells in Place",
+              "key": "ctrl+b"
+            },
+            {
+              "title": "Bounce Tracks in Place",
+              "key": "ctrl+cmd+b"
+            },
+            {
+              "title": "Drum Replacement/Doubling",
+              "key": "ctrl+d"
+            },
+            {
+              "title": "Hide/Show Selected Tracks",
+              "key": "ctrl+h"
+            },
+            {
+              "title": "Unhide All Tracks",
+              "key": "ctrl+shift+h"
+            },
+            {
+              "title": "Toggle Hide View",
+              "key": "h"
+            },
+            {
+              "title": "Toggle Track On",
+              "key": "opt+m"
+            },
+            {
+              "title": "Toggle Track Record Enable",
+              "key": "ctrl+r"
+            },
+            {
+              "title": "Individual Track Zoom In",
+              "key": "opt+cmd+down"
+            },
+            {
+              "title": "Individual Track Zoom Out",
+              "key": "opt+cmd+up"
+            },
+            {
+              "title": "Toggle Individual Track Zoom",
+              "key": "opt+cmd+z"
+            },
+            {
+              "title": "Reset Individual Track Zoom",
+              "key": "opt+cmd+backspace"
+            },
+            {
+              "title": "Individual Track Zoom Reset for All Tracks",
+              "key": "shift+opt+cmd+backspace"
+            },
+            {
+              "title": "Convert Alias to a Region Copy",
+              "key": "ctrl+a"
+            },
+            {
+              "title": "Select All Aliases of Region",
+              "key": "shift+opt+a"
+            },
+            {
+              "title": "Audio Crossfade Options for Merge",
+              "key": "opt+x"
+            },
+            {
+              "title": "Apply Default Crossfade",
+              "key": "ctrl+opt+x"
+            },
+            {
+              "title": "Apply Last Edited Fade Again",
+              "key": "shift+opt+x"
+            },
+            {
+              "title": "Join Regions per Tracks / Fill Cell",
+              "key": "j"
+            },
+            {
+              "title": "Cut Section Between Locators (Global)",
+              "key": "ctrl+cmd+x"
+            },
+            {
+              "title": "Insert Silence Between Locators (Global)",
+              "key": "ctrl+cmd+i"
+            },
+            {
+              "title": "Insert Section at Playhead (Global)",
+              "key": "ctrl+cmd+v"
+            },
+            {
+              "title": "Repeat Section Between Locators (Global)",
+              "key": "ctrl+cmd+r"
+            },
+            {
+              "title": "Cut Sections of Selected Arrangement Markers",
+              "key": "opt+cmd+delete"
+            },
+            {
+              "title": "Insert Scenes at Playhead",
+              "key": "cmd+end"
+            },
+            {
+              "title": "Rename Track",
+              "key": "shift+enter"
+            },
+            {
+              "title": "Move Selected Regions to Focused Track",
+              "key": "ctrl+shift+t"
+            },
+            {
+              "title": "Move Region to Recorded Position",
+              "key": "shift+opt+cmd+r"
+            },
+            {
+              "title": "Convert Regions to New Regions",
+              "key": "opt+cmd+r"
+            },
+            {
+              "title": "Convert Regions to New Audio Files",
+              "key": "opt+cmd+f"
+            },
+            {
+              "title": "Convert Regions to New Sampler Track",
+              "key": "ctrl+e"
+            },
+            {
+              "title": "Time Stretch Region Length to Locators",
+              "key": "opt+cmd+l"
+            },
+            {
+              "title": "Time Stretch Region Length to Nearest Bar",
+              "key": "opt+cmd+b"
+            },
+            {
+              "title": "Normalize Region/Cell Gain",
+              "key": "ctrl+opt+g"
+            },
+            {
+              "title": "Apply Normalize Region/Cell Gain Again",
+              "key": "ctrl+g"
+            },
+            {
+              "title": "Add Region/Cell to Loop Library",
+              "key": "ctrl+shift+o"
+            },
+            {
+              "title": "Apply All Region/Cell Parameters Permanently",
+              "key": "ctrl+n"
+            },
+            {
+              "title": "Apply Quantization Permanently",
+              "key": "ctrl+q"
+            },
+            {
+              "title": "Convert Loops to Regions",
+              "key": "ctrl+cmd+l"
+            },
+            {
+              "title": "Remove Overlaps",
+              "key": "\\"
+            },
+            {
+              "title": "Trim Region End to Next Region",
+              "key": "shift+\\"
+            },
+            {
+              "title": "Trim Regions to Fill within Locators",
+              "key": "opt+\\"
+            },
+            {
+              "title": "Crop outside locators or marquee selection",
+              "key": "cmd+\\"
+            },
+            {
+              "title": "Switch between Live Loops Grid and Tracks View",
+              "key": "l"
+            },
+            {
+              "title": "Show Both, Live Loops Grid and Tracks View",
+              "key": "opt+l"
+            },
+            {
+              "title": "Copy to Live Loops Scene",
+              "key": "cmd+home"
+            },
+            {
+              "title": "Hide/Show Track Automation",
+              "key": "a"
+            },
+            {
+              "title": "Show/Hide Flex Pitch/Time",
+              "key": "f"
+            },
+            {
+              "title": "Trim Region Start to Previous Transient",
+              "key": "ctrl+shift+["
+            },
+            {
+              "title": "Trim Region Start to Next Transient",
+              "key": "ctrl+shift+]"
+            },
+            {
+              "title": "Trim Region End to Previous Transient",
+              "key": "ctrl+["
+            },
+            {
+              "title": "Trim Region End to Next Transient",
+              "key": "ctrl+]"
+            },
+            {
+              "title": "Rename Regions/Cells/Scenes",
+              "key": "shift+n"
+            },
+            {
+              "title": "Name Regions/Cells by Track Name",
+              "key": "shift+opt+n"
+            },
+            {
+              "title": "Name Tracks by Region/Cell Name",
+              "key": "shift+opt+cmd+n"
+            },
+            {
+              "title": "Color Regions/Cells by Track Color",
+              "key": "shift+opt+c"
+            },
+            {
+              "title": "Color Tracks by Region/Cell Color",
+              "key": "shift+opt+cmd+c"
+            },
+            {
+              "title": "Waveform Vertical Zoom Out",
+              "key": "cmd+-"
+            },
+            {
+              "title": "Waveform Vertical Zoom In",
+              "key": "cmd+="
+            },
+            {
+              "title": "Show/Hide Toolbar",
+              "key": "ctrl+opt+cmd+t"
+            },
+            {
+              "title": "Configure Track Header",
+              "key": "opt+t"
+            },
+            {
+              "title": "Show/Hide Editor",
+              "key": "e"
+            },
+            {
+              "title": "Show/Hide Note Pad",
+              "key": "ctrl+shift+p"
+            },
+            {
+              "title": "Show/Hide List Editors",
+              "key": "d"
+            },
+            {
+              "title": "Show/Hide Project Files",
+              "key": "o"
+            },
+            {
+              "title": "Show/Hide Output Track",
+              "key": "shift+cmd+m"
+            },
+            {
+              "title": "Toggle Alignment Guides",
+              "key": "opt+cmd+g"
+            },
+            {
+              "title": "New Track Alternative",
+              "key": "ctrl+opt+cmd+n"
+            },
+            {
+              "title": "Duplicate Track Alternative",
+              "key": "ctrl+opt+cmd+d"
+            },
+            {
+              "title": "Delete Inactive Track Alternatives",
+              "key": "ctrl+opt+cmd+delete"
+            },
+            {
+              "title": "Rename Track Alternative",
+              "key": "ctrl+opt+cmd+enter"
+            },
+            {
+              "title": "Show/Hide Inactive Track Alternatives",
+              "key": "ctrl+opt+a"
+            },
+            {
+              "title": "Activate Next Track Alternative",
+              "key": "ctrl+opt+up"
+            },
+            {
+              "title": "Activate Previous Track Alternative",
+              "key": "ctrl+opt+down"
+            },
+            {
+              "title": "Next chord in chord group (Edit Chord dialog)",
+              "key": "tab"
+            },
+            {
+              "title": "Previous chord in chord group (Edit Chord dialog)",
+              "key": "shift+tab"
+            }
+          ]
+        },
+        {
+          "title": "Live Loops grid",
+          "shortcuts": [
+            {
+              "title": "Queue Cell/Scene Playback",
+              "key": "opt+enter"
+            },
+            {
+              "title": "Trigger Cells or Scene",
+              "key": "enter"
+            },
+            {
+              "title": "Trigger Focused Scene",
+              "key": "opt+cmd+enter"
+            },
+            {
+              "title": "Retrigger Selected Cells or Focused Scene",
+              "key": "ctrl+cmd+enter"
+            },
+            {
+              "title": "Insert Empty Scene",
+              "key": "cmd+pagedown"
+            },
+            {
+              "title": "Copy Playing Cells Here",
+              "key": "cmd+pageup"
+            },
+            {
+              "title": "Select Playing Cells",
+              "key": "shift+p"
+            },
+            {
+              "title": "Select Next Lower Cell, or Next Track",
+              "key": "down"
+            },
+            {
+              "title": "Select Next Upper Cell, or Previous Track",
+              "key": "up"
+            },
+            {
+              "title": "Extend Cell, or Track Selection Up",
+              "key": "shift+up"
+            },
+            {
+              "title": "Extend Cell, or Track Selection Down",
+              "key": "shift+down"
+            },
+            {
+              "title": "Select Previous Scene",
+              "key": "opt+left"
+            },
+            {
+              "title": "Select Next Scene",
+              "key": "opt+right"
+            },
+            {
+              "title": "Enable Performance Recording On/Off",
+              "key": "ctrl+p"
+            },
+            {
+              "title": "Unpack Take Cell to Existing Scenes",
+              "key": "ctrl+opt+cmd+u"
+            },
+            {
+              "title": "Unpack Take Cell to New Scenes",
+              "key": "ctrl+shift+opt+cmd+u"
+            },
+            {
+              "title": "Toggle Grid Horizontal Zoom",
+              "key": "ctrl+opt+z"
+            }
+          ]
+        },
+        {
+          "title": "Mixer",
+          "shortcuts": [
+            {
+              "title": "Cycle Through Mixer Modes (Single, Track, All)",
+              "key": "shift+x"
+            },
+            {
+              "title": "Select Audio Channel Strips",
+              "key": "shift+a"
+            },
+            {
+              "title": "Select Instrument Channel Strips",
+              "key": "shift+s"
+            },
+            {
+              "title": "Select Auxiliary Channel Strips",
+              "key": "shift+f"
+            },
+            {
+              "title": "Select Output Channel Strips",
+              "key": "shift+o"
+            },
+            {
+              "title": "Select MIDI Channel Strips",
+              "key": "shift+e"
+            },
+            {
+              "title": "Select Same-Colored Channel Strips",
+              "key": "shift+c"
+            },
+            {
+              "title": "Select Muted Channel Strips",
+              "key": "shift+m"
+            },
+            {
+              "title": "Select Previous (Left) Channel Strip",
+              "key": "left"
+            },
+            {
+              "title": "Select Next (Right) Channel Strip",
+              "key": "right"
+            },
+            {
+              "title": "Create New Auxiliary Channel Strip",
+              "key": "ctrl+n"
+            },
+            {
+              "title": "Create Tracks for Selected Channel Strips",
+              "key": "ctrl+t"
+            },
+            {
+              "title": "Show/Hide Long Faders",
+              "key": "ctrl+shift+l"
+            },
+            {
+              "title": "Show/Hide Grouping",
+              "key": "ctrl+shift+g"
+            },
+            {
+              "title": "Show/Hide Track Icon",
+              "key": "ctrl+shift+i"
+            },
+            {
+              "title": "Show/Hide VCA",
+              "key": "ctrl+shift+v"
+            },
+            {
+              "title": "Show/Hide Track Number",
+              "key": "ctrl+shift+x"
+            },
+            {
+              "title": "Show/Hide Notes",
+              "key": "ctrl+shift+n"
+            },
+            {
+              "title": "Configure Channel Strip Components",
+              "key": "opt+x"
+            },
+            {
+              "title": "Apply Channel Strip Configuration User Default",
+              "key": "ctrl+shift+u"
+            },
+            {
+              "title": "Sends on Faders - Cycle Through Sends",
+              "key": "ctrl+opt+cmd+s"
+            }
+          ]
+        },
+        {
+          "title": "MIDI Environment",
+          "shortcuts": [
+            {
+              "title": "Clear Cables only",
+              "key": "ctrl+backspace"
+            },
+            {
+              "title": "Object move left",
+              "key": "opt+left"
+            },
+            {
+              "title": "Object move right",
+              "key": "opt+right"
+            },
+            {
+              "title": "Object move up",
+              "key": "opt+up"
+            },
+            {
+              "title": "Object move down",
+              "key": "opt+down"
+            },
+            {
+              "title": "Object Width -1 Pixel",
+              "key": "shift+opt+left"
+            },
+            {
+              "title": "Object Width +1 Pixel",
+              "key": "shift+opt+right"
+            },
+            {
+              "title": "Object Height -1 Pixel",
+              "key": "shift+opt+up"
+            },
+            {
+              "title": "Object Height +1 Pixel",
+              "key": "shift+opt+down"
+            },
+            {
+              "title": "Show/Hide Cables",
+              "key": "ctrl+c"
+            },
+            {
+              "title": "Protect Cabling/Positions",
+              "key": "ctrl+p"
+            },
+            {
+              "title": "Define Custom Bank Messages",
+              "key": "shift+i"
+            },
+            {
+              "title": "Select Unused Instruments",
+              "key": "shift+u"
+            },
+            {
+              "title": "Select Cable Destination",
+              "key": "shift+right"
+            },
+            {
+              "title": "Select Cable Origin",
+              "key": "shift+left"
+            },
+            {
+              "title": "Select Next Object Above",
+              "key": "up"
+            },
+            {
+              "title": "Select Next Object Below",
+              "key": "down"
+            },
+            {
+              "title": "Select Next Object Left",
+              "key": "left"
+            },
+            {
+              "title": "Select Next Object Right",
+              "key": "right"
+            },
+            {
+              "title": "Send Selected Fader Values",
+              "key": "ctrl+v"
+            },
+            {
+              "title": "Delete Layer",
+              "key": "cmd+backspace"
+            },
+            {
+              "title": "Cable serially",
+              "key": "ctrl+s"
+            }
+          ]
+        },
+        {
+          "title": "Piano Roll",
+          "shortcuts": [
+            {
+              "title": "Toggle Time Handles",
+              "key": "shift+t"
+            },
+            {
+              "title": "Define Brush Pattern and Set Brush Tool",
+              "key": "ctrl+shift+b"
+            },
+            {
+              "title": "Reset Brush Pattern",
+              "key": "ctrl+shift+backspace"
+            }
+          ]
+        },
+        {
+          "title": "Score Editor",
+          "shortcuts": [
+            {
+              "title": "Page View",
+              "key": "ctrl+p"
+            },
+            {
+              "title": "Explode Folders",
+              "key": "ctrl+f"
+            },
+            {
+              "title": "Explode Polyphony",
+              "key": "ctrl+x"
+            },
+            {
+              "title": "Hide/Show Instrument Names",
+              "key": "ctrl+shift+n"
+            },
+            {
+              "title": "Hide/Show Page Rulers",
+              "key": "ctrl+shift+r"
+            },
+            {
+              "title": "Go to Page",
+              "key": "ctrl+/"
+            },
+            {
+              "title": "Paste Multiple",
+              "key": "shift+opt+cmd+v"
+            },
+            {
+              "title": "Next Staff",
+              "key": "down"
+            },
+            {
+              "title": "Previous Staff",
+              "key": "up"
+            },
+            {
+              "title": "Force Syncopation",
+              "key": "ctrl+shift+y"
+            },
+            {
+              "title": "Defeat Syncopation",
+              "key": "ctrl+y"
+            },
+            {
+              "title": "Force Interpretation",
+              "key": "ctrl+shift+i"
+            },
+            {
+              "title": "Defeat Interpretation",
+              "key": "ctrl+i"
+            },
+            {
+              "title": "Stems: Up",
+              "key": "ctrl+opt+up"
+            },
+            {
+              "title": "Stems: Down",
+              "key": "ctrl+opt+down"
+            },
+            {
+              "title": "Stem End: Move Up",
+              "key": "opt+cmd+up"
+            },
+            {
+              "title": "Stem End: Move Down",
+              "key": "opt+cmd+down"
+            },
+            {
+              "title": "Ties: Up",
+              "key": "ctrl+shift+opt+up"
+            },
+            {
+              "title": "Ties: Down",
+              "key": "ctrl+shift+opt+down"
+            },
+            {
+              "title": "Beam Selected Notes",
+              "key": "ctrl+b"
+            },
+            {
+              "title": "Unbeam Selected Notes",
+              "key": "ctrl+u"
+            },
+            {
+              "title": "Default Beams",
+              "key": "ctrl+d"
+            },
+            {
+              "title": "Enharmonic Shift: #",
+              "key": "shift+3"
+            },
+            {
+              "title": "Enharmonic Shift: b",
+              "key": "shift+b"
+            },
+            {
+              "title": "Reset Note Attributes",
+              "key": "ctrl+shift+backspace"
+            },
+            {
+              "title": "Assign MIDI Channels Based on Score Split",
+              "key": "ctrl+shift+c"
+            },
+            {
+              "title": "Nudge Position Up",
+              "key": "ctrl+opt+cmd+up"
+            },
+            {
+              "title": "Nudge Position Down",
+              "key": "ctrl+opt+cmd+down"
+            },
+            {
+              "title": "Nudge Position Left",
+              "key": "ctrl+opt+cmd+left"
+            },
+            {
+              "title": "Nudge Position Right",
+              "key": "ctrl+opt+cmd+right"
+            },
+            {
+              "title": "Settings: Global Format",
+              "key": "ctrl+shift+opt+f"
+            },
+            {
+              "title": "Settings: Numbers and Names",
+              "key": "ctrl+shift+opt+n"
+            },
+            {
+              "title": "Settings: Guitar Tablature",
+              "key": "ctrl+shift+opt+g"
+            },
+            {
+              "title": "Settings: Chords and Grids",
+              "key": "ctrl+shift+opt+c"
+            },
+            {
+              "title": "Settings: Clefs and Signatures",
+              "key": "ctrl+shift+opt+l"
+            },
+            {
+              "title": "Settings: Extended Layout",
+              "key": "ctrl+shift+opt+x"
+            },
+            {
+              "title": "Settings: MIDI Meaning",
+              "key": "ctrl+shift+opt+m"
+            },
+            {
+              "title": "Settings: Score Colors",
+              "key": "ctrl+shift+opt+o"
+            },
+            {
+              "title": "Insert: Crescendo",
+              "key": "ctrl+shift+,"
+            },
+            {
+              "title": "Insert: Decrescendo",
+              "key": "ctrl+shift+."
+            },
+            {
+              "title": "Clear main finger",
+              "key": "ctrl+shift+opt+backspace"
+            },
+            {
+              "title": "Set main finger 1",
+              "key": "ctrl+shift+opt+1"
+            },
+            {
+              "title": "Set main finger 2",
+              "key": "ctrl+shift+opt+2"
+            },
+            {
+              "title": "Set main finger 3",
+              "key": "ctrl+shift+opt+3"
+            },
+            {
+              "title": "Set main finger 4",
+              "key": "ctrl+shift+opt+4"
+            },
+            {
+              "title": "Set main finger 5",
+              "key": "ctrl+shift+opt+5"
+            }
+          ]
+        },
+        {
+          "title": "Event Editor",
+          "shortcuts": [
+            {
+              "title": "Select Previous Event",
+              "key": "up"
+            },
+            {
+              "title": "Select Next Event",
+              "key": "down"
+            },
+            {
+              "title": "Length as Absolute Position",
+              "key": "ctrl+shift+a"
+            },
+            {
+              "title": "Articulation",
+              "key": "ctrl+shift+d"
+            },
+            {
+              "title": "Relative Position",
+              "key": "ctrl+shift+r"
+            },
+            {
+              "title": "Duplicate Event and Numerical Edit",
+              "key": "cmd+d"
+            },
+            {
+              "title": "Copy Value to All Following Events",
+              "key": "shift+v"
+            }
+          ]
+        },
+        {
+          "title": "Step Editor",
+          "shortcuts": [
+            {
+              "title": "Create Lane",
+              "key": "opt+cmd+n"
+            },
+            {
+              "title": "Delete Lane",
+              "key": "cmd+backspace"
+            },
+            {
+              "title": "Copy Lane",
+              "key": "ctrl+c"
+            },
+            {
+              "title": "Paste Lane",
+              "key": "ctrl+v"
+            },
+            {
+              "title": "Toggle Auto Define",
+              "key": "ctrl+a"
+            },
+            {
+              "title": "Select Next Lane",
+              "key": "down"
+            },
+            {
+              "title": "Select Previous Lane",
+              "key": "up"
+            }
+          ]
+        },
+        {
+          "title": "Step Sequencer",
+          "shortcuts": [
+            {
+              "title": "Show/Hide Pattern Browser",
+              "key": "shift+opt+b"
+            },
+            {
+              "title": "Repeat Step",
+              "key": "cmd+r"
+            },
+            {
+              "title": "Copy Row",
+              "key": "ctrl+c"
+            },
+            {
+              "title": "Paste Row",
+              "key": "ctrl+v"
+            },
+            {
+              "title": "Paste Steps",
+              "key": "shift+opt+v"
+            },
+            {
+              "title": "Paste Row Settings",
+              "key": "ctrl+shift+opt+v"
+            },
+            {
+              "title": "Paste to New Row",
+              "key": "ctrl+shift+v"
+            },
+            {
+              "title": "Duplicate Row with Next Assignment",
+              "key": "cmd+d"
+            },
+            {
+              "title": "Delete Row",
+              "key": "cmd+backspace"
+            },
+            {
+              "title": "Delete Unused Rows",
+              "key": "shift+cmd+backspace"
+            },
+            {
+              "title": "Clear Step",
+              "key": "ctrl+backspace"
+            },
+            {
+              "title": "Clear Row",
+              "key": "ctrl+cmd+backspace"
+            },
+            {
+              "title": "Clear Pattern",
+              "key": "ctrl+shift+cmd+backspace"
+            },
+            {
+              "title": "Learn (Add)",
+              "key": "opt+cmd+l"
+            },
+            {
+              "title": "Store as Default Pattern Template",
+              "key": "ctrl+opt+cmd+d"
+            },
+            {
+              "title": "Revert to Default Pattern Template",
+              "key": "ctrl+shift+opt+d"
+            },
+            {
+              "title": "Transpose +1 Semitone",
+              "key": "opt+up"
+            },
+            {
+              "title": "Transpose -1 Semitone",
+              "key": "opt+down"
+            },
+            {
+              "title": "Transpose +1 Octave",
+              "key": "shift+opt+up"
+            },
+            {
+              "title": "Transpose -1 Octave",
+              "key": "shift+opt+down"
+            },
+            {
+              "title": "Clear Current Edit Mode Values for Row",
+              "key": "opt+cmd+backspace"
+            },
+            {
+              "title": "Clear Current Edit Mode Values for All Rows",
+              "key": "shift+opt+cmd+backspace"
+            },
+            {
+              "title": "Randomize edit mode values for selected rows",
+              "key": "shift+cmd+r"
+            },
+            {
+              "title": "Randomize Current Edit Mode Values for All Rows",
+              "key": "opt+cmd+r"
+            },
+            {
+              "title": "Randomize edit mode values for selected steps",
+              "key": "shift+opt+cmd+r"
+            },
+            {
+              "title": "Select Step Above",
+              "key": "up"
+            },
+            {
+              "title": "Select Step Below",
+              "key": "down"
+            },
+            {
+              "title": "Select Previous Step",
+              "key": "left"
+            },
+            {
+              "title": "Select Next Step",
+              "key": "right"
+            },
+            {
+              "title": "Extend Selection Up",
+              "key": "shift+up"
+            },
+            {
+              "title": "Extend Selection Down",
+              "key": "shift+down"
+            },
+            {
+              "title": "Extend Selection Left",
+              "key": "shift+left"
+            },
+            {
+              "title": "Extend Selection Right",
+              "key": "shift+right"
+            },
+            {
+              "title": "Live Record",
+              "key": "shift+r"
+            },
+            {
+              "title": "Mono Mode",
+              "key": "ctrl+shift+cmd+m"
+            },
+            {
+              "title": "Rename Row",
+              "key": "shift+enter"
+            },
+            {
+              "title": "Select Next Pattern Page",
+              "key": "opt+`"
+            },
+            {
+              "title": "Save Pattern",
+              "key": "shift+cmd+p"
+            },
+            {
+              "title": "Save Template",
+              "key": "shift+cmd+t"
+            },
+            {
+              "title": "Set Pattern Playback Mode to Forward",
+              "key": "ctrl+opt+]"
+            },
+            {
+              "title": "Set Pattern Playback Mode to Reverse",
+              "key": "ctrl+opt+["
+            },
+            {
+              "title": "Set Pattern Playback Mode to Ping Pong",
+              "key": "ctrl+opt+p"
+            },
+            {
+              "title": "Set Pattern Playback Mode to Shuffle",
+              "key": "ctrl+opt+\\"
+            },
+            {
+              "title": "Set Pattern Playback Mode to Pendulum",
+              "key": "ctrl+opt+y"
+            },
+            {
+              "title": "Set Pattern Playback Mode to Wander",
+              "key": "ctrl+opt+u"
+            },
+            {
+              "title": "Set Pattern Playback Mode to Random",
+              "key": "ctrl+opt+j"
+            },
+            {
+              "title": "Rotate Pattern Right",
+              "key": "ctrl+opt+cmd+right"
+            },
+            {
+              "title": "Rotate Pattern Left",
+              "key": "ctrl+opt+cmd+left"
+            },
+            {
+              "title": "Solo Row",
+              "key": "ctrl+shift+s"
+            },
+            {
+              "title": "Mute Row",
+              "key": "ctrl+shift+m"
+            },
+            {
+              "title": "Set Row Playback Mode to Forward",
+              "key": "ctrl+]"
+            },
+            {
+              "title": "Set Row Playback Mode to Reverse",
+              "key": "ctrl+["
+            },
+            {
+              "title": "Set Row Playback Mode to Ping Pong",
+              "key": "ctrl+p"
+            },
+            {
+              "title": "Set Row Playback Mode to Shuffle",
+              "key": "ctrl+\\"
+            },
+            {
+              "title": "Set Row Playback Mode to Pendulum",
+              "key": "ctrl+y"
+            },
+            {
+              "title": "Set Row Playback Mode to Wander",
+              "key": "ctrl+u"
+            },
+            {
+              "title": "Set Row Playback Mode to Random",
+              "key": "ctrl+j"
+            },
+            {
+              "title": "Rotate Row Right",
+              "key": "opt+cmd+right"
+            },
+            {
+              "title": "Rotate Row Left",
+              "key": "opt+cmd+left"
+            },
+            {
+              "title": "Rotate Values for Current Edit Mode Right",
+              "key": "shift+opt+right"
+            },
+            {
+              "title": "Rotate Values for Current Edit Mode Left",
+              "key": "shift+opt+left"
+            },
+            {
+              "title": "Increment Loop Start for Row",
+              "key": "ctrl+opt+="
+            },
+            {
+              "title": "Decrement Loop Start for Row",
+              "key": "ctrl+opt+-"
+            },
+            {
+              "title": "Increment Loop End for Row",
+              "key": "opt+cmd+="
+            },
+            {
+              "title": "Decrement Loop End for Row",
+              "key": "opt+cmd+-"
+            },
+            {
+              "title": "Show Subrows for Row",
+              "key": "ctrl+cmd+right"
+            },
+            {
+              "title": "Hide Subrows for Row",
+              "key": "ctrl+cmd+left"
+            },
+            {
+              "title": "Show Subrows for All Rows",
+              "key": "ctrl+shift+cmd+right"
+            },
+            {
+              "title": "Hide Subrows for All Rows",
+              "key": "ctrl+shift+cmd+left"
+            },
+            {
+              "title": "Toggle Selected Step",
+              "key": "'"
+            },
+            {
+              "title": "Set Global Edit Mode to Steps On/Off",
+              "key": "ctrl+opt+s"
+            },
+            {
+              "title": "Set Global Edit Mode to Velocity/Value",
+              "key": "ctrl+opt+v"
+            },
+            {
+              "title": "Set Global Edit Mode to Gate",
+              "key": "ctrl+opt+g"
+            },
+            {
+              "title": "Set Global Edit Mode to Tie",
+              "key": "ctrl+opt+t"
+            },
+            {
+              "title": "Set Global Edit Mode to Note",
+              "key": "ctrl+opt+n"
+            },
+            {
+              "title": "Set Global Edit Mode to Octave",
+              "key": "ctrl+opt+o"
+            },
+            {
+              "title": "Set Global Edit Mode to Loop Start/End",
+              "key": "ctrl+opt+l"
+            },
+            {
+              "title": "Set Global Edit Mode to Note Repeat",
+              "key": "ctrl+opt+r"
+            },
+            {
+              "title": "Set Global Edit Mode to Chance",
+              "key": "ctrl+opt+c"
+            },
+            {
+              "title": "Set Global Edit Mode to Start Offset",
+              "key": "ctrl+opt+f"
+            },
+            {
+              "title": "Set Global Edit Mode to Step Rate",
+              "key": "ctrl+opt+a"
+            },
+            {
+              "title": "Set Global Edit Mode to Skip",
+              "key": "ctrl+opt+k"
+            },
+            {
+              "title": "Increment Pattern Step Rate",
+              "key": "ctrl+shift+="
+            },
+            {
+              "title": "Decrement Pattern Step Rate",
+              "key": "ctrl+shift+-"
+            },
+            {
+              "title": "Increment Row Step Rate",
+              "key": "ctrl+="
+            },
+            {
+              "title": "Decrement Row Step Rate",
+              "key": "ctrl+-"
+            }
+          ]
+        },
+        {
+          "title": "Project Audio",
+          "shortcuts": [
+            {
+              "title": "Select Previous Audio File",
+              "key": "up"
+            },
+            {
+              "title": "Select Next Audio File",
+              "key": "down"
+            },
+            {
+              "title": "Rename",
+              "key": "shift+enter"
+            },
+            {
+              "title": "Add Audio File",
+              "key": "ctrl+f"
+            },
+            {
+              "title": "Add Region",
+              "key": "ctrl+r"
+            },
+            {
+              "title": "Delete Files",
+              "key": "cmd+backspace"
+            },
+            {
+              "title": "Optimize Files",
+              "key": "ctrl+o"
+            },
+            {
+              "title": "Backup Files",
+              "key": "ctrl+b"
+            },
+            {
+              "title": "Copy/Convert Files",
+              "key": "ctrl+k"
+            },
+            {
+              "title": "Select Unused",
+              "key": "shift+u"
+            },
+            {
+              "title": "Show All Regions",
+              "key": "opt+down"
+            },
+            {
+              "title": "Hide All Regions",
+              "key": "opt+up"
+            },
+            {
+              "title": "Import Region Information",
+              "key": "ctrl+i"
+            },
+            {
+              "title": "Export Region Information",
+              "key": "ctrl+e"
+            },
+            {
+              "title": "Create Group",
+              "key": "ctrl+cmd+g"
+            }
+          ]
+        },
+        {
+          "title": "Audio File Editor",
+          "shortcuts": [
+            {
+              "title": "Play/Stop All",
+              "key": "ctrl+opt+cmd+space"
+            },
+            {
+              "title": "Play/Stop Region",
+              "key": "ctrl+shift+space"
+            },
+            {
+              "title": "Play/Stop Region to Anchor",
+              "key": "ctrl+shift+left"
+            },
+            {
+              "title": "Play/Stop Region from Anchor",
+              "key": "ctrl+shift+right"
+            },
+            {
+              "title": "Create Backup",
+              "key": "ctrl+b"
+            },
+            {
+              "title": "Revert to Backup",
+              "key": "ctrl+opt+cmd+b"
+            },
+            {
+              "title": "Save Selection As",
+              "key": "opt+cmd+s"
+            },
+            {
+              "title": "Region -> Selection",
+              "key": "pageup"
+            },
+            {
+              "title": "Selection -> Region",
+              "key": "pagedown"
+            },
+            {
+              "title": "Go to Region Start",
+              "key": "ctrl+opt+left"
+            },
+            {
+              "title": "Go to Region End",
+              "key": "ctrl+opt+right"
+            },
+            {
+              "title": "Go to Region Anchor",
+              "key": "ctrl+opt+down"
+            },
+            {
+              "title": "Go to Previous Transient",
+              "key": "opt+left"
+            },
+            {
+              "title": "Go to Next Transient",
+              "key": "opt+right"
+            },
+            {
+              "title": "Set Selection Start to Previous Transient",
+              "key": "shift+left"
+            },
+            {
+              "title": "Set Selection Start to Next Transient",
+              "key": "shift+right"
+            },
+            {
+              "title": "Set Selection End to Previous Transient",
+              "key": "left"
+            },
+            {
+              "title": "Set Selection End to Next Transient",
+              "key": "right"
+            },
+            {
+              "title": "Selection Start and End to Previous Transient",
+              "key": "shift+cmd+left"
+            },
+            {
+              "title": "Selection Start and End to Next Transient",
+              "key": "shift+cmd+right"
+            },
+            {
+              "title": "Selection to previous transient and play",
+              "key": "opt+cmd+left"
+            },
+            {
+              "title": "Selection to next transient and play",
+              "key": "opt+cmd+right"
+            },
+            {
+              "title": "Toggle Transient Editing Mode",
+              "key": "ctrl+t"
+            },
+            {
+              "title": "Increase Number of Transients",
+              "key": "ctrl+="
+            },
+            {
+              "title": "Decrease Number of Transients",
+              "key": "ctrl+-"
+            },
+            {
+              "title": "Select All Previous Samples",
+              "key": "ctrl+shift+opt+left"
+            },
+            {
+              "title": "Select All Following Samples",
+              "key": "ctrl+shift+opt+right"
+            },
+            {
+              "title": "Create New Region",
+              "key": "ctrl+r"
+            },
+            {
+              "title": "Normalize",
+              "key": "ctrl+n"
+            },
+            {
+              "title": "Change Gain",
+              "key": "ctrl+g"
+            },
+            {
+              "title": "Fade In",
+              "key": "ctrl+i"
+            },
+            {
+              "title": "Fade Out",
+              "key": "ctrl+o"
+            },
+            {
+              "title": "Silence",
+              "key": "ctrl+backspace"
+            },
+            {
+              "title": "Invert",
+              "key": "ctrl+shift+i"
+            },
+            {
+              "title": "Reverse",
+              "key": "ctrl+shift+r"
+            },
+            {
+              "title": "Trim",
+              "key": "ctrl+shift+t"
+            },
+            {
+              "title": "Remove DC Offset",
+              "key": "ctrl+d"
+            },
+            {
+              "title": "Time and Pitch Machine",
+              "key": "ctrl+p"
+            },
+            {
+              "title": "Search Peak",
+              "key": "shift+p"
+            },
+            {
+              "title": "Search Silence",
+              "key": "shift+s"
+            },
+            {
+              "title": "Lock Position in Track when Moving Anchor",
+              "key": "ctrl+a"
+            }
+          ]
+        },
+        {
+          "title": "Smart Tempo Editor",
+          "shortcuts": [
+            {
+              "title": "Tap Tempo - Smart Tempo Editor",
+              "key": "t"
+            },
+            {
+              "title": "Tap Tempo (Downbeat)",
+              "key": "d"
+            },
+            {
+              "title": "Toggle Metronome Click - Smart Tempo Editor",
+              "key": "m"
+            },
+            {
+              "title": "Scroll Left",
+              "key": "left"
+            },
+            {
+              "title": "Scroll Right",
+              "key": "right"
+            },
+            {
+              "title": "Select from Start to Playhead",
+              "key": "shift+left"
+            },
+            {
+              "title": "Select from Playhead to End",
+              "key": "shift+right"
+            },
+            {
+              "title": "Zoom All",
+              "key": "up"
+            },
+            {
+              "title": "Center around Playhead",
+              "key": "down"
+            },
+            {
+              "title": "Half Tempo",
+              "key": "5"
+            },
+            {
+              "title": "Double Tempo",
+              "key": "2"
+            },
+            {
+              "title": "Set Average Tempo for Selection",
+              "key": "a"
+            },
+            {
+              "title": "Extend First Tempo in Selection to Beginning",
+              "key": "opt+left"
+            },
+            {
+              "title": "Extend Last Tempo in Selection to End",
+              "key": "opt+right"
+            },
+            {
+              "title": "Set Downbeat to Playhead Position",
+              "key": "ctrl+d"
+            }
+          ]
+        },
+        {
+          "title": "Browser",
+          "shortcuts": [
+            {
+              "title": "View Info *",
+              "key": "cmd+i"
+            },
+            {
+              "title": "Splay/Stop Preview *",
+              "key": "opt+space"
+            },
+            {
+              "title": "Clear Applied Tags *",
+              "key": "cmd+backspace"
+            },
+            {
+              "title": "New Track with Selected Item *",
+              "key": "enter"
+            },
+            {
+              "title": "Replace Patch *",
+              "key": "cmd+enter"
+            }
+          ]
+        },
+        {
+          "title": "Sampler",
+          "shortcuts": [
+            {
+              "title": "Load or Replace Audio File",
+              "key": "ctrl+f"
+            },
+            {
+              "title": "New Zone",
+              "key": "ctrl+z"
+            },
+            {
+              "title": "New Group",
+              "key": "ctrl+g"
+            },
+            {
+              "title": "Toggle Keyboard/Group/Zone View",
+              "key": "opt+v"
+            },
+            {
+              "title": "Shift Selected Zones/Groups Left",
+              "key": "opt+left"
+            },
+            {
+              "title": "Shift Selected Zones/Groups Right",
+              "key": "opt+right"
+            },
+            {
+              "title": "Shift zones/groups left, including root key",
+              "key": "shift+opt+left"
+            },
+            {
+              "title": "Shift zones/groups right, including root key",
+              "key": "shift+opt+right"
+            },
+            {
+              "title": "Load Multiple Audio Files",
+              "key": "ctrl+o"
+            },
+            {
+              "title": "Open in Audio File Editor",
+              "key": "ctrl+w"
+            },
+            {
+              "title": "New Mapping",
+              "key": "opt+cmd+n"
+            },
+            {
+              "title": "Duplicate Group",
+              "key": "cmd+d"
+            },
+            {
+              "title": "Crop Sample",
+              "key": "opt+cmd+x"
+            },
+            {
+              "title": "Crop Loop",
+              "key": "shift+opt+cmd+x"
+            },
+            {
+              "title": "Toggle Snap Mode",
+              "key": "cmd+g"
+            },
+            {
+              "title": "Vertical Autozoom",
+              "key": "ctrl+shift+opt+z"
+            },
+            {
+              "title": "Horizontal Autozoom",
+              "key": "ctrl+opt+z"
+            },
+            {
+              "title": "Automap using Current Root Note",
+              "key": "ctrl+shift+e"
+            },
+            {
+              "title": "Preview Selected Zone",
+              "key": "opt+space"
+            }
+          ]
+        },
+        {
+          "title": "Step Input Keyboard",
+          "shortcuts": [
+            {
+              "title": "Note “C”",
+              "key": "a"
+            },
+            {
+              "title": "Note “C#”",
+              "key": "w"
+            },
+            {
+              "title": "Note “D”",
+              "key": "s"
+            },
+            {
+              "title": "Note “D#”",
+              "key": "e"
+            },
+            {
+              "title": "Note “E”",
+              "key": "d"
+            },
+            {
+              "title": "Note “F”",
+              "key": "f"
+            },
+            {
+              "title": "Note “F#”",
+              "key": "t"
+            },
+            {
+              "title": "Note “G”",
+              "key": "g"
+            },
+            {
+              "title": "Note “G#”",
+              "key": "y"
+            },
+            {
+              "title": "Note “A”",
+              "key": "h"
+            },
+            {
+              "title": "Note “A#”",
+              "key": "u"
+            },
+            {
+              "title": "Note “B”",
+              "key": "j"
+            },
+            {
+              "title": "Rest",
+              "key": "space"
+            },
+            {
+              "title": "Next note will be sharp",
+              "key": "shift+3"
+            },
+            {
+              "title": "Next note will be flat",
+              "key": "shift+b"
+            },
+            {
+              "title": "Chord Mode",
+              "key": "`"
+            },
+            {
+              "title": "Delete - Step Input",
+              "key": "ctrl+backspace"
+            },
+            {
+              "title": "Step Backward",
+              "key": "left"
+            },
+            {
+              "title": "Step Forward",
+              "key": "right"
+            },
+            {
+              "title": "Octave - 2",
+              "key": "shift+z"
+            },
+            {
+              "title": "Octave - 1",
+              "key": "z"
+            },
+            {
+              "title": "Octave + 1",
+              "key": "x"
+            },
+            {
+              "title": "Octave + 2",
+              "key": "shift+x"
+            },
+            {
+              "title": "1/1 Note",
+              "key": "1"
+            },
+            {
+              "title": "1/2 Note",
+              "key": "2"
+            },
+            {
+              "title": "1/4 Note",
+              "key": "3"
+            },
+            {
+              "title": "1/8 Note",
+              "key": "4"
+            },
+            {
+              "title": "1/16 Note",
+              "key": "5"
+            },
+            {
+              "title": "1/32 Note",
+              "key": "6"
+            },
+            {
+              "title": "1/64 Note",
+              "key": "7"
+            },
+            {
+              "title": "1/128 Note",
+              "key": "8"
+            },
+            {
+              "title": "Triplets On/Off",
+              "key": "9"
+            },
+            {
+              "title": "Dotted note values On/Off",
+              "key": "0"
+            },
+            {
+              "title": "Velocity 16 (ppp)",
+              "key": "c"
+            },
+            {
+              "title": "Velocity 32 (pp)",
+              "key": "v"
+            },
+            {
+              "title": "Velocity 48 (p)",
+              "key": "b"
+            },
+            {
+              "title": "Velocity 64 (mp)",
+              "key": "n"
+            },
+            {
+              "title": "Velocity 80 (mf)",
+              "key": "m"
+            },
+            {
+              "title": "Velocity 96 (f)",
+              "key": ","
+            },
+            {
+              "title": "Velocity 112 (ff)",
+              "key": "."
+            },
+            {
+              "title": "Velocity 127 (fff)",
+              "key": "/"
+            },
+            {
+              "title": "Quantize note starts On/Off",
+              "key": "q"
+            }
+          ]
+        },
+        {
+          "title": "Smart Controls",
+          "shortcuts": [
+            {
+              "title": "Cycle Through Subviews",
+              "key": "ctrl+shift+o"
+            }
+          ]
+        },
+        {
+          "title": "Tool menu",
+          "shortcuts": [
+            {
+              "title": "Pencil Tool",
+              "key": "p"
+            },
+            {
+              "title": "Eraser Tool",
+              "key": "e"
+            },
+            {
+              "title": "Scissors Tool",
+              "key": "i"
+            },
+            {
+              "title": "Join Tool",
+              "key": "j"
+            },
+            {
+              "title": "Finger Tool",
+              "key": "f"
+            },
+            {
+              "title": "Text Tool",
+              "key": "shift+t"
+            },
+            {
+              "title": "Zoom Tool",
+              "key": "y"
+            },
+            {
+              "title": "Solo Tool",
+              "key": "s"
+            },
+            {
+              "title": "Mute Tool",
+              "key": "m"
+            },
+            {
+              "title": "Quantize Tool",
+              "key": "q"
+            },
+            {
+              "title": "Velocity Tool",
+              "key": "v"
+            },
+            {
+              "title": "Automation Select Tool",
+              "key": "u"
+            },
+            {
+              "title": "Automation Curve Tool",
+              "key": "w"
+            },
+            {
+              "title": "Fade Tool",
+              "key": "a"
+            },
+            {
+              "title": "Marquee Tool",
+              "key": "r"
+            },
+            {
+              "title": "Flex Tool",
+              "key": "x"
+            },
+            {
+              "title": "Brush Tool",
+              "key": "b"
+            },
+            {
+              "title": "Layout Tool",
+              "key": "l"
+            },
+            {
+              "title": "Voice Separation Tool",
+              "key": "-"
+            },
+            {
+              "title": "Resize Tool",
+              "key": "z"
+            },
+            {
+              "title": "Camera Tool",
+              "key": "c"
+            },
+            {
+              "title": "Crosshair Tool",
+              "key": "h"
+            },
+            {
+              "title": "MIDI Thru Tool",
+              "key": "shift+m"
+            },
+            {
+              "title": "Gain Tool",
+              "key": "g"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

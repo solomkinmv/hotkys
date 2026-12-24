@@ -1,0 +1,193 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.apple.MobileSMS",
+  "name": "Apple Messages",
+  "slug": "apple-messages",
+  "source": "https://support.apple.com/guide/messages/keyboard-shortcuts-ichtc78b3bff/mac",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "Messages",
+          "shortcuts": [
+            {
+              "title": "New message",
+              "key": "cmd+n"
+            },
+            {
+              "title": "Search conversations",
+              "key": "cmd+f"
+            },
+            {
+              "title": "Show all conversations",
+              "key": "ctrl+cmd+1"
+            },
+            {
+              "title": "Show known senders",
+              "key": "ctrl+cmd+2"
+            },
+            {
+              "title": "Show unknown senders",
+              "key": "ctrl+cmd+3"
+            },
+            {
+              "title": "Show unread conversations",
+              "key": "ctrl+cmd+4"
+            },
+            {
+              "title": "Show recently deleted",
+              "key": "ctrl+cmd+5"
+            },
+            {
+              "title": "Go to pinned conversation 1",
+              "key": "cmd+1",
+              "comment": "Use 1 to 9 for other pins"
+            },
+            {
+              "title": "Go to first unpinned conversation",
+              "key": "opt+cmd+1"
+            },
+            {
+              "title": "Open Messages window",
+              "key": "cmd+0"
+            },
+            {
+              "title": "Close Messages window",
+              "key": "cmd+w"
+            },
+            {
+              "title": "Print conversation",
+              "key": "cmd+p"
+            },
+            {
+              "title": "Open Emoji & Symbols",
+              "key": "ctrl+cmd+space"
+            },
+            {
+              "title": "Open settings",
+              "key": "cmd+,"
+            },
+            {
+              "title": "Minimize window",
+              "key": "cmd+m"
+            },
+            {
+              "title": "Enter full screen",
+              "key": "ctrl+cmd+f"
+            },
+            {
+              "title": "Hide Messages",
+              "key": "cmd+h"
+            },
+            {
+              "title": "Hide other apps",
+              "key": "opt+cmd+h"
+            },
+            {
+              "title": "Quit Messages",
+              "key": "cmd+q"
+            }
+          ]
+        },
+        {
+          "title": "Conversations",
+          "shortcuts": [
+            {
+              "title": "Send message",
+              "key": "enter"
+            },
+            {
+              "title": "Insert line break",
+              "key": "opt+enter"
+            },
+            {
+              "title": "Insert line break",
+              "key": "shift+enter"
+            },
+            {
+              "title": "Edit sent message",
+              "key": "cmd+e"
+            },
+            {
+              "title": "Reply to last or selected message",
+              "key": "cmd+r"
+            },
+            {
+              "title": "Add Tapback to message",
+              "key": "cmd+t",
+              "comment": "Then press 1 to 6"
+            },
+            {
+              "title": "Copy selected text",
+              "key": "cmd+c"
+            },
+            {
+              "title": "Paste text",
+              "key": "cmd+v"
+            },
+            {
+              "title": "Select next conversation",
+              "key": "ctrl+tab"
+            },
+            {
+              "title": "Select previous conversation",
+              "key": "ctrl+shift+tab"
+            },
+            {
+              "title": "Open conversation info",
+              "key": "opt+cmd+i"
+            },
+            {
+              "title": "Hide or show conversation alerts",
+              "key": "opt+cmd+m"
+            },
+            {
+              "title": "Mark conversation as read or unread",
+              "key": "shift+cmd+u"
+            },
+            {
+              "title": "Open contact card",
+              "key": "opt+cmd+b"
+            },
+            {
+              "title": "Email selected person",
+              "key": "opt+cmd+e"
+            },
+            {
+              "title": "Show video effects during call",
+              "key": "shift+cmd+e"
+            },
+            {
+              "title": "Quick Look selected image",
+              "key": "space"
+            },
+            {
+              "title": "Delete selected message",
+              "key": "backspace"
+            },
+            {
+              "title": "Increase text size",
+              "key": "cmd+plus"
+            },
+            {
+              "title": "Decrease text size",
+              "key": "cmd+-"
+            },
+            {
+              "title": "Open Spelling and Grammar window",
+              "key": "shift+cmd+;"
+            },
+            {
+              "title": "Check spelling",
+              "key": "cmd+;"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

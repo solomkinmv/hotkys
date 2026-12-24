@@ -86,6 +86,18 @@
             {
               "title": "Quit the app",
               "key": "cmd+q"
+            },
+            {
+              "title": "Toggle sidebar",
+              "key": "shift+cmd+s"
+            },
+            {
+              "title": "Reopen closed tab",
+              "key": "shift+cmd+t"
+            },
+            {
+              "title": "Close other tabs",
+              "key": "opt+cmd+w"
             }
           ]
         },
@@ -227,6 +239,16 @@
             {
               "title": "Go to chat 9",
               "key": "cmd+9"
+            },
+            {
+              "title": "Quick chat",
+              "key": "opt+cmd+n",
+              "comment": "In ChatGPT mode"
+            },
+            {
+              "title": "New temporary chat",
+              "key": "shift+cmd+n",
+              "comment": "In ChatGPT mode"
             }
           ]
         },
@@ -282,6 +304,10 @@
               "title": "Toggle Activity view",
               "key": "opt+cmd+u",
               "comment": "When Activity is available"
+            },
+            {
+              "title": "Open recent models",
+              "key": "ctrl+cmd+m"
             }
           ]
         },
@@ -495,6 +521,18 @@
             {
               "title": "Quit the app",
               "key": "ctrl+q"
+            },
+            {
+              "title": "Toggle sidebar",
+              "key": "ctrl+shift+s"
+            },
+            {
+              "title": "Reopen closed tab",
+              "key": "ctrl+shift+t"
+            },
+            {
+              "title": "Close other tabs",
+              "key": "ctrl+alt+w"
             }
           ]
         },
@@ -636,6 +674,16 @@
             {
               "title": "Go to chat 9",
               "key": "ctrl+9"
+            },
+            {
+              "title": "Quick chat",
+              "key": "ctrl+alt+n",
+              "comment": "In ChatGPT mode"
+            },
+            {
+              "title": "New temporary chat",
+              "key": "ctrl+shift+n",
+              "comment": "In ChatGPT mode"
             }
           ]
         },
@@ -691,6 +739,10 @@
               "title": "Toggle Activity view",
               "key": "ctrl+opt+u",
               "comment": "When Activity is available"
+            },
+            {
+              "title": "Open recent models",
+              "key": "alt+m"
             }
           ]
         },

@@ -1,0 +1,2570 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.adobe.LightroomClassicCC7",
+  "name": "Adobe Lightroom Classic",
+  "slug": "adobe-lightroom-classic",
+  "source": "https://helpx.adobe.com/lightroom-classic/desktop/introduction-to-lightroom-classic/keyboard-shortcuts.html",
+  "windowsProcessName": "Lightroom",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "Panels",
+          "shortcuts": [
+            {
+              "title": "Show or hide side panels",
+              "key": "tab"
+            },
+            {
+              "title": "Show or hide all panels",
+              "key": "shift+tab"
+            },
+            {
+              "title": "Show or hide toolbar",
+              "key": "t"
+            },
+            {
+              "title": "Show or hide Module Picker",
+              "key": "f5"
+            },
+            {
+              "title": "Show or hide Filmstrip",
+              "key": "f6"
+            },
+            {
+              "title": "Show or hide left panels",
+              "key": "f7"
+            },
+            {
+              "title": "Show or hide right panels",
+              "key": "f8"
+            },
+            {
+              "title": "Undo",
+              "key": "cmd+z"
+            },
+            {
+              "title": "Redo",
+              "key": "shift+cmd+z"
+            }
+          ]
+        },
+        {
+          "title": "Modules",
+          "shortcuts": [
+            {
+              "title": "Go to Library",
+              "key": "opt+cmd+1"
+            },
+            {
+              "title": "Go to Develop",
+              "key": "opt+cmd+2"
+            },
+            {
+              "title": "Go to Map",
+              "key": "opt+cmd+3"
+            },
+            {
+              "title": "Go to Book",
+              "key": "opt+cmd+4"
+            },
+            {
+              "title": "Go to Slideshow",
+              "key": "opt+cmd+5"
+            },
+            {
+              "title": "Go to Print",
+              "key": "opt+cmd+6"
+            },
+            {
+              "title": "Go to Web",
+              "key": "opt+cmd+7"
+            },
+            {
+              "title": "Go back",
+              "key": "opt+cmd+left"
+            },
+            {
+              "title": "Go forward",
+              "key": "opt+cmd+right"
+            },
+            {
+              "title": "Go back to previous module",
+              "key": "opt+cmd+up"
+            }
+          ]
+        },
+        {
+          "title": "Views and screen modes",
+          "shortcuts": [
+            {
+              "title": "Library Loupe view",
+              "key": "e"
+            },
+            {
+              "title": "Library Grid view",
+              "key": "g"
+            },
+            {
+              "title": "Library Compare view",
+              "key": "c"
+            },
+            {
+              "title": "Library Survey view",
+              "key": "n"
+            },
+            {
+              "title": "Open People view",
+              "key": "o"
+            },
+            {
+              "title": "Open selected photo in Develop",
+              "key": "d"
+            },
+            {
+              "title": "Cycle Lights Out modes",
+              "key": "l"
+            },
+            {
+              "title": "Cycle Lights Out modes backward",
+              "key": "shift+l"
+            },
+            {
+              "title": "Turn Lights Dim mode on or off",
+              "key": "shift+cmd+l"
+            },
+            {
+              "title": "Cycle screen modes",
+              "key": "f"
+            },
+            {
+              "title": "Full screen with panels hidden",
+              "key": "shift+cmd+f"
+            },
+            {
+              "title": "Normal screen mode",
+              "key": "opt+cmd+f"
+            },
+            {
+              "title": "Cycle info overlay",
+              "key": "i"
+            },
+            {
+              "title": "Show or hide info overlay",
+              "key": "cmd+i"
+            },
+            {
+              "title": "Reference view",
+              "key": "shift+r"
+            },
+            {
+              "title": "Loupe overlay on or off",
+              "key": "opt+cmd+o"
+            },
+            {
+              "title": "Choose loupe overlay",
+              "key": "shift+opt+cmd+o"
+            },
+            {
+              "title": "Grid view styles",
+              "key": "shift+cmd+x"
+            },
+            {
+              "title": "Zoom to 100%",
+              "key": "opt+cmd+0"
+            },
+            {
+              "title": "Turn HDR view on or off",
+              "key": "shift+h"
+            }
+          ]
+        },
+        {
+          "title": "Secondary window",
+          "shortcuts": [
+            {
+              "title": "Open secondary window",
+              "key": "cmd+f11"
+            },
+            {
+              "title": "Grid view in secondary window",
+              "key": "shift+g"
+            },
+            {
+              "title": "Loupe view in secondary window",
+              "key": "shift+e"
+            },
+            {
+              "title": "Locked Loupe view in secondary window",
+              "key": "shift+cmd+enter"
+            },
+            {
+              "title": "Compare view in secondary window",
+              "key": "shift+c"
+            },
+            {
+              "title": "Survey view in secondary window",
+              "key": "shift+n"
+            },
+            {
+              "title": "Slideshow view in secondary window",
+              "key": "shift+opt+cmd+enter"
+            },
+            {
+              "title": "Full screen on second monitor",
+              "key": "shift+cmd+f11"
+            },
+            {
+              "title": "Show or hide filter bar in secondary window",
+              "key": "shift+\\"
+            },
+            {
+              "title": "Zoom in on secondary window",
+              "key": "shift+cmd+="
+            },
+            {
+              "title": "Zoom out on secondary window",
+              "key": "shift+cmd+-"
+            }
+          ]
+        },
+        {
+          "title": "Photos and catalogs",
+          "shortcuts": [
+            {
+              "title": "Import photos",
+              "key": "shift+cmd+i"
+            },
+            {
+              "title": "Open catalog",
+              "key": "shift+cmd+o"
+            },
+            {
+              "title": "Open Preferences",
+              "key": "cmd+,"
+            },
+            {
+              "title": "Open Catalog Settings",
+              "key": "opt+cmd+,"
+            },
+            {
+              "title": "New subfolder for tethered capture",
+              "key": "shift+cmd+t"
+            },
+            {
+              "title": "Show or hide tether capture bar",
+              "key": "cmd+t"
+            },
+            {
+              "title": "Tethered capture",
+              "key": "f12"
+            },
+            {
+              "title": "New folder in Library",
+              "key": "shift+cmd+n"
+            },
+            {
+              "title": "Create virtual copy",
+              "key": "cmd+'"
+            },
+            {
+              "title": "Show in Explorer or Finder",
+              "key": "cmd+r"
+            },
+            {
+              "title": "Next photo in Filmstrip",
+              "key": "right"
+            },
+            {
+              "title": "Previous photo in Filmstrip",
+              "key": "left"
+            },
+            {
+              "title": "Next photo",
+              "key": "cmd+right"
+            },
+            {
+              "title": "Previous photo",
+              "key": "cmd+left"
+            },
+            {
+              "title": "Rename photo",
+              "key": "f2"
+            },
+            {
+              "title": "Delete selected photos",
+              "key": "backspace"
+            },
+            {
+              "title": "Remove photos from catalog",
+              "key": "opt+backspace"
+            },
+            {
+              "title": "Delete photos and move to trash",
+              "key": "shift+opt+cmd+backspace"
+            },
+            {
+              "title": "Delete rejected photos",
+              "key": "cmd+backspace"
+            },
+            {
+              "title": "Edit in Photoshop",
+              "key": "cmd+e"
+            },
+            {
+              "title": "Open in other editor",
+              "key": "opt+cmd+e"
+            },
+            {
+              "title": "Open as Smart Object in Photoshop",
+              "key": "opt+cmd+x"
+            },
+            {
+              "title": "Export selected photos",
+              "key": "shift+cmd+e"
+            },
+            {
+              "title": "Export with previous settings",
+              "key": "shift+opt+cmd+e"
+            },
+            {
+              "title": "Open Plug-in Manager",
+              "key": "shift+opt+cmd+,"
+            },
+            {
+              "title": "Print selected photo",
+              "key": "cmd+p"
+            },
+            {
+              "title": "Open Page Setup",
+              "key": "shift+cmd+p"
+            },
+            {
+              "title": "Open Enhance dialog",
+              "key": "ctrl+opt+i"
+            },
+            {
+              "title": "Enhance without dialog",
+              "key": "ctrl+shift+opt+i"
+            },
+            {
+              "title": "HDR merge",
+              "key": "ctrl+h"
+            },
+            {
+              "title": "HDR merge without dialog",
+              "key": "ctrl+shift+h"
+            },
+            {
+              "title": "Panorama merge",
+              "key": "ctrl+m"
+            },
+            {
+              "title": "Panorama merge without dialog",
+              "key": "ctrl+shift+m"
+            }
+          ]
+        },
+        {
+          "title": "Compare and select in Library",
+          "shortcuts": [
+            {
+              "title": "Swap select and candidate photos",
+              "key": "down"
+            },
+            {
+              "title": "Make next photos select and candidate",
+              "key": "up"
+            },
+            {
+              "title": "Toggle zoom",
+              "key": "z"
+            },
+            {
+              "title": "Zoom in Loupe view",
+              "key": "cmd+="
+            },
+            {
+              "title": "Zoom out in Loupe view",
+              "key": "cmd+-"
+            },
+            {
+              "title": "Play impromptu slideshow",
+              "key": "cmd+enter"
+            },
+            {
+              "title": "Rotate photo clockwise",
+              "key": "cmd+]"
+            },
+            {
+              "title": "Rotate photo counterclockwise",
+              "key": "cmd+["
+            },
+            {
+              "title": "Increase Grid thumbnail size",
+              "key": "="
+            },
+            {
+              "title": "Decrease Grid thumbnail size",
+              "key": "-"
+            },
+            {
+              "title": "Show or hide cell extras",
+              "key": "shift+cmd+h"
+            },
+            {
+              "title": "Show or hide badges",
+              "key": "shift+opt+cmd+h"
+            },
+            {
+              "title": "Cycle Grid views",
+              "key": "j"
+            },
+            {
+              "title": "Library view options",
+              "key": "cmd+j"
+            },
+            {
+              "title": "Select all photos",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Deselect all photos",
+              "key": "cmd+d"
+            },
+            {
+              "title": "Select only active photo",
+              "key": "shift+cmd+d"
+            },
+            {
+              "title": "Deselect active photo",
+              "key": "/"
+            },
+            {
+              "title": "Add previous photo to selection",
+              "key": "shift+left"
+            },
+            {
+              "title": "Add next photo to selection",
+              "key": "shift+right"
+            },
+            {
+              "title": "Select flagged photos",
+              "key": "opt+cmd+a"
+            },
+            {
+              "title": "Deselect unflagged photos",
+              "key": "shift+opt+cmd+d"
+            },
+            {
+              "title": "Group into stack",
+              "key": "cmd+g"
+            },
+            {
+              "title": "Unstack",
+              "key": "shift+cmd+g"
+            },
+            {
+              "title": "Expand or collapse stack",
+              "key": "s"
+            },
+            {
+              "title": "Move to top of stack",
+              "key": "shift+s"
+            },
+            {
+              "title": "Move up in stack",
+              "key": "shift+["
+            },
+            {
+              "title": "Move down in stack",
+              "key": "shift+]"
+            }
+          ]
+        },
+        {
+          "title": "Ratings, labels, and flags",
+          "shortcuts": [
+            {
+              "title": "Set 1 star",
+              "key": "1"
+            },
+            {
+              "title": "Set 2 stars",
+              "key": "2"
+            },
+            {
+              "title": "Set 3 stars",
+              "key": "3"
+            },
+            {
+              "title": "Set 4 stars",
+              "key": "4"
+            },
+            {
+              "title": "Set 5 stars",
+              "key": "5"
+            },
+            {
+              "title": "Set 1 star and go to next photo",
+              "key": "shift+1"
+            },
+            {
+              "title": "Set 2 stars and go to next photo",
+              "key": "shift+2"
+            },
+            {
+              "title": "Set 3 stars and go to next photo",
+              "key": "shift+3"
+            },
+            {
+              "title": "Set 4 stars and go to next photo",
+              "key": "shift+4"
+            },
+            {
+              "title": "Set 5 stars and go to next photo",
+              "key": "shift+5"
+            },
+            {
+              "title": "Remove star rating",
+              "key": "0"
+            },
+            {
+              "title": "Remove rating and go to next photo",
+              "key": "shift+0"
+            },
+            {
+              "title": "Increase rating by one star",
+              "key": "]"
+            },
+            {
+              "title": "Decrease rating by one star",
+              "key": "["
+            },
+            {
+              "title": "Red label",
+              "key": "6"
+            },
+            {
+              "title": "Yellow label",
+              "key": "7"
+            },
+            {
+              "title": "Green label",
+              "key": "8"
+            },
+            {
+              "title": "Blue label",
+              "key": "9"
+            },
+            {
+              "title": "Red label and go to next photo",
+              "key": "shift+6"
+            },
+            {
+              "title": "Yellow label and go to next photo",
+              "key": "shift+7"
+            },
+            {
+              "title": "Green label and go to next photo",
+              "key": "shift+8"
+            },
+            {
+              "title": "Blue label and go to next photo",
+              "key": "shift+9"
+            },
+            {
+              "title": "Flag as pick",
+              "key": "p"
+            },
+            {
+              "title": "Flag as pick and go to next photo",
+              "key": "shift+p"
+            },
+            {
+              "title": "Flag as reject",
+              "key": "x"
+            },
+            {
+              "title": "Flag as reject and go to next photo",
+              "key": "shift+x"
+            },
+            {
+              "title": "Unflag",
+              "key": "u"
+            },
+            {
+              "title": "Unflag and go to next photo",
+              "key": "shift+u"
+            },
+            {
+              "title": "Increase flag status",
+              "key": "cmd+up"
+            },
+            {
+              "title": "Decrease flag status",
+              "key": "cmd+down"
+            },
+            {
+              "title": "Cycle flag settings",
+              "key": "`"
+            },
+            {
+              "title": "Refine photos",
+              "key": "opt+cmd+r"
+            },
+            {
+              "title": "Show or hide Library Filter bar",
+              "key": "\\"
+            },
+            {
+              "title": "Turn filters on or off",
+              "key": "cmd+l"
+            },
+            {
+              "title": "Find photo",
+              "key": "cmd+f"
+            }
+          ]
+        },
+        {
+          "title": "Collections",
+          "shortcuts": [
+            {
+              "title": "New collection",
+              "key": "cmd+n"
+            },
+            {
+              "title": "Add to Quick Collection",
+              "key": "b"
+            },
+            {
+              "title": "Add to Quick Collection and go to next photo",
+              "key": "shift+b"
+            },
+            {
+              "title": "Show Quick Collection",
+              "key": "cmd+b"
+            },
+            {
+              "title": "Save Quick Collection",
+              "key": "opt+cmd+b"
+            },
+            {
+              "title": "Clear Quick Collection",
+              "key": "shift+cmd+b"
+            },
+            {
+              "title": "Set as target collection",
+              "key": "shift+opt+cmd+b"
+            }
+          ]
+        },
+        {
+          "title": "Metadata and keywords",
+          "shortcuts": [
+            {
+              "title": "Add keywords",
+              "key": "cmd+k"
+            },
+            {
+              "title": "Edit keywords",
+              "key": "shift+cmd+k"
+            },
+            {
+              "title": "Set keyword shortcut",
+              "key": "shift+opt+cmd+k"
+            },
+            {
+              "title": "Add or remove keyword shortcut from photo",
+              "key": "shift+k"
+            },
+            {
+              "title": "Enable painting",
+              "key": "opt+cmd+k"
+            },
+            {
+              "title": "Next keyword set",
+              "key": "opt+0"
+            },
+            {
+              "title": "Previous keyword set",
+              "key": "shift+opt+0"
+            },
+            {
+              "title": "Copy metadata",
+              "key": "shift+opt+cmd+c"
+            },
+            {
+              "title": "Paste metadata",
+              "key": "shift+opt+cmd+v"
+            },
+            {
+              "title": "Save metadata to file",
+              "key": "cmd+s"
+            },
+            {
+              "title": "Visual Search",
+              "key": "shift+opt+cmd+f"
+            },
+            {
+              "title": "Edit face name",
+              "key": "shift+o"
+            }
+          ]
+        },
+        {
+          "title": "Develop settings",
+          "shortcuts": [
+            {
+              "title": "Convert to grayscale",
+              "key": "v"
+            },
+            {
+              "title": "Auto tone",
+              "key": "cmd+u"
+            },
+            {
+              "title": "Auto white balance",
+              "key": "shift+cmd+u"
+            },
+            {
+              "title": "Copy Develop settings",
+              "key": "shift+cmd+c"
+            },
+            {
+              "title": "Paste Develop settings",
+              "key": "shift+cmd+v"
+            },
+            {
+              "title": "Paste settings from previous photo",
+              "key": "opt+cmd+v"
+            },
+            {
+              "title": "Copy After settings to Before",
+              "key": "shift+opt+cmd+left"
+            },
+            {
+              "title": "Copy Before settings to After",
+              "key": "shift+opt+cmd+right"
+            },
+            {
+              "title": "Swap Before and After settings",
+              "key": "shift+opt+cmd+up"
+            },
+            {
+              "title": "Next Basic panel setting",
+              "key": "."
+            },
+            {
+              "title": "Previous Basic panel setting",
+              "key": ","
+            },
+            {
+              "title": "Increase slider in small increments",
+              "key": "up"
+            },
+            {
+              "title": "Decrease slider in small increments",
+              "key": "down"
+            },
+            {
+              "title": "Increase slider in larger increments",
+              "key": "shift+up"
+            },
+            {
+              "title": "Decrease slider in larger increments",
+              "key": "shift+down"
+            },
+            {
+              "title": "Reset all settings",
+              "key": "shift+cmd+r"
+            },
+            {
+              "title": "Sync settings",
+              "key": "shift+cmd+s"
+            },
+            {
+              "title": "Sync settings without dialog",
+              "key": "opt+cmd+s"
+            },
+            {
+              "title": "Enable Auto Sync",
+              "key": "shift+opt+cmd+a"
+            },
+            {
+              "title": "Match total exposures",
+              "key": "shift+opt+cmd+m"
+            },
+            {
+              "title": "New snapshot",
+              "key": "cmd+n"
+            },
+            {
+              "title": "New preset",
+              "key": "shift+cmd+n"
+            },
+            {
+              "title": "New preset folder",
+              "key": "opt+cmd+n"
+            },
+            {
+              "title": "Develop view options",
+              "key": "cmd+j"
+            }
+          ]
+        },
+        {
+          "title": "Develop tools",
+          "shortcuts": [
+            {
+              "title": "White Balance tool",
+              "key": "w"
+            },
+            {
+              "title": "Crop tool",
+              "key": "r"
+            },
+            {
+              "title": "Constrain aspect ratio in Crop",
+              "key": "a"
+            },
+            {
+              "title": "Crop to previous aspect ratio",
+              "key": "shift+a"
+            },
+            {
+              "title": "Cycle Crop grid overlay",
+              "key": "o"
+            },
+            {
+              "title": "Cycle Crop grid orientation",
+              "key": "shift+o"
+            },
+            {
+              "title": "Switch crop orientation",
+              "key": "x"
+            },
+            {
+              "title": "Reset crop",
+              "key": "opt+cmd+r"
+            },
+            {
+              "title": "Crop to original",
+              "key": "shift+opt+cmd+r"
+            },
+            {
+              "title": "Guided Upright tool",
+              "key": "shift+t"
+            },
+            {
+              "title": "Spot Removal tool",
+              "key": "q"
+            },
+            {
+              "title": "Adjustment Brush",
+              "key": "k"
+            },
+            {
+              "title": "Graduated Filter",
+              "key": "m"
+            },
+            {
+              "title": "Radial filter",
+              "key": "shift+m"
+            },
+            {
+              "title": "Luminance range",
+              "key": "shift+q"
+            },
+            {
+              "title": "Color range",
+              "key": "shift+j"
+            },
+            {
+              "title": "Open or close Masking",
+              "key": "shift+w"
+            },
+            {
+              "title": "Increase brush size",
+              "key": "]"
+            },
+            {
+              "title": "Decrease brush size",
+              "key": "["
+            },
+            {
+              "title": "Increase brush feathering",
+              "key": "shift+]"
+            },
+            {
+              "title": "Decrease brush feathering",
+              "key": "shift+["
+            },
+            {
+              "title": "Switch between brush A and B",
+              "key": "/"
+            },
+            {
+              "title": "Show or hide adjustment pin",
+              "key": "h"
+            },
+            {
+              "title": "Show or hide mask overlay",
+              "key": "o"
+            },
+            {
+              "title": "Cycle mask overlay colors",
+              "key": "shift+o"
+            },
+            {
+              "title": "Copy mask",
+              "key": "cmd+c"
+            },
+            {
+              "title": "Use Generative AI on or off",
+              "key": "shift+opt+g"
+            },
+            {
+              "title": "Detect Aware on or off",
+              "key": "shift+opt+o"
+            },
+            {
+              "title": "Target Tone Curve",
+              "key": "shift+opt+cmd+t"
+            },
+            {
+              "title": "Target Hue",
+              "key": "shift+opt+cmd+h"
+            },
+            {
+              "title": "Target Saturation",
+              "key": "shift+opt+cmd+s"
+            },
+            {
+              "title": "Target Luminance",
+              "key": "shift+opt+cmd+l"
+            },
+            {
+              "title": "Target Grayscale Mix",
+              "key": "shift+opt+cmd+g"
+            },
+            {
+              "title": "Deselect Targeted Adjustment tool",
+              "key": "shift+opt+cmd+n"
+            }
+          ]
+        },
+        {
+          "title": "Develop views",
+          "shortcuts": [
+            {
+              "title": "Show clipping",
+              "key": "j"
+            },
+            {
+              "title": "Toggle Loupe and 1:1 zoom",
+              "key": "space"
+            },
+            {
+              "title": "Toggle Loupe and 1:1 zoom",
+              "key": "z"
+            },
+            {
+              "title": "Before and After left/right",
+              "key": "y"
+            },
+            {
+              "title": "Before and After top/bottom",
+              "key": "opt+y"
+            },
+            {
+              "title": "Before and After split screen",
+              "key": "shift+y"
+            },
+            {
+              "title": "View Before only",
+              "key": "\\"
+            },
+            {
+              "title": "Lock zoom position",
+              "key": "shift+cmd+="
+            },
+            {
+              "title": "Soft proofing on or off",
+              "key": "s"
+            },
+            {
+              "title": "Show or hide gamut warning",
+              "key": "shift+s"
+            },
+            {
+              "title": "Always show overlay",
+              "key": "shift+cmd+h"
+            },
+            {
+              "title": "Cycle transform options",
+              "key": "ctrl+tab"
+            }
+          ]
+        },
+        {
+          "title": "Book module",
+          "shortcuts": [
+            {
+              "title": "Multi-page view",
+              "key": "cmd+e"
+            },
+            {
+              "title": "Double page view",
+              "key": "cmd+r"
+            },
+            {
+              "title": "Single page view",
+              "key": "cmd+t"
+            },
+            {
+              "title": "Zoomed page view",
+              "key": "cmd+u"
+            },
+            {
+              "title": "Create saved book",
+              "key": "cmd+s"
+            },
+            {
+              "title": "Update metadata captions",
+              "key": "cmd+m"
+            },
+            {
+              "title": "Copy layout",
+              "key": "shift+cmd+c"
+            },
+            {
+              "title": "Paste layout",
+              "key": "shift+cmd+v"
+            },
+            {
+              "title": "Remove page",
+              "key": "shift+cmd+backspace"
+            },
+            {
+              "title": "Select all photo cells",
+              "key": "shift+opt+cmd+a"
+            },
+            {
+              "title": "Select all text cells",
+              "key": "opt+cmd+a"
+            },
+            {
+              "title": "Show or hide filler text",
+              "key": "shift+cmd+h"
+            },
+            {
+              "title": "Show or hide text safe area",
+              "key": "shift+cmd+u"
+            }
+          ]
+        },
+        {
+          "title": "Slideshow module",
+          "shortcuts": [
+            {
+              "title": "Play slideshow",
+              "key": "enter"
+            },
+            {
+              "title": "Pause slideshow",
+              "key": "space"
+            },
+            {
+              "title": "Preview slideshow",
+              "key": "opt+enter"
+            },
+            {
+              "title": "End slideshow",
+              "key": "esc"
+            },
+            {
+              "title": "Next slide",
+              "key": "right"
+            },
+            {
+              "title": "Previous slide",
+              "key": "left"
+            },
+            {
+              "title": "Show or hide guides",
+              "key": "shift+cmd+h"
+            },
+            {
+              "title": "Export PDF slideshow",
+              "key": "cmd+j"
+            },
+            {
+              "title": "Export JPEG slideshow",
+              "key": "shift+cmd+j"
+            },
+            {
+              "title": "Export video slideshow",
+              "key": "opt+cmd+j"
+            },
+            {
+              "title": "New slideshow template",
+              "key": "cmd+n"
+            },
+            {
+              "title": "New template folder",
+              "key": "shift+cmd+n"
+            },
+            {
+              "title": "Save slideshow settings",
+              "key": "cmd+s"
+            }
+          ]
+        },
+        {
+          "title": "Print module",
+          "shortcuts": [
+            {
+              "title": "Print",
+              "key": "cmd+p"
+            },
+            {
+              "title": "Print one copy",
+              "key": "opt+cmd+p"
+            },
+            {
+              "title": "Page Setup",
+              "key": "shift+cmd+p"
+            },
+            {
+              "title": "Print Settings",
+              "key": "shift+opt+cmd+p"
+            },
+            {
+              "title": "First page",
+              "key": "shift+cmd+left"
+            },
+            {
+              "title": "Last page",
+              "key": "shift+cmd+right"
+            },
+            {
+              "title": "Previous page",
+              "key": "cmd+left"
+            },
+            {
+              "title": "Next page",
+              "key": "cmd+right"
+            },
+            {
+              "title": "Show or hide rulers",
+              "key": "cmd+r"
+            },
+            {
+              "title": "Show or hide page bleed",
+              "key": "shift+cmd+j"
+            },
+            {
+              "title": "Show or hide margins and gutters",
+              "key": "shift+cmd+m"
+            },
+            {
+              "title": "Show or hide image cells",
+              "key": "shift+cmd+k"
+            },
+            {
+              "title": "Show or hide dimensions",
+              "key": "shift+cmd+u"
+            }
+          ]
+        },
+        {
+          "title": "Map module",
+          "shortcuts": [
+            {
+              "title": "Next track in tracklog",
+              "key": "opt+cmd+t"
+            },
+            {
+              "title": "Previous track in tracklog",
+              "key": "shift+opt+cmd+t"
+            },
+            {
+              "title": "Search",
+              "key": "cmd+f"
+            },
+            {
+              "title": "Delete all location metadata",
+              "key": "cmd+backspace"
+            },
+            {
+              "title": "Hybrid map",
+              "key": "cmd+1"
+            },
+            {
+              "title": "Road map",
+              "key": "cmd+2"
+            },
+            {
+              "title": "Satellite map",
+              "key": "cmd+3"
+            },
+            {
+              "title": "Terrain map",
+              "key": "cmd+4"
+            },
+            {
+              "title": "Light map",
+              "key": "cmd+5"
+            },
+            {
+              "title": "Dark map",
+              "key": "cmd+6"
+            },
+            {
+              "title": "Lock markers",
+              "key": "cmd+k"
+            },
+            {
+              "title": "Show or hide map info",
+              "key": "i"
+            },
+            {
+              "title": "Show or hide saved location overlay",
+              "key": "o"
+            }
+          ]
+        },
+        {
+          "title": "Web module",
+          "shortcuts": [
+            {
+              "title": "Reload web gallery",
+              "key": "cmd+r"
+            },
+            {
+              "title": "Preview in browser",
+              "key": "opt+cmd+p"
+            },
+            {
+              "title": "Export web gallery",
+              "key": "cmd+j"
+            },
+            {
+              "title": "New web gallery template",
+              "key": "cmd+n"
+            },
+            {
+              "title": "Save web gallery settings",
+              "key": "cmd+s"
+            }
+          ]
+        },
+        {
+          "title": "Help",
+          "shortcuts": [
+            {
+              "title": "Show current module shortcuts",
+              "key": "cmd+/"
+            },
+            {
+              "title": "Open current module help",
+              "key": "shift+opt+cmd+/"
+            },
+            {
+              "title": "Open Community Help",
+              "key": "f1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Default (Windows)",
+      "platforms": [
+        "windows"
+      ],
+      "sections": [
+        {
+          "title": "Panels",
+          "shortcuts": [
+            {
+              "title": "Show or hide side panels",
+              "key": "tab"
+            },
+            {
+              "title": "Show or hide all panels",
+              "key": "shift+tab"
+            },
+            {
+              "title": "Show or hide toolbar",
+              "key": "t"
+            },
+            {
+              "title": "Show or hide Module Picker",
+              "key": "f5"
+            },
+            {
+              "title": "Show or hide Filmstrip",
+              "key": "f6"
+            },
+            {
+              "title": "Show or hide left panels",
+              "key": "f7"
+            },
+            {
+              "title": "Show or hide right panels",
+              "key": "f8"
+            },
+            {
+              "title": "Undo",
+              "key": "ctrl+z"
+            },
+            {
+              "title": "Redo",
+              "key": "ctrl+shift+z"
+            }
+          ]
+        },
+        {
+          "title": "Modules",
+          "shortcuts": [
+            {
+              "title": "Go to Library",
+              "key": "ctrl+alt+1"
+            },
+            {
+              "title": "Go to Develop",
+              "key": "ctrl+alt+2"
+            },
+            {
+              "title": "Go to Map",
+              "key": "ctrl+alt+3"
+            },
+            {
+              "title": "Go to Book",
+              "key": "ctrl+alt+4"
+            },
+            {
+              "title": "Go to Slideshow",
+              "key": "ctrl+alt+5"
+            },
+            {
+              "title": "Go to Print",
+              "key": "ctrl+alt+6"
+            },
+            {
+              "title": "Go to Web",
+              "key": "ctrl+alt+7"
+            },
+            {
+              "title": "Go back",
+              "key": "ctrl+alt+left"
+            },
+            {
+              "title": "Go forward",
+              "key": "ctrl+alt+right"
+            },
+            {
+              "title": "Go back to previous module",
+              "key": "ctrl+alt+up"
+            }
+          ]
+        },
+        {
+          "title": "Views and screen modes",
+          "shortcuts": [
+            {
+              "title": "Library Loupe view",
+              "key": "e"
+            },
+            {
+              "title": "Library Grid view",
+              "key": "g"
+            },
+            {
+              "title": "Library Compare view",
+              "key": "c"
+            },
+            {
+              "title": "Library Survey view",
+              "key": "n"
+            },
+            {
+              "title": "Open People view",
+              "key": "o"
+            },
+            {
+              "title": "Open selected photo in Develop",
+              "key": "d"
+            },
+            {
+              "title": "Cycle Lights Out modes",
+              "key": "l"
+            },
+            {
+              "title": "Cycle Lights Out modes backward",
+              "key": "shift+l"
+            },
+            {
+              "title": "Turn Lights Dim mode on or off",
+              "key": "ctrl+shift+l"
+            },
+            {
+              "title": "Cycle screen modes",
+              "key": "f"
+            },
+            {
+              "title": "Full screen with panels hidden",
+              "key": "ctrl+shift+f"
+            },
+            {
+              "title": "Normal screen mode",
+              "key": "ctrl+alt+f"
+            },
+            {
+              "title": "Cycle info overlay",
+              "key": "i"
+            },
+            {
+              "title": "Show or hide info overlay",
+              "key": "ctrl+i"
+            },
+            {
+              "title": "Reference view",
+              "key": "shift+r"
+            },
+            {
+              "title": "Loupe overlay on or off",
+              "key": "ctrl+alt+o"
+            },
+            {
+              "title": "Choose loupe overlay",
+              "key": "ctrl+shift+alt+o"
+            },
+            {
+              "title": "Grid view styles",
+              "key": "ctrl+shift+x"
+            },
+            {
+              "title": "Zoom to 100%",
+              "key": "ctrl+alt+0"
+            },
+            {
+              "title": "Turn HDR view on or off",
+              "key": "shift+h"
+            }
+          ]
+        },
+        {
+          "title": "Secondary window",
+          "shortcuts": [
+            {
+              "title": "Open secondary window",
+              "key": "f11"
+            },
+            {
+              "title": "Grid view in secondary window",
+              "key": "shift+g"
+            },
+            {
+              "title": "Loupe view in secondary window",
+              "key": "shift+e"
+            },
+            {
+              "title": "Locked Loupe view in secondary window",
+              "key": "ctrl+shift+enter"
+            },
+            {
+              "title": "Compare view in secondary window",
+              "key": "shift+c"
+            },
+            {
+              "title": "Survey view in secondary window",
+              "key": "shift+n"
+            },
+            {
+              "title": "Slideshow view in secondary window",
+              "key": "ctrl+shift+alt+enter"
+            },
+            {
+              "title": "Full screen on second monitor",
+              "key": "shift+f11"
+            },
+            {
+              "title": "Show or hide filter bar in secondary window",
+              "key": "shift+\\"
+            },
+            {
+              "title": "Zoom in on secondary window",
+              "key": "ctrl+shift+="
+            },
+            {
+              "title": "Zoom out on secondary window",
+              "key": "ctrl+shift+-"
+            }
+          ]
+        },
+        {
+          "title": "Photos and catalogs",
+          "shortcuts": [
+            {
+              "title": "Import photos",
+              "key": "ctrl+shift+i"
+            },
+            {
+              "title": "Open catalog",
+              "key": "ctrl+o"
+            },
+            {
+              "title": "Open Preferences",
+              "key": "ctrl+,"
+            },
+            {
+              "title": "Open Catalog Settings",
+              "key": "ctrl+alt+,"
+            },
+            {
+              "title": "New subfolder for tethered capture",
+              "key": "ctrl+shift+t"
+            },
+            {
+              "title": "Show or hide tether capture bar",
+              "key": "ctrl+t"
+            },
+            {
+              "title": "Tethered capture",
+              "key": "f12"
+            },
+            {
+              "title": "New folder in Library",
+              "key": "ctrl+shift+n"
+            },
+            {
+              "title": "Create virtual copy",
+              "key": "ctrl+'"
+            },
+            {
+              "title": "Show in Explorer or Finder",
+              "key": "ctrl+r"
+            },
+            {
+              "title": "Next photo in Filmstrip",
+              "key": "right"
+            },
+            {
+              "title": "Previous photo in Filmstrip",
+              "key": "left"
+            },
+            {
+              "title": "Next photo",
+              "key": "ctrl+right"
+            },
+            {
+              "title": "Previous photo",
+              "key": "ctrl+left"
+            },
+            {
+              "title": "Rename photo",
+              "key": "f2"
+            },
+            {
+              "title": "Delete selected photos",
+              "key": "backspace"
+            },
+            {
+              "title": "Delete selected photos",
+              "key": "delete"
+            },
+            {
+              "title": "Remove photos from catalog",
+              "key": "alt+backspace"
+            },
+            {
+              "title": "Delete photos and move to trash",
+              "key": "ctrl+shift+alt+backspace"
+            },
+            {
+              "title": "Delete rejected photos",
+              "key": "ctrl+backspace"
+            },
+            {
+              "title": "Edit in Photoshop",
+              "key": "ctrl+e"
+            },
+            {
+              "title": "Open in other editor",
+              "key": "ctrl+alt+e"
+            },
+            {
+              "title": "Open as Smart Object in Photoshop",
+              "key": "ctrl+alt+x"
+            },
+            {
+              "title": "Export selected photos",
+              "key": "ctrl+shift+e"
+            },
+            {
+              "title": "Export with previous settings",
+              "key": "ctrl+shift+alt+e"
+            },
+            {
+              "title": "Open Plug-in Manager",
+              "key": "ctrl+shift+alt+,"
+            },
+            {
+              "title": "Print selected photo",
+              "key": "ctrl+p"
+            },
+            {
+              "title": "Open Page Setup",
+              "key": "ctrl+shift+p"
+            },
+            {
+              "title": "Open Enhance dialog",
+              "key": "ctrl+alt+i"
+            },
+            {
+              "title": "Enhance without dialog",
+              "key": "ctrl+shift+alt+i"
+            },
+            {
+              "title": "HDR merge",
+              "key": "ctrl+h"
+            },
+            {
+              "title": "HDR merge without dialog",
+              "key": "ctrl+shift+h"
+            },
+            {
+              "title": "Panorama merge",
+              "key": "ctrl+m"
+            },
+            {
+              "title": "Panorama merge without dialog",
+              "key": "ctrl+shift+m"
+            }
+          ]
+        },
+        {
+          "title": "Compare and select in Library",
+          "shortcuts": [
+            {
+              "title": "Swap select and candidate photos",
+              "key": "down"
+            },
+            {
+              "title": "Make next photos select and candidate",
+              "key": "up"
+            },
+            {
+              "title": "Toggle zoom",
+              "key": "z"
+            },
+            {
+              "title": "Zoom in Loupe view",
+              "key": "ctrl+="
+            },
+            {
+              "title": "Zoom out in Loupe view",
+              "key": "ctrl+-"
+            },
+            {
+              "title": "Play impromptu slideshow",
+              "key": "ctrl+enter"
+            },
+            {
+              "title": "Rotate photo clockwise",
+              "key": "ctrl+]"
+            },
+            {
+              "title": "Rotate photo counterclockwise",
+              "key": "ctrl+["
+            },
+            {
+              "title": "Increase Grid thumbnail size",
+              "key": "="
+            },
+            {
+              "title": "Decrease Grid thumbnail size",
+              "key": "-"
+            },
+            {
+              "title": "Show or hide cell extras",
+              "key": "ctrl+shift+h"
+            },
+            {
+              "title": "Show or hide badges",
+              "key": "ctrl+shift+alt+h"
+            },
+            {
+              "title": "Cycle Grid views",
+              "key": "j"
+            },
+            {
+              "title": "Library view options",
+              "key": "ctrl+j"
+            },
+            {
+              "title": "Select all photos",
+              "key": "ctrl+a"
+            },
+            {
+              "title": "Deselect all photos",
+              "key": "ctrl+d"
+            },
+            {
+              "title": "Select only active photo",
+              "key": "ctrl+shift+d"
+            },
+            {
+              "title": "Deselect active photo",
+              "key": "/"
+            },
+            {
+              "title": "Add previous photo to selection",
+              "key": "shift+left"
+            },
+            {
+              "title": "Add next photo to selection",
+              "key": "shift+right"
+            },
+            {
+              "title": "Select flagged photos",
+              "key": "ctrl+alt+a"
+            },
+            {
+              "title": "Deselect unflagged photos",
+              "key": "ctrl+shift+alt+d"
+            },
+            {
+              "title": "Group into stack",
+              "key": "ctrl+g"
+            },
+            {
+              "title": "Unstack",
+              "key": "ctrl+shift+g"
+            },
+            {
+              "title": "Expand or collapse stack",
+              "key": "s"
+            },
+            {
+              "title": "Move to top of stack",
+              "key": "shift+s"
+            },
+            {
+              "title": "Move up in stack",
+              "key": "shift+["
+            },
+            {
+              "title": "Move down in stack",
+              "key": "shift+]"
+            }
+          ]
+        },
+        {
+          "title": "Ratings, labels, and flags",
+          "shortcuts": [
+            {
+              "title": "Set 1 star",
+              "key": "1"
+            },
+            {
+              "title": "Set 2 stars",
+              "key": "2"
+            },
+            {
+              "title": "Set 3 stars",
+              "key": "3"
+            },
+            {
+              "title": "Set 4 stars",
+              "key": "4"
+            },
+            {
+              "title": "Set 5 stars",
+              "key": "5"
+            },
+            {
+              "title": "Set 1 star and go to next photo",
+              "key": "shift+1"
+            },
+            {
+              "title": "Set 2 stars and go to next photo",
+              "key": "shift+2"
+            },
+            {
+              "title": "Set 3 stars and go to next photo",
+              "key": "shift+3"
+            },
+            {
+              "title": "Set 4 stars and go to next photo",
+              "key": "shift+4"
+            },
+            {
+              "title": "Set 5 stars and go to next photo",
+              "key": "shift+5"
+            },
+            {
+              "title": "Remove star rating",
+              "key": "0"
+            },
+            {
+              "title": "Remove rating and go to next photo",
+              "key": "shift+0"
+            },
+            {
+              "title": "Increase rating by one star",
+              "key": "]"
+            },
+            {
+              "title": "Decrease rating by one star",
+              "key": "["
+            },
+            {
+              "title": "Red label",
+              "key": "6"
+            },
+            {
+              "title": "Yellow label",
+              "key": "7"
+            },
+            {
+              "title": "Green label",
+              "key": "8"
+            },
+            {
+              "title": "Blue label",
+              "key": "9"
+            },
+            {
+              "title": "Red label and go to next photo",
+              "key": "shift+6"
+            },
+            {
+              "title": "Yellow label and go to next photo",
+              "key": "shift+7"
+            },
+            {
+              "title": "Green label and go to next photo",
+              "key": "shift+8"
+            },
+            {
+              "title": "Blue label and go to next photo",
+              "key": "shift+9"
+            },
+            {
+              "title": "Flag as pick",
+              "key": "p"
+            },
+            {
+              "title": "Flag as pick and go to next photo",
+              "key": "shift+p"
+            },
+            {
+              "title": "Flag as reject",
+              "key": "x"
+            },
+            {
+              "title": "Flag as reject and go to next photo",
+              "key": "shift+x"
+            },
+            {
+              "title": "Unflag",
+              "key": "u"
+            },
+            {
+              "title": "Unflag and go to next photo",
+              "key": "shift+u"
+            },
+            {
+              "title": "Increase flag status",
+              "key": "ctrl+up"
+            },
+            {
+              "title": "Decrease flag status",
+              "key": "ctrl+down"
+            },
+            {
+              "title": "Cycle flag settings",
+              "key": "`"
+            },
+            {
+              "title": "Refine photos",
+              "key": "ctrl+alt+r"
+            },
+            {
+              "title": "Show or hide Library Filter bar",
+              "key": "\\"
+            },
+            {
+              "title": "Turn filters on or off",
+              "key": "ctrl+l"
+            },
+            {
+              "title": "Find photo",
+              "key": "ctrl+f"
+            }
+          ]
+        },
+        {
+          "title": "Collections",
+          "shortcuts": [
+            {
+              "title": "New collection",
+              "key": "ctrl+n"
+            },
+            {
+              "title": "Add to Quick Collection",
+              "key": "b"
+            },
+            {
+              "title": "Add to Quick Collection and go to next photo",
+              "key": "shift+b"
+            },
+            {
+              "title": "Show Quick Collection",
+              "key": "ctrl+b"
+            },
+            {
+              "title": "Save Quick Collection",
+              "key": "ctrl+alt+b"
+            },
+            {
+              "title": "Clear Quick Collection",
+              "key": "ctrl+shift+b"
+            },
+            {
+              "title": "Set as target collection",
+              "key": "ctrl+shift+alt+b"
+            }
+          ]
+        },
+        {
+          "title": "Metadata and keywords",
+          "shortcuts": [
+            {
+              "title": "Add keywords",
+              "key": "ctrl+k"
+            },
+            {
+              "title": "Edit keywords",
+              "key": "ctrl+shift+k"
+            },
+            {
+              "title": "Set keyword shortcut",
+              "key": "ctrl+shift+alt+k"
+            },
+            {
+              "title": "Add or remove keyword shortcut from photo",
+              "key": "shift+k"
+            },
+            {
+              "title": "Enable painting",
+              "key": "ctrl+alt+k"
+            },
+            {
+              "title": "Next keyword set",
+              "key": "alt+0"
+            },
+            {
+              "title": "Previous keyword set",
+              "key": "shift+alt+0"
+            },
+            {
+              "title": "Copy metadata",
+              "key": "ctrl+shift+alt+c"
+            },
+            {
+              "title": "Paste metadata",
+              "key": "ctrl+shift+alt+v"
+            },
+            {
+              "title": "Save metadata to file",
+              "key": "ctrl+s"
+            },
+            {
+              "title": "Visual Search",
+              "key": "ctrl+shift+alt+f"
+            },
+            {
+              "title": "Edit face name",
+              "key": "shift+o"
+            }
+          ]
+        },
+        {
+          "title": "Develop settings",
+          "shortcuts": [
+            {
+              "title": "Convert to grayscale",
+              "key": "v"
+            },
+            {
+              "title": "Auto tone",
+              "key": "ctrl+u"
+            },
+            {
+              "title": "Auto white balance",
+              "key": "ctrl+shift+u"
+            },
+            {
+              "title": "Copy Develop settings",
+              "key": "ctrl+shift+c"
+            },
+            {
+              "title": "Paste Develop settings",
+              "key": "ctrl+shift+v"
+            },
+            {
+              "title": "Paste settings from previous photo",
+              "key": "ctrl+alt+v"
+            },
+            {
+              "title": "Copy After settings to Before",
+              "key": "ctrl+shift+alt+left"
+            },
+            {
+              "title": "Copy Before settings to After",
+              "key": "ctrl+shift+alt+right"
+            },
+            {
+              "title": "Swap Before and After settings",
+              "key": "ctrl+shift+alt+up"
+            },
+            {
+              "title": "Next Basic panel setting",
+              "key": "."
+            },
+            {
+              "title": "Previous Basic panel setting",
+              "key": ","
+            },
+            {
+              "title": "Increase slider in small increments",
+              "key": "up"
+            },
+            {
+              "title": "Decrease slider in small increments",
+              "key": "down"
+            },
+            {
+              "title": "Increase slider in larger increments",
+              "key": "shift+up"
+            },
+            {
+              "title": "Decrease slider in larger increments",
+              "key": "shift+down"
+            },
+            {
+              "title": "Reset all settings",
+              "key": "ctrl+shift+r"
+            },
+            {
+              "title": "Sync settings",
+              "key": "ctrl+shift+s"
+            },
+            {
+              "title": "Sync settings without dialog",
+              "key": "ctrl+alt+s"
+            },
+            {
+              "title": "Enable Auto Sync",
+              "key": "ctrl+shift+alt+a"
+            },
+            {
+              "title": "Match total exposures",
+              "key": "ctrl+shift+alt+m"
+            },
+            {
+              "title": "New snapshot",
+              "key": "ctrl+n"
+            },
+            {
+              "title": "New preset",
+              "key": "ctrl+shift+n"
+            },
+            {
+              "title": "New preset folder",
+              "key": "ctrl+alt+n"
+            },
+            {
+              "title": "Develop view options",
+              "key": "ctrl+j"
+            }
+          ]
+        },
+        {
+          "title": "Develop tools",
+          "shortcuts": [
+            {
+              "title": "White Balance tool",
+              "key": "w"
+            },
+            {
+              "title": "Crop tool",
+              "key": "r"
+            },
+            {
+              "title": "Constrain aspect ratio in Crop",
+              "key": "a"
+            },
+            {
+              "title": "Crop to previous aspect ratio",
+              "key": "shift+a"
+            },
+            {
+              "title": "Cycle Crop grid overlay",
+              "key": "o"
+            },
+            {
+              "title": "Cycle Crop grid orientation",
+              "key": "shift+o"
+            },
+            {
+              "title": "Switch crop orientation",
+              "key": "x"
+            },
+            {
+              "title": "Reset crop",
+              "key": "ctrl+alt+r"
+            },
+            {
+              "title": "Crop to original",
+              "key": "ctrl+shift+alt+r"
+            },
+            {
+              "title": "Guided Upright tool",
+              "key": "shift+t"
+            },
+            {
+              "title": "Spot Removal tool",
+              "key": "q"
+            },
+            {
+              "title": "Adjustment Brush",
+              "key": "k"
+            },
+            {
+              "title": "Graduated Filter",
+              "key": "m"
+            },
+            {
+              "title": "Radial filter",
+              "key": "shift+m"
+            },
+            {
+              "title": "Luminance range",
+              "key": "shift+q"
+            },
+            {
+              "title": "Color range",
+              "key": "shift+j"
+            },
+            {
+              "title": "Open or close Masking",
+              "key": "shift+w"
+            },
+            {
+              "title": "Increase brush size",
+              "key": "]"
+            },
+            {
+              "title": "Decrease brush size",
+              "key": "["
+            },
+            {
+              "title": "Increase brush feathering",
+              "key": "shift+]"
+            },
+            {
+              "title": "Decrease brush feathering",
+              "key": "shift+["
+            },
+            {
+              "title": "Switch between brush A and B",
+              "key": "/"
+            },
+            {
+              "title": "Show or hide adjustment pin",
+              "key": "h"
+            },
+            {
+              "title": "Show or hide mask overlay",
+              "key": "o"
+            },
+            {
+              "title": "Cycle mask overlay colors",
+              "key": "shift+o"
+            },
+            {
+              "title": "Copy mask",
+              "key": "ctrl+c"
+            },
+            {
+              "title": "Use Generative AI on or off",
+              "key": "shift+alt+g"
+            },
+            {
+              "title": "Detect Aware on or off",
+              "key": "shift+alt+o"
+            },
+            {
+              "title": "Target Tone Curve",
+              "key": "ctrl+shift+alt+t"
+            },
+            {
+              "title": "Target Hue",
+              "key": "ctrl+shift+alt+h"
+            },
+            {
+              "title": "Target Saturation",
+              "key": "ctrl+shift+alt+s"
+            },
+            {
+              "title": "Target Luminance",
+              "key": "ctrl+shift+alt+l"
+            },
+            {
+              "title": "Target Grayscale Mix",
+              "key": "ctrl+shift+alt+g"
+            },
+            {
+              "title": "Deselect Targeted Adjustment tool",
+              "key": "ctrl+shift+alt+n"
+            }
+          ]
+        },
+        {
+          "title": "Develop views",
+          "shortcuts": [
+            {
+              "title": "Show clipping",
+              "key": "j"
+            },
+            {
+              "title": "Toggle Loupe and 1:1 zoom",
+              "key": "space"
+            },
+            {
+              "title": "Toggle Loupe and 1:1 zoom",
+              "key": "z"
+            },
+            {
+              "title": "Before and After left/right",
+              "key": "y"
+            },
+            {
+              "title": "Before and After top/bottom",
+              "key": "alt+y"
+            },
+            {
+              "title": "Before and After split screen",
+              "key": "shift+y"
+            },
+            {
+              "title": "View Before only",
+              "key": "\\"
+            },
+            {
+              "title": "Lock zoom position",
+              "key": "ctrl+shift+="
+            },
+            {
+              "title": "Soft proofing on or off",
+              "key": "s"
+            },
+            {
+              "title": "Show or hide gamut warning",
+              "key": "shift+s"
+            },
+            {
+              "title": "Always show overlay",
+              "key": "ctrl+shift+h"
+            },
+            {
+              "title": "Cycle transform options",
+              "key": "ctrl+tab"
+            }
+          ]
+        },
+        {
+          "title": "Book module",
+          "shortcuts": [
+            {
+              "title": "Multi-page view",
+              "key": "ctrl+e"
+            },
+            {
+              "title": "Double page view",
+              "key": "ctrl+r"
+            },
+            {
+              "title": "Single page view",
+              "key": "ctrl+t"
+            },
+            {
+              "title": "Zoomed page view",
+              "key": "ctrl+u"
+            },
+            {
+              "title": "Create saved book",
+              "key": "ctrl+s"
+            },
+            {
+              "title": "Update metadata captions",
+              "key": "ctrl+m"
+            },
+            {
+              "title": "Copy layout",
+              "key": "ctrl+shift+c"
+            },
+            {
+              "title": "Paste layout",
+              "key": "ctrl+shift+v"
+            },
+            {
+              "title": "Remove page",
+              "key": "ctrl+shift+backspace"
+            },
+            {
+              "title": "Select all photo cells",
+              "key": "ctrl+shift+alt+a"
+            },
+            {
+              "title": "Select all text cells",
+              "key": "ctrl+alt+a"
+            },
+            {
+              "title": "Show or hide filler text",
+              "key": "ctrl+shift+h"
+            },
+            {
+              "title": "Show or hide text safe area",
+              "key": "ctrl+shift+u"
+            }
+          ]
+        },
+        {
+          "title": "Slideshow module",
+          "shortcuts": [
+            {
+              "title": "Play slideshow",
+              "key": "enter"
+            },
+            {
+              "title": "Pause slideshow",
+              "key": "space"
+            },
+            {
+              "title": "Preview slideshow",
+              "key": "alt+enter"
+            },
+            {
+              "title": "End slideshow",
+              "key": "esc"
+            },
+            {
+              "title": "Next slide",
+              "key": "right"
+            },
+            {
+              "title": "Previous slide",
+              "key": "left"
+            },
+            {
+              "title": "Show or hide guides",
+              "key": "ctrl+shift+h"
+            },
+            {
+              "title": "Export PDF slideshow",
+              "key": "ctrl+j"
+            },
+            {
+              "title": "Export JPEG slideshow",
+              "key": "ctrl+shift+j"
+            },
+            {
+              "title": "Export video slideshow",
+              "key": "ctrl+alt+j"
+            },
+            {
+              "title": "New slideshow template",
+              "key": "ctrl+n"
+            },
+            {
+              "title": "New template folder",
+              "key": "ctrl+shift+n"
+            },
+            {
+              "title": "Save slideshow settings",
+              "key": "ctrl+s"
+            }
+          ]
+        },
+        {
+          "title": "Print module",
+          "shortcuts": [
+            {
+              "title": "Print",
+              "key": "ctrl+p"
+            },
+            {
+              "title": "Print one copy",
+              "key": "ctrl+alt+p"
+            },
+            {
+              "title": "Page Setup",
+              "key": "ctrl+shift+p"
+            },
+            {
+              "title": "Print Settings",
+              "key": "ctrl+shift+alt+p"
+            },
+            {
+              "title": "First page",
+              "key": "ctrl+shift+left"
+            },
+            {
+              "title": "Last page",
+              "key": "ctrl+shift+right"
+            },
+            {
+              "title": "Previous page",
+              "key": "ctrl+left"
+            },
+            {
+              "title": "Next page",
+              "key": "ctrl+right"
+            },
+            {
+              "title": "Show or hide rulers",
+              "key": "ctrl+r"
+            },
+            {
+              "title": "Show or hide page bleed",
+              "key": "ctrl+shift+j"
+            },
+            {
+              "title": "Show or hide margins and gutters",
+              "key": "ctrl+shift+m"
+            },
+            {
+              "title": "Show or hide image cells",
+              "key": "ctrl+shift+k"
+            },
+            {
+              "title": "Show or hide dimensions",
+              "key": "ctrl+shift+u"
+            }
+          ]
+        },
+        {
+          "title": "Map module",
+          "shortcuts": [
+            {
+              "title": "Next track in tracklog",
+              "key": "ctrl+alt+t"
+            },
+            {
+              "title": "Previous track in tracklog",
+              "key": "ctrl+shift+alt+t"
+            },
+            {
+              "title": "Search",
+              "key": "ctrl+f"
+            },
+            {
+              "title": "Delete all location metadata",
+              "key": "ctrl+backspace"
+            },
+            {
+              "title": "Hybrid map",
+              "key": "ctrl+1"
+            },
+            {
+              "title": "Road map",
+              "key": "ctrl+2"
+            },
+            {
+              "title": "Satellite map",
+              "key": "ctrl+3"
+            },
+            {
+              "title": "Terrain map",
+              "key": "ctrl+4"
+            },
+            {
+              "title": "Light map",
+              "key": "ctrl+5"
+            },
+            {
+              "title": "Dark map",
+              "key": "ctrl+6"
+            },
+            {
+              "title": "Lock markers",
+              "key": "ctrl+k"
+            },
+            {
+              "title": "Show or hide map info",
+              "key": "i"
+            },
+            {
+              "title": "Show or hide saved location overlay",
+              "key": "o"
+            }
+          ]
+        },
+        {
+          "title": "Web module",
+          "shortcuts": [
+            {
+              "title": "Reload web gallery",
+              "key": "ctrl+r"
+            },
+            {
+              "title": "Preview in browser",
+              "key": "ctrl+alt+p"
+            },
+            {
+              "title": "Export web gallery",
+              "key": "ctrl+j"
+            },
+            {
+              "title": "New web gallery template",
+              "key": "ctrl+n"
+            },
+            {
+              "title": "Save web gallery settings",
+              "key": "ctrl+s"
+            }
+          ]
+        },
+        {
+          "title": "Help",
+          "shortcuts": [
+            {
+              "title": "Show current module shortcuts",
+              "key": "ctrl+/"
+            },
+            {
+              "title": "Open current module help",
+              "key": "ctrl+alt+/"
+            },
+            {
+              "title": "Open Community Help",
+              "key": "f1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.adobe.Audition",
+  "name": "Adobe Audition",
+  "slug": "adobe-audition",
+  "source": "https://helpx.adobe.com/audition/desktop/keyboard-shortcuts/default-keyboard-shortcuts.html",
+  "windowsProcessName": "Adobe Audition",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "Playing and zooming",
+          "shortcuts": [
+            {
+              "title": "Switch Waveform and Multitrack Editor",
+              "key": "1"
+            },
+            {
+              "title": "Start or stop playback",
+              "key": "space"
+            },
+            {
+              "title": "Move playhead to beginning of timeline",
+              "key": "home"
+            },
+            {
+              "title": "Move playhead to end of timeline",
+              "key": "end"
+            },
+            {
+              "title": "Move playhead to previous marker or clip",
+              "key": "cmd+left"
+            },
+            {
+              "title": "Move playhead to next marker or clip",
+              "key": "cmd+right"
+            },
+            {
+              "title": "Return playhead to start on stop",
+              "key": "shift+x"
+            },
+            {
+              "title": "Zoom in horizontally",
+              "key": "="
+            },
+            {
+              "title": "Zoom in vertically",
+              "key": "opt+="
+            },
+            {
+              "title": "Zoom out horizontally",
+              "key": "-"
+            },
+            {
+              "title": "Zoom out vertically",
+              "key": "opt+-"
+            },
+            {
+              "title": "Add marker",
+              "key": "m"
+            },
+            {
+              "title": "Move to previous marker",
+              "key": "opt+cmd+left"
+            },
+            {
+              "title": "Move to next marker",
+              "key": "opt+cmd+right"
+            }
+          ]
+        },
+        {
+          "title": "Waveform Editor",
+          "shortcuts": [
+            {
+              "title": "Repeat last command with its dialog",
+              "key": "shift+r"
+            },
+            {
+              "title": "Open last command's dialog",
+              "key": "cmd+r"
+            },
+            {
+              "title": "Convert sample type",
+              "key": "shift+t"
+            },
+            {
+              "title": "Capture noise print",
+              "key": "shift+p"
+            },
+            {
+              "title": "Activate left channel",
+              "key": "up"
+            },
+            {
+              "title": "Activate right channel",
+              "key": "down"
+            },
+            {
+              "title": "Make spectral display more logarithmic",
+              "key": "opt+cmd+up"
+            },
+            {
+              "title": "Make spectral display more linear",
+              "key": "opt+cmd+down"
+            },
+            {
+              "title": "Make spectral display fully logarithmic",
+              "key": "opt+cmd+pageup"
+            },
+            {
+              "title": "Make spectral display fully linear",
+              "key": "opt+cmd+pagedown"
+            },
+            {
+              "title": "Increase spectral resolution",
+              "key": "shift+cmd+up"
+            },
+            {
+              "title": "Decrease spectral resolution",
+              "key": "shift+cmd+down"
+            }
+          ]
+        },
+        {
+          "title": "Multitrack sessions",
+          "shortcuts": [
+            {
+              "title": "Nudge selected clip left",
+              "key": "opt+,"
+            },
+            {
+              "title": "Nudge selected clip right",
+              "key": "opt+."
+            },
+            {
+              "title": "Nudge selected clip up",
+              "key": "opt+up"
+            },
+            {
+              "title": "Nudge selected clip down",
+              "key": "opt+down"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Default (Windows)",
+      "platforms": [
+        "windows"
+      ],
+      "sections": [
+        {
+          "title": "Playing and zooming",
+          "shortcuts": [
+            {
+              "title": "Switch Waveform and Multitrack Editor",
+              "key": "1"
+            },
+            {
+              "title": "Start or stop playback",
+              "key": "space"
+            },
+            {
+              "title": "Move playhead to beginning of timeline",
+              "key": "home"
+            },
+            {
+              "title": "Move playhead to end of timeline",
+              "key": "end"
+            },
+            {
+              "title": "Move playhead to previous marker or clip",
+              "key": "ctrl+left"
+            },
+            {
+              "title": "Move playhead to next marker or clip",
+              "key": "ctrl+right"
+            },
+            {
+              "title": "Return playhead to start on stop",
+              "key": "shift+x"
+            },
+            {
+              "title": "Zoom in horizontally",
+              "key": "="
+            },
+            {
+              "title": "Zoom in vertically",
+              "key": "alt+="
+            },
+            {
+              "title": "Zoom out horizontally",
+              "key": "-"
+            },
+            {
+              "title": "Zoom out vertically",
+              "key": "alt+-"
+            },
+            {
+              "title": "Add marker",
+              "key": "m"
+            },
+            {
+              "title": "Move to previous marker",
+              "key": "ctrl+alt+left"
+            },
+            {
+              "title": "Move to next marker",
+              "key": "ctrl+alt+right"
+            }
+          ]
+        },
+        {
+          "title": "Waveform Editor",
+          "shortcuts": [
+            {
+              "title": "Repeat last command with its dialog",
+              "key": "shift+r"
+            },
+            {
+              "title": "Open last command's dialog",
+              "key": "ctrl+r"
+            },
+            {
+              "title": "Convert sample type",
+              "key": "shift+t"
+            },
+            {
+              "title": "Capture noise print",
+              "key": "shift+p"
+            },
+            {
+              "title": "Activate left channel",
+              "key": "up"
+            },
+            {
+              "title": "Activate right channel",
+              "key": "down"
+            },
+            {
+              "title": "Make spectral display more logarithmic",
+              "key": "ctrl+alt+up"
+            },
+            {
+              "title": "Make spectral display more linear",
+              "key": "ctrl+alt+down"
+            },
+            {
+              "title": "Make spectral display fully logarithmic",
+              "key": "ctrl+alt+pageup"
+            },
+            {
+              "title": "Make spectral display fully linear",
+              "key": "ctrl+alt+pagedown"
+            },
+            {
+              "title": "Increase spectral resolution",
+              "key": "ctrl+shift+up"
+            },
+            {
+              "title": "Decrease spectral resolution",
+              "key": "ctrl+shift+down"
+            }
+          ]
+        },
+        {
+          "title": "Multitrack sessions",
+          "shortcuts": [
+            {
+              "title": "Nudge selected clip left",
+              "key": "alt+,"
+            },
+            {
+              "title": "Nudge selected clip right",
+              "key": "alt+."
+            },
+            {
+              "title": "Nudge selected clip up",
+              "key": "alt+up"
+            },
+            {
+              "title": "Nudge selected clip down",
+              "key": "alt+down"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

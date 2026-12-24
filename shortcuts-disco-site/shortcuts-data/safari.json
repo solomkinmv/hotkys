@@ -3,6 +3,7 @@
   "bundleId": "com.apple.Safari",
   "name": "Safari",
   "slug": "safari",
+  "source": "https://support.apple.com/guide/safari/keyboard-shortcuts-and-gestures-cpsh003/mac",
   "icon": "icons/safari.png",
   "keymaps": [
     {
@@ -17,6 +18,10 @@
             {
               "title": "Open Bookmarks Manager",
               "key": "opt+cmd+b"
+            },
+            {
+              "title": "Show or hide Bookmarks sidebar",
+              "key": "ctrl+cmd+1"
             }
           ]
         },
@@ -34,6 +39,46 @@
             {
               "title": "Print the current webpage",
               "key": "cmd+p"
+            },
+            {
+              "title": "Highlight next field or pop-up menu",
+              "key": "tab"
+            },
+            {
+              "title": "Highlight next field, menu, or link",
+              "key": "opt+tab"
+            },
+            {
+              "title": "Restore current webpage address",
+              "key": "esc"
+            },
+            {
+              "title": "Go back",
+              "key": "cmd+["
+            },
+            {
+              "title": "Go forward",
+              "key": "cmd+]"
+            },
+            {
+              "title": "Go to homepage",
+              "key": "shift+cmd+h"
+            },
+            {
+              "title": "Zoom in",
+              "key": "cmd+plus"
+            },
+            {
+              "title": "Zoom out",
+              "key": "cmd+-"
+            },
+            {
+              "title": "Open or close Reader",
+              "key": "shift+cmd+r"
+            },
+            {
+              "title": "Open settings",
+              "key": "cmd+,"
             }
           ]
         },
@@ -51,6 +96,68 @@
             {
               "title": "Go to the previous tab",
               "key": "ctrl+shift+tab"
+            },
+            {
+              "title": "Go to the next tab",
+              "key": "shift+cmd+]"
+            },
+            {
+              "title": "Go to the previous tab",
+              "key": "shift+cmd+["
+            },
+            {
+              "title": "Open page in new tab from Smart Search field",
+              "key": "cmd+enter",
+              "comment": "While typing in the Smart Search field"
+            },
+            {
+              "title": "Open page in new tab and switch to it",
+              "key": "shift+cmd+enter",
+              "comment": "While typing in the Smart Search field"
+            },
+            {
+              "title": "Select tab 1",
+              "key": "cmd+1"
+            },
+            {
+              "title": "Select tab 2",
+              "key": "cmd+2"
+            },
+            {
+              "title": "Select tab 3",
+              "key": "cmd+3"
+            },
+            {
+              "title": "Select tab 4",
+              "key": "cmd+4"
+            },
+            {
+              "title": "Select tab 5",
+              "key": "cmd+5"
+            },
+            {
+              "title": "Select tab 6",
+              "key": "cmd+6"
+            },
+            {
+              "title": "Select tab 7",
+              "key": "cmd+7"
+            },
+            {
+              "title": "Select tab 8",
+              "key": "cmd+8"
+            },
+            {
+              "title": "Select last tab",
+              "key": "cmd+9"
+            },
+            {
+              "title": "Close active tab",
+              "key": "cmd+w"
+            },
+            {
+              "title": "Reopen last closed tab or window",
+              "key": "shift+cmd+t"
             }
           ]
         },
@@ -80,6 +187,65 @@
             {
               "title": "Show Page Resources",
               "key": "opt+cmd+a"
+            }
+          ]
+        },
+        {
+          "title": "Scroll",
+          "shortcuts": [
+            {
+              "title": "Scroll up in larger increments",
+              "key": "opt+up"
+            },
+            {
+              "title": "Scroll down in larger increments",
+              "key": "opt+down"
+            },
+            {
+              "title": "Scroll down a screen",
+              "key": "pagedown"
+            },
+            {
+              "title": "Scroll down a screen",
+              "key": "space"
+            },
+            {
+              "title": "Scroll up a screen",
+              "key": "pageup"
+            },
+            {
+              "title": "Scroll up a screen",
+              "key": "shift+space"
+            },
+            {
+              "title": "Scroll to top of page",
+              "key": "cmd+up"
+            },
+            {
+              "title": "Scroll to bottom of page",
+              "key": "cmd+down"
+            }
+          ]
+        },
+        {
+          "title": "Reading List",
+          "shortcuts": [
+            {
+              "title": "Show or hide Reading List sidebar",
+              "key": "ctrl+cmd+2"
+            },
+            {
+              "title": "Add current webpage to Reading List",
+              "key": "shift+cmd+d"
+            }
+          ]
+        },
+        {
+          "title": "Window",
+          "shortcuts": [
+            {
+              "title": "Switch to another Safari window",
+              "key": "cmd+`"
             }
           ]
         }

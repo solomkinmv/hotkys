@@ -1,0 +1,326 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.pixelmatorteam.pixelmator.touch.x.photo",
+  "name": "Photomator",
+  "slug": "photomator",
+  "source": "https://support.pixelmator.com/photomator-user-guide/keyboard-shortcuts",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "Tools and features",
+          "shortcuts": [
+            {
+              "title": "Auto Enhance",
+              "key": "shift+cmd+m"
+            },
+            {
+              "title": "Super Resolution",
+              "key": "cmd+u"
+            },
+            {
+              "title": "Deband",
+              "key": "ctrl+shift+opt+b"
+            },
+            {
+              "title": "Smart Deband",
+              "key": "ctrl+shift+b"
+            },
+            {
+              "title": "Denoise",
+              "key": "shift+cmd+d"
+            },
+            {
+              "title": "Adjust Colors",
+              "key": "a"
+            },
+            {
+              "title": "Repair",
+              "key": "r"
+            },
+            {
+              "title": "Clone",
+              "key": "s"
+            },
+            {
+              "title": "Crop",
+              "key": "c"
+            },
+            {
+              "title": "Color Balance",
+              "key": "cmd+b"
+            },
+            {
+              "title": "Levels",
+              "key": "cmd+l"
+            },
+            {
+              "title": "Curves",
+              "key": "cmd+k"
+            }
+          ]
+        },
+        {
+          "title": "Basic actions",
+          "shortcuts": [
+            {
+              "title": "Import",
+              "key": "shift+cmd+i"
+            },
+            {
+              "title": "Export",
+              "key": "cmd+e"
+            },
+            {
+              "title": "Copy adjustments",
+              "key": "shift+cmd+c"
+            },
+            {
+              "title": "Paste adjustments",
+              "key": "shift+cmd+v"
+            },
+            {
+              "title": "Revert to original",
+              "key": "opt+r"
+            },
+            {
+              "title": "Done",
+              "key": "cmd+s"
+            },
+            {
+              "title": "Cancel",
+              "key": "cmd+backspace"
+            },
+            {
+              "title": "Save copy to Photos",
+              "key": "shift+cmd+s"
+            },
+            {
+              "title": "Show info",
+              "key": "cmd+i"
+            },
+            {
+              "title": "Actual size",
+              "key": "cmd+1"
+            },
+            {
+              "title": "Zoom in",
+              "key": "cmd+plus"
+            },
+            {
+              "title": "Zoom out",
+              "key": "cmd+-"
+            },
+            {
+              "title": "Zoom to fit",
+              "key": "cmd+0"
+            },
+            {
+              "title": "Enter full screen",
+              "comment": "Fn+f"
+            }
+          ]
+        },
+        {
+          "title": "Photos browser",
+          "shortcuts": [
+            {
+              "title": "Open or dismiss photo",
+              "key": "space"
+            },
+            {
+              "title": "New folder",
+              "key": "shift+cmd+n"
+            },
+            {
+              "title": "Add photos",
+              "key": "shift+cmd+i"
+            },
+            {
+              "title": "Select all",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Show All Photos",
+              "key": "ctrl+1"
+            },
+            {
+              "title": "Show Recents",
+              "key": "ctrl+2"
+            },
+            {
+              "title": "Show Favorites",
+              "key": "ctrl+3"
+            },
+            {
+              "title": "Show Edited",
+              "key": "ctrl+4"
+            },
+            {
+              "title": "Show Imported",
+              "key": "ctrl+5"
+            },
+            {
+              "title": "Show or hide sidebar",
+              "key": "ctrl+cmd+s"
+            },
+            {
+              "title": "Show square photo grid",
+              "key": "opt+t"
+            },
+            {
+              "title": "Favorite",
+              "key": "."
+            },
+            {
+              "title": "Previous photo",
+              "key": "left"
+            },
+            {
+              "title": "Next photo",
+              "key": "right"
+            },
+            {
+              "title": "Duplicate",
+              "key": "cmd+d"
+            },
+            {
+              "title": "Revert",
+              "key": "cmd+r"
+            },
+            {
+              "title": "Delete",
+              "key": "cmd+backspace"
+            }
+          ]
+        },
+        {
+          "title": "Files browser",
+          "shortcuts": [
+            {
+              "title": "Open or Quick Look",
+              "key": "space"
+            },
+            {
+              "title": "Show photos",
+              "key": "p"
+            },
+            {
+              "title": "Show or hide sidebar",
+              "key": "ctrl+cmd+s"
+            },
+            {
+              "title": "New folder",
+              "key": "shift+cmd+n"
+            },
+            {
+              "title": "Rename",
+              "key": "enter"
+            },
+            {
+              "title": "Copy",
+              "key": "cmd+c"
+            },
+            {
+              "title": "Paste",
+              "key": "cmd+v"
+            },
+            {
+              "title": "Move here",
+              "key": "opt+cmd+v"
+            },
+            {
+              "title": "Duplicate",
+              "key": "cmd+d"
+            },
+            {
+              "title": "Delete",
+              "key": "cmd+backspace"
+            },
+            {
+              "title": "Select all",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Get info",
+              "key": "cmd+i"
+            },
+            {
+              "title": "Find",
+              "key": "cmd+f"
+            },
+            {
+              "title": "Show in enclosing folder",
+              "key": "cmd+r"
+            },
+            {
+              "title": "Eject",
+              "key": "cmd+e"
+            }
+          ]
+        },
+        {
+          "title": "Flags and ratings",
+          "shortcuts": [
+            {
+              "title": "Flag photo",
+              "key": "z"
+            },
+            {
+              "title": "Flag photo in filmstrip",
+              "key": "shift+z"
+            },
+            {
+              "title": "Reject photo",
+              "key": "x"
+            },
+            {
+              "title": "Reject photo in filmstrip",
+              "key": "shift+x"
+            },
+            {
+              "title": "Remove flag",
+              "key": "u"
+            },
+            {
+              "title": "Remove flag in filmstrip",
+              "key": "shift+u"
+            },
+            {
+              "title": "Rate 1 star",
+              "key": "1"
+            },
+            {
+              "title": "Rate 2 stars",
+              "key": "2"
+            },
+            {
+              "title": "Rate 3 stars",
+              "key": "3"
+            },
+            {
+              "title": "Rate 4 stars",
+              "key": "4"
+            },
+            {
+              "title": "Rate 5 stars",
+              "key": "5"
+            },
+            {
+              "title": "Remove rating",
+              "key": "0"
+            },
+            {
+              "title": "Remove rating in filmstrip",
+              "key": "shift+0"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
