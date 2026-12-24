@@ -272,6 +272,9 @@
     display: none !important;
   }
   /* Safari sizes vw units by the window, not the paper, so bands go plain. */
+  main {
+    overflow: visible;
+  }
   main,
   main header {
     margin: 0 !important;
@@ -321,10 +324,12 @@
     line-height: 1.25;
     break-inside: avoid;
   }
-  .print-row > * {
+  .print-row > span {
+    flex: 1;
     min-width: 0;
   }
   .print-row > [role="group"] {
+    flex: none;
     max-width: 65%;
     align-items: flex-end;
     text-align: right;

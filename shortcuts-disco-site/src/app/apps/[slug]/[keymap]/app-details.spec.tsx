@@ -236,13 +236,13 @@ describe("AppDetails", () => {
   );
 
   it("fits cheat-sheet columns to the actual container without changing the saved preference", () => {
-    let notifyResize = () => {};
+    let latestCallback = () => {};
     const disconnect = jest.fn();
     const updatePreferences = jest.fn();
     global.ResizeObserver = jest
       .fn()
       .mockImplementation((callback: unknown) => {
-        notifyResize = callback as () => void;
+        latestCallback = callback as () => void;
         return { observe: jest.fn(), unobserve: jest.fn(), disconnect };
       }) as typeof ResizeObserver;
     mockUsePreferences.mockReturnValue({
@@ -253,6 +253,8 @@ describe("AppDetails", () => {
     const { container, unmount } = render(
       <AppDetails application={application} keymap={keymap} />,
     );
+    // Opening the slider adds an observer of its own, so keep the sheet's.
+    const notifyResize = latestCallback;
     const sheet = container.querySelector("[data-columns]")!;
     Object.defineProperty(sheet, "clientWidth", {
       configurable: true,
