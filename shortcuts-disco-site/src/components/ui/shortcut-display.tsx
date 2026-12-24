@@ -12,7 +12,8 @@ import {
 } from "@/lib/model/internal/modifiers";
 import { cn } from "@/lib/utils";
 
-const baseKeySymbolOverride: Record<string, string> = {
+/** New symbols also go into the KeySymbols font; see src/assets/fonts/README.md. */
+export const baseKeySymbolOverride: Record<string, string> = {
   left: "←",
   right: "→",
   up: "↑",

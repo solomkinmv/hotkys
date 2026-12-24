@@ -77,8 +77,19 @@ function generateCommentText(
   baseKeySymbolOverride.forEach((symbol, key) => {
     comment = comment.replace("{" + key + "}", symbol);
   });
+  emojiReplacements.forEach((text, emoji) => {
+    comment = comment.replaceAll(emoji, text);
+  });
   return comment;
 }
+
+// The catalog rows keep their emoji, because a changed comment loses the row's
+// saved favorites.
+const emojiReplacements: Map<string, string> = new Map([
+  ["\u2B06\uFE0F", "↑"],
+  ["\u2B07\uFE0F", "↓"],
+  ["\u{1F3A4}", "Microphone key"],
+]);
 
 const baseKeySymbolOverride: Map<string, string> = new Map([
   ["left", "←"],

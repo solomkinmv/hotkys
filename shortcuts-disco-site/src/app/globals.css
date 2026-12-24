@@ -5,7 +5,7 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  --font-sans: var(--font-geist-sans);
+  --font-sans: var(--font-key-symbols), var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
   --font-display: var(--font-national-park), var(--font-geist-sans), sans-serif;
   --color-border: hsl(var(--border));
@@ -118,7 +118,9 @@
   h1,
   h2,
   h3 {
-    font-family: var(--font-national-park), var(--font-geist-sans), sans-serif;
+    font-family:
+      var(--font-key-symbols), var(--font-national-park),
+      var(--font-geist-sans), sans-serif;
   }
   ::selection {
     background: hsl(var(--brand) / 0.2);
@@ -155,7 +157,9 @@
   border-radius: 7px;
   background: hsl(var(--key));
   color: hsl(var(--foreground));
-  font-family: var(--font-national-park), var(--font-geist-sans), sans-serif;
+  font-family:
+    var(--font-key-symbols), var(--font-national-park), var(--font-geist-sans),
+    sans-serif;
   font-weight: 600;
 }
 
@@ -204,7 +208,9 @@
     calc(var(--unit) * 0.17) calc(var(--unit) * 0.17);
   background: hsl(var(--key));
   color: hsl(var(--foreground));
-  font-family: var(--font-national-park), var(--font-geist-sans), sans-serif;
+  font-family:
+    var(--font-key-symbols), var(--font-national-park), var(--font-geist-sans),
+    sans-serif;
   font-size: calc(var(--unit) * 0.34);
   font-weight: 600;
   line-height: 1;
