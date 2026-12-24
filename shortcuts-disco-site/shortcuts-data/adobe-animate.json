@@ -1,0 +1,435 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "name": "Adobe Animate",
+  "slug": "adobe-animate",
+  "source": "https://helpx.adobe.com/animate/desktop/introduction-to-animate/animate-keyboard-shortcuts.html",
+  "windowsProcessName": "Animate",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "File",
+          "shortcuts": [
+            {
+              "title": "Import image or sound",
+              "key": "cmd+r"
+            },
+            {
+              "title": "Export movie",
+              "key": "shift+opt+cmd+s"
+            },
+            {
+              "title": "Open as library",
+              "key": "shift+cmd+o"
+            },
+            {
+              "title": "Save as",
+              "key": "shift+cmd+s"
+            }
+          ]
+        },
+        {
+          "title": "View",
+          "shortcuts": [
+            {
+              "title": "Zoom to 100%",
+              "key": "cmd+1"
+            },
+            {
+              "title": "Show frame",
+              "key": "cmd+2"
+            },
+            {
+              "title": "Show all",
+              "key": "cmd+3"
+            },
+            {
+              "title": "Zoom in",
+              "key": "cmd+="
+            },
+            {
+              "title": "Zoom out",
+              "key": "cmd+-"
+            },
+            {
+              "title": "Show or hide rulers",
+              "key": "shift+opt+cmd+r"
+            },
+            {
+              "title": "Show or hide tween shape hints",
+              "key": "opt+cmd+i"
+            }
+          ]
+        },
+        {
+          "title": "Edit",
+          "shortcuts": [
+            {
+              "title": "Group",
+              "key": "cmd+g"
+            },
+            {
+              "title": "Ungroup",
+              "key": "shift+cmd+g"
+            },
+            {
+              "title": "Break apart",
+              "key": "cmd+b"
+            },
+            {
+              "title": "Paste in place",
+              "key": "shift+cmd+v"
+            },
+            {
+              "title": "Duplicate",
+              "key": "cmd+d"
+            },
+            {
+              "title": "Select all",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Deselect all",
+              "key": "shift+cmd+a"
+            },
+            {
+              "title": "Switch between movie and symbol editing",
+              "key": "cmd+e"
+            },
+            {
+              "title": "Scale and rotate",
+              "key": "opt+cmd+s"
+            },
+            {
+              "title": "Remove transform",
+              "key": "shift+cmd+z"
+            },
+            {
+              "title": "Rotate 90 degrees left",
+              "key": "shift+cmd+7"
+            },
+            {
+              "title": "Move ahead",
+              "key": "cmd+up"
+            },
+            {
+              "title": "Move behind",
+              "key": "cmd+down"
+            },
+            {
+              "title": "Bring to front",
+              "key": "shift+cmd+up"
+            },
+            {
+              "title": "Send to back",
+              "key": "shift+cmd+down"
+            },
+            {
+              "title": "Narrower letter spacing",
+              "key": "opt+cmd+left"
+            },
+            {
+              "title": "Wider letter spacing",
+              "key": "opt+cmd+right"
+            }
+          ]
+        },
+        {
+          "title": "Code editor",
+          "shortcuts": [
+            {
+              "title": "Comment selection",
+              "key": "cmd+m"
+            },
+            {
+              "title": "Auto-format code",
+              "key": "shift+cmd+f"
+            },
+            {
+              "title": "Show hidden characters",
+              "key": "shift+cmd+8"
+            },
+            {
+              "title": "Show frame script navigator",
+              "key": "opt+cmd+["
+            }
+          ]
+        },
+        {
+          "title": "Panels and windows",
+          "shortcuts": [
+            {
+              "title": "Show or hide Library panel",
+              "key": "cmd+l"
+            },
+            {
+              "title": "Show or hide timeline",
+              "key": "opt+cmd+t"
+            },
+            {
+              "title": "Show or hide Transform panel",
+              "key": "cmd+t"
+            },
+            {
+              "title": "Show or hide Align panel",
+              "key": "cmd+k"
+            },
+            {
+              "title": "Show or hide Color panel",
+              "key": "shift+cmd+f9"
+            },
+            {
+              "title": "Show or hide Swatches panel",
+              "key": "cmd+f9"
+            },
+            {
+              "title": "Show or hide Info panel",
+              "key": "cmd+i"
+            },
+            {
+              "title": "Show or hide Property Inspector",
+              "key": "cmd+f3"
+            },
+            {
+              "title": "Show or hide History panel",
+              "key": "cmd+f10"
+            },
+            {
+              "title": "Show or hide Compiler Errors panel",
+              "key": "opt+f2"
+            },
+            {
+              "title": "Show or hide Tools panel",
+              "key": "cmd+f2"
+            },
+            {
+              "title": "Show scene list",
+              "key": "shift+f2"
+            },
+            {
+              "title": "Open duplicate window",
+              "key": "opt+cmd+k"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Default (Windows)",
+      "platforms": [
+        "windows"
+      ],
+      "sections": [
+        {
+          "title": "File",
+          "shortcuts": [
+            {
+              "title": "Import image or sound",
+              "key": "ctrl+r"
+            },
+            {
+              "title": "Export movie",
+              "key": "ctrl+shift+alt+s"
+            },
+            {
+              "title": "Open as library",
+              "key": "ctrl+shift+o"
+            },
+            {
+              "title": "Save as",
+              "key": "ctrl+shift+s"
+            }
+          ]
+        },
+        {
+          "title": "View",
+          "shortcuts": [
+            {
+              "title": "Zoom to 100%",
+              "key": "ctrl+1"
+            },
+            {
+              "title": "Show frame",
+              "key": "ctrl+2"
+            },
+            {
+              "title": "Show all",
+              "key": "ctrl+3"
+            },
+            {
+              "title": "Zoom in",
+              "key": "ctrl+="
+            },
+            {
+              "title": "Zoom out",
+              "key": "ctrl+-"
+            },
+            {
+              "title": "Show or hide rulers",
+              "key": "ctrl+shift+alt+r"
+            },
+            {
+              "title": "Show or hide tween shape hints",
+              "key": "ctrl+alt+i"
+            }
+          ]
+        },
+        {
+          "title": "Edit",
+          "shortcuts": [
+            {
+              "title": "Group",
+              "key": "ctrl+g"
+            },
+            {
+              "title": "Ungroup",
+              "key": "ctrl+shift+g"
+            },
+            {
+              "title": "Break apart",
+              "key": "ctrl+b"
+            },
+            {
+              "title": "Paste in place",
+              "key": "ctrl+shift+v"
+            },
+            {
+              "title": "Duplicate",
+              "key": "ctrl+d"
+            },
+            {
+              "title": "Select all",
+              "key": "ctrl+a"
+            },
+            {
+              "title": "Deselect all",
+              "key": "ctrl+shift+a"
+            },
+            {
+              "title": "Switch between movie and symbol editing",
+              "key": "ctrl+e"
+            },
+            {
+              "title": "Scale and rotate",
+              "key": "ctrl+alt+s"
+            },
+            {
+              "title": "Remove transform",
+              "key": "ctrl+shift+z"
+            },
+            {
+              "title": "Rotate 90 degrees left",
+              "key": "ctrl+shift+7"
+            },
+            {
+              "title": "Move ahead",
+              "key": "ctrl+up"
+            },
+            {
+              "title": "Move behind",
+              "key": "ctrl+down"
+            },
+            {
+              "title": "Bring to front",
+              "key": "ctrl+shift+up"
+            },
+            {
+              "title": "Send to back",
+              "key": "ctrl+shift+down"
+            },
+            {
+              "title": "Narrower letter spacing",
+              "key": "ctrl+alt+left"
+            },
+            {
+              "title": "Wider letter spacing",
+              "key": "ctrl+alt+right"
+            }
+          ]
+        },
+        {
+          "title": "Code editor",
+          "shortcuts": [
+            {
+              "title": "Comment selection",
+              "key": "ctrl+m"
+            },
+            {
+              "title": "Auto-format code",
+              "key": "ctrl+shift+f"
+            },
+            {
+              "title": "Show hidden characters",
+              "key": "ctrl+shift+8"
+            },
+            {
+              "title": "Show frame script navigator",
+              "key": "ctrl+alt+["
+            }
+          ]
+        },
+        {
+          "title": "Panels and windows",
+          "shortcuts": [
+            {
+              "title": "Show or hide Library panel",
+              "key": "ctrl+l"
+            },
+            {
+              "title": "Show or hide timeline",
+              "key": "ctrl+alt+t"
+            },
+            {
+              "title": "Show or hide Transform panel",
+              "key": "ctrl+t"
+            },
+            {
+              "title": "Show or hide Align panel",
+              "key": "ctrl+k"
+            },
+            {
+              "title": "Show or hide Color panel",
+              "key": "ctrl+shift+f9"
+            },
+            {
+              "title": "Show or hide Swatches panel",
+              "key": "ctrl+f9"
+            },
+            {
+              "title": "Show or hide Info panel",
+              "key": "ctrl+i"
+            },
+            {
+              "title": "Show or hide Property Inspector",
+              "key": "ctrl+f3"
+            },
+            {
+              "title": "Show or hide History panel",
+              "key": "ctrl+f10"
+            },
+            {
+              "title": "Show or hide Compiler Errors panel",
+              "key": "alt+f2"
+            },
+            {
+              "title": "Show or hide Tools panel",
+              "key": "ctrl+f2"
+            },
+            {
+              "title": "Show scene list",
+              "key": "shift+f2"
+            },
+            {
+              "title": "Open duplicate window",
+              "key": "ctrl+alt+k"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

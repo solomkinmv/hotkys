@@ -1,0 +1,145 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.apple.mail",
+  "name": "Apple Mail",
+  "slug": "apple-mail",
+  "source": "https://support.apple.com/guide/mail/keyboard-shortcuts-mlhlb94f262b/mac",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "Write and send",
+          "shortcuts": [
+            {
+              "title": "New email",
+              "key": "cmd+n"
+            },
+            {
+              "title": "Attach files",
+              "key": "shift+cmd+a"
+            },
+            {
+              "title": "Paste as quotation",
+              "key": "shift+cmd+v"
+            },
+            {
+              "title": "Append selected emails",
+              "key": "opt+cmd+i"
+            },
+            {
+              "title": "Show or hide Bcc field",
+              "key": "opt+cmd+b"
+            },
+            {
+              "title": "Show or hide Reply-To field",
+              "key": "opt+cmd+r"
+            },
+            {
+              "title": "Switch between plain text and rich text",
+              "key": "shift+cmd+t"
+            },
+            {
+              "title": "Send email",
+              "key": "shift+cmd+d"
+            },
+            {
+              "title": "Unsend email",
+              "key": "cmd+z"
+            }
+          ]
+        },
+        {
+          "title": "Read and reply",
+          "shortcuts": [
+            {
+              "title": "Get new emails",
+              "key": "shift+cmd+n"
+            },
+            {
+              "title": "Reply",
+              "key": "cmd+r"
+            },
+            {
+              "title": "Reply all",
+              "key": "shift+cmd+r"
+            },
+            {
+              "title": "Forward",
+              "key": "shift+cmd+f"
+            },
+            {
+              "title": "Redirect",
+              "key": "shift+cmd+e"
+            }
+          ]
+        },
+        {
+          "title": "Organize",
+          "shortcuts": [
+            {
+              "title": "Mark as read or unread",
+              "key": "shift+cmd+u"
+            },
+            {
+              "title": "Move to predicted mailbox",
+              "key": "ctrl+cmd+m"
+            },
+            {
+              "title": "Move to Junk mailbox",
+              "key": "shift+cmd+j"
+            },
+            {
+              "title": "Archive",
+              "key": "ctrl+cmd+a"
+            },
+            {
+              "title": "Apply active rules",
+              "key": "ctrl+cmd+l"
+            },
+            {
+              "title": "Erase junk mail",
+              "key": "opt+cmd+j"
+            },
+            {
+              "title": "Turn email filter on or off",
+              "key": "cmd+l"
+            }
+          ]
+        },
+        {
+          "title": "Windows",
+          "shortcuts": [
+            {
+              "title": "New Mail viewer window",
+              "key": "opt+cmd+n"
+            },
+            {
+              "title": "New Mail viewer tab",
+              "key": "shift+opt+cmd+n"
+            },
+            {
+              "title": "Show or hide sidebar",
+              "key": "ctrl+cmd+s"
+            },
+            {
+              "title": "Show Mail viewer window",
+              "key": "cmd+0"
+            },
+            {
+              "title": "Show Activity window",
+              "key": "ctrl+cmd+0"
+            },
+            {
+              "title": "Close all Mail windows",
+              "key": "opt+cmd+w"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

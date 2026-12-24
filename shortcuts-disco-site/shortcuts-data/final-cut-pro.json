@@ -1,0 +1,1615 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.apple.FinalCut",
+  "name": "Final Cut Pro",
+  "slug": "final-cut-pro",
+  "source": "https://support.apple.com/guide/final-cut-pro/keyboard-shortcuts-ver90ba5929/mac",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "Application",
+          "shortcuts": [
+            {
+              "title": "Hide Application",
+              "key": "cmd+h"
+            },
+            {
+              "title": "Hide Other Applications",
+              "key": "opt+cmd+h"
+            },
+            {
+              "title": "Keyboard Customization",
+              "key": "opt+cmd+k"
+            },
+            {
+              "title": "Minimize",
+              "key": "cmd+m"
+            },
+            {
+              "title": "Open Library",
+              "key": "cmd+o"
+            },
+            {
+              "title": "Quit",
+              "key": "cmd+q"
+            },
+            {
+              "title": "Redo Change",
+              "key": "shift+cmd+z"
+            },
+            {
+              "title": "Settings",
+              "key": "cmd+,"
+            },
+            {
+              "title": "Undo Change",
+              "key": "cmd+z"
+            }
+          ]
+        },
+        {
+          "title": "Editing",
+          "shortcuts": [
+            {
+              "title": "Adjust Volume Absolute",
+              "key": "ctrl+opt+l"
+            },
+            {
+              "title": "Adjust Volume Relative",
+              "key": "ctrl+l"
+            },
+            {
+              "title": "Append to Storyline",
+              "key": "e"
+            },
+            {
+              "title": "Audition: Add to Audition",
+              "key": "ctrl+shift+y"
+            },
+            {
+              "title": "Audition: Duplicate as Audition",
+              "key": "opt+y"
+            },
+            {
+              "title": "Audition: Duplicate from Original",
+              "key": "shift+cmd+y"
+            },
+            {
+              "title": "Audition: Replace and Add to Audition",
+              "key": "shift+y"
+            },
+            {
+              "title": "Blade",
+              "key": "cmd+b"
+            },
+            {
+              "title": "Blade All",
+              "key": "shift+cmd+b"
+            },
+            {
+              "title": "Break Apart Clip Items",
+              "key": "shift+cmd+g"
+            },
+            {
+              "title": "Change Duration",
+              "key": "ctrl+d"
+            },
+            {
+              "title": "Collapse to Connected Storyline",
+              "key": "shift+cmd+down"
+            },
+            {
+              "title": "Connect Default Lower Third",
+              "key": "ctrl+shift+t"
+            },
+            {
+              "title": "Connect Default Title",
+              "key": "ctrl+t"
+            },
+            {
+              "title": "Connect to Primary Storyline",
+              "key": "q"
+            },
+            {
+              "title": "Connect to Primary Storyline - Backtimed",
+              "key": "shift+q"
+            },
+            {
+              "title": "Disconnect Connected Clips",
+              "key": "opt+`"
+            },
+            {
+              "title": "Copy",
+              "key": "cmd+c"
+            },
+            {
+              "title": "Create Audition",
+              "key": "cmd+y"
+            },
+            {
+              "title": "Create Storyline",
+              "key": "cmd+g"
+            },
+            {
+              "title": "Cut",
+              "key": "cmd+x"
+            },
+            {
+              "title": "Cut and Switch to Viewer Angle 1",
+              "key": "1"
+            },
+            {
+              "title": "Cut and Switch to Viewer Angle 2",
+              "key": "2"
+            },
+            {
+              "title": "Cut and Switch to Viewer Angle 3",
+              "key": "3"
+            },
+            {
+              "title": "Cut and Switch to Viewer Angle 4",
+              "key": "4"
+            },
+            {
+              "title": "Cut and Switch to Viewer Angle 5",
+              "key": "5"
+            },
+            {
+              "title": "Cut and Switch to Viewer Angle 6",
+              "key": "6"
+            },
+            {
+              "title": "Cut and Switch to Viewer Angle 7",
+              "key": "7"
+            },
+            {
+              "title": "Cut and Switch to Viewer Angle 8",
+              "key": "8"
+            },
+            {
+              "title": "Cut and Switch to Viewer Angle 9",
+              "key": "9"
+            },
+            {
+              "title": "Delete",
+              "key": "backspace"
+            },
+            {
+              "title": "Delete Selection Only",
+              "key": "opt+cmd+backspace"
+            },
+            {
+              "title": "Deselect All",
+              "key": "shift+cmd+a"
+            },
+            {
+              "title": "Detach Audio",
+              "key": "ctrl+shift+s"
+            },
+            {
+              "title": "Detect Edits",
+              "key": "shift+e"
+            },
+            {
+              "title": "Duplicate",
+              "key": "cmd+d"
+            },
+            {
+              "title": "Enable Beat Detection",
+              "key": "opt+b"
+            },
+            {
+              "title": "Enable/Disable Clip",
+              "key": "v"
+            },
+            {
+              "title": "Expand Audio",
+              "key": "ctrl+s"
+            },
+            {
+              "title": "Expand/Collapse Audio Components",
+              "key": "ctrl+opt+s"
+            },
+            {
+              "title": "Extend Edit",
+              "key": "shift+x"
+            },
+            {
+              "title": "Extend Selection Down",
+              "key": "shift+down"
+            },
+            {
+              "title": "Extend Selection to Next Clip",
+              "key": "ctrl+cmd+right"
+            },
+            {
+              "title": "Extend Selection Up",
+              "key": "shift+up"
+            },
+            {
+              "title": "Finalize Audition",
+              "key": "shift+opt+y"
+            },
+            {
+              "title": "Insert",
+              "key": "w"
+            },
+            {
+              "title": "Insert/Connect Freeze Frame",
+              "key": "opt+f"
+            },
+            {
+              "title": "Insert Gap",
+              "key": "opt+w"
+            },
+            {
+              "title": "Insert Default Generator",
+              "key": "opt+cmd+w"
+            },
+            {
+              "title": "Lift from Storyline",
+              "key": "opt+cmd+up"
+            },
+            {
+              "title": "Lower Volume 1 dB",
+              "key": "ctrl+-"
+            },
+            {
+              "title": "Move Playhead Position",
+              "key": "ctrl+p"
+            },
+            {
+              "title": "Move Down",
+              "key": "opt+down"
+            },
+            {
+              "title": "Move Left",
+              "key": "opt+left"
+            },
+            {
+              "title": "Move Right",
+              "key": "opt+right"
+            },
+            {
+              "title": "Move Up",
+              "key": "opt+up"
+            },
+            {
+              "title": "New Compound Clip",
+              "key": "opt+g"
+            },
+            {
+              "title": "Nudge Audio Subframe Left",
+              "key": "opt+,"
+            },
+            {
+              "title": "Nudge Audio Subframe Left Many",
+              "key": "shift+opt+,"
+            },
+            {
+              "title": "Nudge Audio Subframe Right",
+              "key": "opt+."
+            },
+            {
+              "title": "Nudge Audio Subframe Right Many",
+              "key": "shift+opt+."
+            },
+            {
+              "title": "Nudge Down",
+              "key": "opt+down"
+            },
+            {
+              "title": "Nudge Left",
+              "key": ","
+            },
+            {
+              "title": "Nudge Left Many",
+              "key": "shift+,"
+            },
+            {
+              "title": "Nudge Right",
+              "key": "."
+            },
+            {
+              "title": "Nudge Right Many",
+              "key": "shift+."
+            },
+            {
+              "title": "Nudge Up",
+              "key": "opt+up"
+            },
+            {
+              "title": "Open Audition",
+              "key": "y"
+            },
+            {
+              "title": "Override Connections",
+              "key": "`"
+            },
+            {
+              "title": "Overwrite",
+              "key": "d"
+            },
+            {
+              "title": "Overwrite - Backtimed",
+              "key": "shift+d"
+            },
+            {
+              "title": "Overwrite to Primary Storyline",
+              "key": "opt+cmd+down"
+            },
+            {
+              "title": "Paste as Connected",
+              "key": "opt+v"
+            },
+            {
+              "title": "Paste Insert at Playhead",
+              "key": "cmd+v"
+            },
+            {
+              "title": "Previous Angle",
+              "key": "ctrl+shift+left"
+            },
+            {
+              "title": "Previous Audio Angle",
+              "key": "shift+opt+left"
+            },
+            {
+              "title": "Previous Pick",
+              "key": "ctrl+left"
+            },
+            {
+              "title": "Previous Video Angle",
+              "key": "shift+cmd+left"
+            },
+            {
+              "title": "Raise Volume 1 dB",
+              "key": "ctrl+="
+            },
+            {
+              "title": "Rename Clip",
+              "key": "ctrl+cmd+r"
+            },
+            {
+              "title": "Replace",
+              "key": "shift+r"
+            },
+            {
+              "title": "Replace from Start",
+              "key": "opt+r"
+            },
+            {
+              "title": "Replace with Gap",
+              "key": "shift+backspace"
+            },
+            {
+              "title": "Select All",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Select Clip",
+              "key": "c"
+            },
+            {
+              "title": "Select Clip Above",
+              "key": "cmd+up"
+            },
+            {
+              "title": "Select Clip Below",
+              "key": "cmd+down"
+            },
+            {
+              "title": "Select Connected Clips",
+              "key": "ctrl+cmd+a"
+            },
+            {
+              "title": "Select Left Audio Edge",
+              "key": "shift+["
+            },
+            {
+              "title": "Select Left Edge",
+              "key": "["
+            },
+            {
+              "title": "Select Left and Right Audio Edit Edges",
+              "key": "shift+\\"
+            },
+            {
+              "title": "Select Left and Right Edit Edges",
+              "key": "\\"
+            },
+            {
+              "title": "Select Left and Right Video Edit Edges",
+              "key": "ctrl+\\"
+            },
+            {
+              "title": "Select Left Video Edge",
+              "key": "ctrl+["
+            },
+            {
+              "title": "Select Next Angle",
+              "key": "ctrl+shift+right"
+            },
+            {
+              "title": "Select Next Audio Angle",
+              "key": "shift+opt+right"
+            },
+            {
+              "title": "Select Next Clip",
+              "key": "cmd+right"
+            },
+            {
+              "title": "Select Next Pick",
+              "key": "ctrl+right"
+            },
+            {
+              "title": "Select Next Video Angle",
+              "key": "shift+cmd+right"
+            },
+            {
+              "title": "Select Previous Clip",
+              "key": "cmd+left"
+            },
+            {
+              "title": "Select Right Audio Edge",
+              "key": "shift+]"
+            },
+            {
+              "title": "Select Right Edge",
+              "key": "]"
+            },
+            {
+              "title": "Select Right Video Edge",
+              "key": "ctrl+]"
+            },
+            {
+              "title": "Set Additional Selection End",
+              "key": "shift+cmd+o"
+            },
+            {
+              "title": "Set Additional Selection Start",
+              "key": "shift+cmd+i"
+            },
+            {
+              "title": "Show/Hide Precision Editor",
+              "key": "ctrl+e"
+            },
+            {
+              "title": "Snapping",
+              "key": "n"
+            },
+            {
+              "title": "Solo",
+              "key": "opt+s"
+            },
+            {
+              "title": "Source Media: Audio & Video",
+              "key": "shift+1"
+            },
+            {
+              "title": "Source Media: Audio Only",
+              "key": "shift+3"
+            },
+            {
+              "title": "Source Media: Video Only",
+              "key": "shift+2"
+            },
+            {
+              "title": "Split Caption",
+              "key": "ctrl+opt+cmd+c"
+            },
+            {
+              "title": "Switch to Viewer Angle 1",
+              "key": "opt+1"
+            },
+            {
+              "title": "Switch to Viewer Angle 2",
+              "key": "opt+2"
+            },
+            {
+              "title": "Switch to Viewer Angle 3",
+              "key": "opt+3"
+            },
+            {
+              "title": "Switch to Viewer Angle 4",
+              "key": "opt+4"
+            },
+            {
+              "title": "Switch to Viewer Angle 5",
+              "key": "opt+5"
+            },
+            {
+              "title": "Switch to Viewer Angle 6",
+              "key": "opt+6"
+            },
+            {
+              "title": "Switch to Viewer Angle 7",
+              "key": "opt+7"
+            },
+            {
+              "title": "Switch to Viewer Angle 8",
+              "key": "opt+8"
+            },
+            {
+              "title": "Switch to Viewer Angle 9",
+              "key": "opt+9"
+            },
+            {
+              "title": "Timeline Scrolling",
+              "key": "shift+opt+s"
+            },
+            {
+              "title": "Toggle Storyline Mode",
+              "key": "g"
+            },
+            {
+              "title": "Trim End",
+              "key": "opt+]"
+            },
+            {
+              "title": "Trim Start",
+              "key": "opt+["
+            },
+            {
+              "title": "Trim to Selection",
+              "key": "opt+\\"
+            }
+          ]
+        },
+        {
+          "title": "Effects",
+          "shortcuts": [
+            {
+              "title": "Add Adjustment Clip",
+              "key": "opt+a"
+            },
+            {
+              "title": "Add Basic Lower Third",
+              "key": "ctrl+shift+t"
+            },
+            {
+              "title": "Add Basic Title",
+              "key": "ctrl+t"
+            },
+            {
+              "title": "Add Color Adjustment",
+              "key": "opt+cmd+o"
+            },
+            {
+              "title": "Add Default Audio Effect",
+              "key": "opt+cmd+e"
+            },
+            {
+              "title": "Add Default Transition",
+              "key": "cmd+t"
+            },
+            {
+              "title": "Add Default Video Effect",
+              "key": "opt+e"
+            },
+            {
+              "title": "Add Auto Mask",
+              "key": "ctrl+cmd+k"
+            },
+            {
+              "title": "Add Magnetic Mask",
+              "key": "ctrl+cmd+m"
+            },
+            {
+              "title": "Enhance Light and Color",
+              "key": "ctrl+opt+cmd+o"
+            },
+            {
+              "title": "Color Board: Reset Current Board Controls",
+              "key": "opt+backspace"
+            },
+            {
+              "title": "Color Board: Switch to the Color Pane",
+              "key": "ctrl+cmd+c"
+            },
+            {
+              "title": "Color Board: Switch to the Exposure Pane",
+              "key": "ctrl+cmd+e"
+            },
+            {
+              "title": "Color Board: Switch to the Saturation Pane",
+              "key": "ctrl+cmd+s"
+            },
+            {
+              "title": "Copy Effects",
+              "key": "opt+cmd+c"
+            },
+            {
+              "title": "Copy Keyframes",
+              "key": "shift+opt+c"
+            },
+            {
+              "title": "Crossfade",
+              "key": "opt+t"
+            },
+            {
+              "title": "Cut Keyframes",
+              "key": "shift+opt+x"
+            },
+            {
+              "title": "Enable/Disable Balance Color",
+              "key": "opt+cmd+b"
+            },
+            {
+              "title": "Match Audio",
+              "key": "shift+cmd+m"
+            },
+            {
+              "title": "Match Color",
+              "key": "opt+cmd+m"
+            },
+            {
+              "title": "Next Text",
+              "key": "opt+tab"
+            },
+            {
+              "title": "Paste Attributes",
+              "key": "shift+cmd+v"
+            },
+            {
+              "title": "Paste Effects",
+              "key": "opt+cmd+v"
+            },
+            {
+              "title": "Paste Keyframes",
+              "key": "shift+opt+v"
+            },
+            {
+              "title": "Previous Text",
+              "key": "shift+opt+tab"
+            },
+            {
+              "title": "Remove Attributes",
+              "key": "shift+cmd+x"
+            },
+            {
+              "title": "Remove Effects",
+              "key": "opt+cmd+x"
+            },
+            {
+              "title": "Retime: Create Normal Speed Segment",
+              "key": "shift+n"
+            },
+            {
+              "title": "Retime: Hold",
+              "key": "shift+h"
+            },
+            {
+              "title": "Retime: Reset",
+              "key": "opt+cmd+r"
+            },
+            {
+              "title": "Show/Hide Magnetic Mask Editor",
+              "key": "ctrl+opt+cmd+m"
+            },
+            {
+              "title": "Show/Hide Retime Editor",
+              "key": "cmd+r"
+            },
+            {
+              "title": "Solo Animation",
+              "key": "ctrl+shift+v"
+            }
+          ]
+        },
+        {
+          "title": "General",
+          "shortcuts": [
+            {
+              "title": "Consolidate Motion Content",
+              "key": "shift+opt+cmd+c"
+            },
+            {
+              "title": "Delete",
+              "key": "backspace"
+            },
+            {
+              "title": "Find",
+              "key": "cmd+f"
+            },
+            {
+              "title": "Go to Event Viewer",
+              "key": "opt+cmd+3"
+            },
+            {
+              "title": "Import Media",
+              "key": "cmd+i"
+            },
+            {
+              "title": "Library Properties",
+              "key": "ctrl+cmd+j"
+            },
+            {
+              "title": "Move to Trash",
+              "key": "cmd+backspace"
+            },
+            {
+              "title": "New Project",
+              "key": "cmd+n"
+            },
+            {
+              "title": "Project Properties",
+              "key": "cmd+j"
+            },
+            {
+              "title": "Render All",
+              "key": "ctrl+shift+r"
+            },
+            {
+              "title": "Render Selection",
+              "key": "ctrl+r"
+            },
+            {
+              "title": "Reveal in Finder",
+              "key": "shift+cmd+r"
+            }
+          ]
+        },
+        {
+          "title": "Marking",
+          "shortcuts": [
+            {
+              "title": "Add Caption",
+              "key": "opt+c"
+            },
+            {
+              "title": "Add Marker",
+              "key": "m"
+            },
+            {
+              "title": "All Clips",
+              "key": "ctrl+c"
+            },
+            {
+              "title": "Add Marker and Modify",
+              "key": "opt+m"
+            },
+            {
+              "title": "Apply Keyword Tag 1",
+              "key": "ctrl+1"
+            },
+            {
+              "title": "Apply Keyword Tag 2",
+              "key": "ctrl+2"
+            },
+            {
+              "title": "Apply Keyword Tag 3",
+              "key": "ctrl+3"
+            },
+            {
+              "title": "Apply Keyword Tag 4",
+              "key": "ctrl+4"
+            },
+            {
+              "title": "Apply Keyword Tag 5",
+              "key": "ctrl+5"
+            },
+            {
+              "title": "Apply Keyword Tag 6",
+              "key": "ctrl+6"
+            },
+            {
+              "title": "Apply Keyword Tag 7",
+              "key": "ctrl+7"
+            },
+            {
+              "title": "Apply Keyword Tag 8",
+              "key": "ctrl+8"
+            },
+            {
+              "title": "Apply Keyword Tag 9",
+              "key": "ctrl+9"
+            },
+            {
+              "title": "Clear Selected Ranges",
+              "key": "opt+x"
+            },
+            {
+              "title": "Clear Range End",
+              "key": "opt+o"
+            },
+            {
+              "title": "Clear Range Start",
+              "key": "opt+i"
+            },
+            {
+              "title": "Delete Marker",
+              "key": "ctrl+m"
+            },
+            {
+              "title": "Delete Markers in Selection",
+              "key": "ctrl+shift+m"
+            },
+            {
+              "title": "Deselect All",
+              "key": "shift+cmd+a"
+            },
+            {
+              "title": "Edit Caption",
+              "key": "ctrl+shift+c"
+            },
+            {
+              "title": "Favorite",
+              "key": "f"
+            },
+            {
+              "title": "Favorites",
+              "key": "ctrl+f"
+            },
+            {
+              "title": "Hide Rejected",
+              "key": "ctrl+h"
+            },
+            {
+              "title": "New Keyword Collection",
+              "key": "shift+cmd+k"
+            },
+            {
+              "title": "New Smart Collection",
+              "key": "opt+cmd+n"
+            },
+            {
+              "title": "Range Selection Tool",
+              "key": "r"
+            },
+            {
+              "title": "Reject",
+              "key": "backspace"
+            },
+            {
+              "title": "Rejected",
+              "key": "ctrl+backspace"
+            },
+            {
+              "title": "Remove All Keywords From Selection",
+              "key": "ctrl+0"
+            },
+            {
+              "title": "Roles: Apply Dialogue Role",
+              "key": "ctrl+opt+d"
+            },
+            {
+              "title": "Roles: Apply Effects Role",
+              "key": "ctrl+opt+e"
+            },
+            {
+              "title": "Roles: Apply Music Role",
+              "key": "ctrl+opt+m"
+            },
+            {
+              "title": "Roles: Apply Titles Role",
+              "key": "ctrl+opt+t"
+            },
+            {
+              "title": "Roles: Apply Video Role",
+              "key": "ctrl+opt+v"
+            },
+            {
+              "title": "Select All",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Select Clip Range",
+              "key": "x"
+            },
+            {
+              "title": "Set Additional Range End",
+              "key": "shift+cmd+o"
+            },
+            {
+              "title": "Set Additional Range Start",
+              "key": "shift+cmd+i"
+            },
+            {
+              "title": "Set Range End",
+              "key": "o"
+            },
+            {
+              "title": "Set Range End",
+              "key": "ctrl+o"
+            },
+            {
+              "title": "Set Range Start",
+              "key": "i"
+            },
+            {
+              "title": "Set Range Start",
+              "key": "ctrl+i"
+            },
+            {
+              "title": "Closed Captions",
+              "key": "shift+cmd+c"
+            },
+            {
+              "title": "Subtitles",
+              "key": "shift+cmd+s"
+            },
+            {
+              "title": "Unrate",
+              "key": "u"
+            }
+          ]
+        },
+        {
+          "title": "Organization",
+          "shortcuts": [
+            {
+              "title": "Hide Browser Clips",
+              "key": "opt+h"
+            },
+            {
+              "title": "New Event",
+              "key": "opt+n"
+            },
+            {
+              "title": "New Folder",
+              "key": "shift+cmd+n"
+            },
+            {
+              "title": "Reveal Source in Browser",
+              "key": "shift+f"
+            },
+            {
+              "title": "Reveal Project in Browser",
+              "key": "shift+opt+cmd+f"
+            },
+            {
+              "title": "Show/Hide Hidden Clips",
+              "key": "shift+opt+h"
+            },
+            {
+              "title": "Synchronize Clips",
+              "key": "opt+cmd+g"
+            }
+          ]
+        },
+        {
+          "title": "Playback and navigation",
+          "shortcuts": [
+            {
+              "title": "Audio Skimming",
+              "key": "shift+s"
+            },
+            {
+              "title": "Audition: Preview",
+              "key": "ctrl+cmd+y"
+            },
+            {
+              "title": "Clip Skimming",
+              "key": "opt+cmd+s"
+            },
+            {
+              "title": "Cut/Switch Multicam Audio Only",
+              "key": "shift+opt+3"
+            },
+            {
+              "title": "Cut/Switch Multicam Audio and Video",
+              "key": "shift+opt+1"
+            },
+            {
+              "title": "Cut/Switch Multicam Video Only",
+              "key": "shift+opt+2"
+            },
+            {
+              "title": "Down",
+              "key": "down"
+            },
+            {
+              "title": "Down",
+              "key": "ctrl+down"
+            },
+            {
+              "title": "Duplicate Range: Go to Next Related Clip",
+              "key": "opt+cmd+right"
+            },
+            {
+              "title": "Duplicate Range: Go to Previous Related Clip",
+              "key": "opt+cmd+left"
+            },
+            {
+              "title": "Go Back 10 Frames",
+              "key": "shift+left"
+            },
+            {
+              "title": "Go Forward 10 Frames",
+              "key": "shift+right"
+            },
+            {
+              "title": "Go to Beginning",
+              "key": "home"
+            },
+            {
+              "title": "Go to End",
+              "key": "end"
+            },
+            {
+              "title": "Go to Next Bank",
+              "key": "shift+opt+'"
+            },
+            {
+              "title": "Go to Next Edit",
+              "key": "'"
+            },
+            {
+              "title": "Go to Next Field",
+              "key": "opt+right"
+            },
+            {
+              "title": "Go to Next Focus Point",
+              "key": "shift+opt+cmd+right"
+            },
+            {
+              "title": "Go to Next Frame",
+              "key": "right"
+            },
+            {
+              "title": "Go to Next Subframe",
+              "key": "opt+right"
+            },
+            {
+              "title": "Go to Previous Bank",
+              "key": "shift+opt+;"
+            },
+            {
+              "title": "Go to Previous Edit",
+              "key": ";"
+            },
+            {
+              "title": "Go to Previous Field",
+              "key": "opt+left"
+            },
+            {
+              "title": "Go to Previous Focus Point",
+              "key": "shift+opt+cmd+left"
+            },
+            {
+              "title": "Go to Previous Frame",
+              "key": "left"
+            },
+            {
+              "title": "Go to Previous Subframe",
+              "key": "opt+left"
+            },
+            {
+              "title": "Go to Range End",
+              "key": "shift+o"
+            },
+            {
+              "title": "Go to Range Start",
+              "key": "shift+i"
+            },
+            {
+              "title": "Look Clockwise",
+              "key": "ctrl+opt+cmd+]"
+            },
+            {
+              "title": "Look Counterclockwise",
+              "key": "ctrl+opt+cmd+["
+            },
+            {
+              "title": "Look Down",
+              "key": "ctrl+opt+cmd+down"
+            },
+            {
+              "title": "Look Left",
+              "key": "ctrl+opt+cmd+left"
+            },
+            {
+              "title": "Look Right",
+              "key": "ctrl+opt+cmd+right"
+            },
+            {
+              "title": "Look Up",
+              "key": "ctrl+opt+cmd+up"
+            },
+            {
+              "title": "Loop Playback",
+              "key": "cmd+l"
+            },
+            {
+              "title": "Mirror VR Headset",
+              "key": "ctrl+opt+cmd+9"
+            },
+            {
+              "title": "Monitor Audio",
+              "key": "shift+a"
+            },
+            {
+              "title": "Negative Timecode Entry",
+              "key": "-"
+            },
+            {
+              "title": "Next Clip",
+              "key": "ctrl+cmd+right"
+            },
+            {
+              "title": "Next Keyframe",
+              "key": "opt+'"
+            },
+            {
+              "title": "Next Marker",
+              "key": "ctrl+'"
+            },
+            {
+              "title": "Output to VR Headset",
+              "key": "ctrl+opt+cmd+7"
+            },
+            {
+              "title": "Paste Timecode",
+              "key": "shift+opt+cmd+v"
+            },
+            {
+              "title": "Play Around",
+              "key": "shift+/"
+            },
+            {
+              "title": "Play Forward",
+              "key": "l"
+            },
+            {
+              "title": "Play from Playhead",
+              "key": "opt+space"
+            },
+            {
+              "title": "Play Full Screen",
+              "key": "shift+cmd+f"
+            },
+            {
+              "title": "Play Rate .5",
+              "key": "opt+l"
+            },
+            {
+              "title": "Play Rate -.5",
+              "key": "opt+j"
+            },
+            {
+              "title": "Play Reverse",
+              "key": "j"
+            },
+            {
+              "title": "Play Reverse",
+              "key": "ctrl+j"
+            },
+            {
+              "title": "Play Reverse",
+              "key": "shift+space"
+            },
+            {
+              "title": "Play Selection",
+              "key": "/"
+            },
+            {
+              "title": "Play to End",
+              "key": "ctrl+shift+o"
+            },
+            {
+              "title": "Play/Pause",
+              "key": "space"
+            },
+            {
+              "title": "Play/Pause",
+              "key": "ctrl+space"
+            },
+            {
+              "title": "Positive Timecode Entry",
+              "key": "="
+            },
+            {
+              "title": "Previous Clip",
+              "key": "ctrl+cmd+left"
+            },
+            {
+              "title": "Previous Keyframe",
+              "key": "opt+;"
+            },
+            {
+              "title": "Previous Marker",
+              "key": "ctrl+;"
+            },
+            {
+              "title": "Set Monitoring Angle",
+              "key": "shift+v"
+            },
+            {
+              "title": "Skimming",
+              "key": "s"
+            },
+            {
+              "title": "Start/Stop Voiceover Recording",
+              "key": "shift+opt+a"
+            },
+            {
+              "title": "Stop",
+              "key": "k"
+            },
+            {
+              "title": "Stop",
+              "key": "ctrl+k"
+            },
+            {
+              "title": "Timeline History Back",
+              "key": "cmd+["
+            },
+            {
+              "title": "Timeline History Forward",
+              "key": "cmd+]"
+            },
+            {
+              "title": "Up",
+              "key": "up"
+            },
+            {
+              "title": "Up",
+              "key": "ctrl+up"
+            }
+          ]
+        },
+        {
+          "title": "Share and tools",
+          "shortcuts": [
+            {
+              "title": "Share to Default Destination",
+              "key": "cmd+e"
+            },
+            {
+              "title": "Select (Arrow) Tool",
+              "key": "a"
+            },
+            {
+              "title": "Blade Tool",
+              "key": "b"
+            },
+            {
+              "title": "Cinematic Tool",
+              "key": "ctrl+shift+f"
+            },
+            {
+              "title": "Crop Tool",
+              "key": "shift+c"
+            },
+            {
+              "title": "Distort Tool",
+              "key": "opt+d"
+            },
+            {
+              "title": "Hand Tool",
+              "key": "h"
+            },
+            {
+              "title": "Position Tool",
+              "key": "p"
+            },
+            {
+              "title": "Transform Tool",
+              "key": "shift+t"
+            },
+            {
+              "title": "Trim Tool",
+              "key": "t"
+            },
+            {
+              "title": "Zoom Tool",
+              "key": "z"
+            }
+          ]
+        },
+        {
+          "title": "View",
+          "shortcuts": [
+            {
+              "title": "Show/Hide Cinematic Editor",
+              "key": "ctrl+opt+f"
+            },
+            {
+              "title": "Show/Hide Content Hub",
+              "key": "opt+cmd+5"
+            },
+            {
+              "title": "Show/Hide MotionVFX Browser",
+              "key": "shift+opt+5"
+            },
+            {
+              "title": "Clip Appearance: Clip Labels Only",
+              "key": "ctrl+opt+6"
+            },
+            {
+              "title": "Clip Appearance: Decrease Waveform Size",
+              "key": "ctrl+opt+down"
+            },
+            {
+              "title": "Clip Appearance: Filmstrips Only",
+              "key": "ctrl+opt+5"
+            },
+            {
+              "title": "Clip Appearance: Increase Waveform Size",
+              "key": "ctrl+opt+up"
+            },
+            {
+              "title": "Clip Appearance: Large Filmstrips",
+              "key": "ctrl+opt+4"
+            },
+            {
+              "title": "Clip Appearance: Large Waveforms",
+              "key": "ctrl+opt+2"
+            },
+            {
+              "title": "Clip Appearance: Waveforms and Filmstrips",
+              "key": "ctrl+opt+3"
+            },
+            {
+              "title": "Clip Appearance: Waveforms Only",
+              "key": "ctrl+opt+1"
+            },
+            {
+              "title": "Decrease Clip Height",
+              "key": "shift+cmd+-"
+            },
+            {
+              "title": "Increase Clip Height",
+              "key": "shift+cmd+="
+            },
+            {
+              "title": "Expand/Collapse Subroles",
+              "key": "ctrl+opt+cmd+s"
+            },
+            {
+              "title": "Show Fewer Filmstrip Frames",
+              "key": "shift+cmd+,"
+            },
+            {
+              "title": "Generate Image",
+              "key": "shift+opt+g"
+            },
+            {
+              "title": "Show Image Playground",
+              "key": "shift+opt+p"
+            },
+            {
+              "title": "Show/Hide 2-Up When Trimming",
+              "key": "opt+u"
+            },
+            {
+              "title": "Show/Hide Audio Animation",
+              "key": "ctrl+a"
+            },
+            {
+              "title": "Show/Hide Audio Lanes",
+              "key": "shift+opt+cmd+s"
+            },
+            {
+              "title": "Show/Hide Skimmer Info",
+              "key": "ctrl+y"
+            },
+            {
+              "title": "Show/Hide Video Animation",
+              "key": "ctrl+v"
+            },
+            {
+              "title": "Show More Filmstrip Frames",
+              "key": "shift+cmd+."
+            },
+            {
+              "title": "Show One Frame per Filmstrip",
+              "key": "shift+opt+cmd+,"
+            },
+            {
+              "title": "Toggle Filmstrip/List View",
+              "key": "opt+cmd+2"
+            },
+            {
+              "title": "Vertical Zoom to Fit",
+              "key": "shift+opt+z"
+            },
+            {
+              "title": "View Clip Names",
+              "key": "shift+opt+n"
+            },
+            {
+              "title": "Zoom In",
+              "key": "cmd+plus"
+            },
+            {
+              "title": "Zoom Out",
+              "key": "cmd+-"
+            },
+            {
+              "title": "Zoom to Fit",
+              "key": "shift+z"
+            },
+            {
+              "title": "Zoom to Samples",
+              "key": "ctrl+z"
+            }
+          ]
+        },
+        {
+          "title": "Windows",
+          "shortcuts": [
+            {
+              "title": "Anaglyph",
+              "key": "ctrl+opt+cmd+3"
+            },
+            {
+              "title": "Anaglyph Monochrome",
+              "key": "ctrl+opt+cmd+4"
+            },
+            {
+              "title": "Anaglyph Outline",
+              "key": "ctrl+opt+cmd+5"
+            },
+            {
+              "title": "Background Tasks",
+              "key": "cmd+9"
+            },
+            {
+              "title": "Both Eyes",
+              "key": "ctrl+opt+cmd+`"
+            },
+            {
+              "title": "Decrease Field of View",
+              "key": "ctrl+opt+cmd+="
+            },
+            {
+              "title": "Difference",
+              "key": "ctrl+opt+cmd+7"
+            },
+            {
+              "title": "Go to Audio Enhancements",
+              "key": "cmd+8"
+            },
+            {
+              "title": "Go to Browser",
+              "key": "cmd+1"
+            },
+            {
+              "title": "Go to Color Inspector",
+              "key": "cmd+6"
+            },
+            {
+              "title": "Go to Inspector",
+              "key": "opt+cmd+4"
+            },
+            {
+              "title": "Go to Timeline",
+              "key": "cmd+2"
+            },
+            {
+              "title": "Go to Viewer",
+              "key": "cmd+3"
+            },
+            {
+              "title": "Increase Field of View",
+              "key": "ctrl+opt+cmd+-"
+            },
+            {
+              "title": "Left Eye Only",
+              "key": "ctrl+opt+cmd+1"
+            },
+            {
+              "title": "Next Tab",
+              "key": "ctrl+tab"
+            },
+            {
+              "title": "Previous Tab",
+              "key": "ctrl+shift+tab"
+            },
+            {
+              "title": "Record Voiceover",
+              "key": "opt+cmd+8"
+            },
+            {
+              "title": "Reset Angle",
+              "key": "ctrl+opt+cmd+0"
+            },
+            {
+              "title": "Reset Field of View",
+              "key": "ctrl+opt+cmd+backspace"
+            },
+            {
+              "title": "Right Eye Only",
+              "key": "ctrl+opt+cmd+2"
+            },
+            {
+              "title": "Show Horizon",
+              "key": "shift+cmd+h"
+            },
+            {
+              "title": "Show Vectorscope",
+              "key": "ctrl+cmd+v"
+            },
+            {
+              "title": "Show Video Waveform",
+              "key": "ctrl+cmd+w"
+            },
+            {
+              "title": "Show/Hide Angles",
+              "key": "shift+cmd+7"
+            },
+            {
+              "title": "Show/Hide Audio Meters",
+              "key": "shift+cmd+8"
+            },
+            {
+              "title": "Show/Hide Browser",
+              "key": "ctrl+cmd+1"
+            },
+            {
+              "title": "Show/Hide Comparison Viewer",
+              "key": "ctrl+cmd+6"
+            },
+            {
+              "title": "Show/Hide Effects Browser",
+              "key": "cmd+5"
+            },
+            {
+              "title": "Show/Hide Transitions Browser",
+              "key": "ctrl+cmd+5"
+            },
+            {
+              "title": "Show/Hide Event Viewer",
+              "key": "ctrl+cmd+3"
+            },
+            {
+              "title": "Show/Hide Inspector",
+              "key": "cmd+4"
+            },
+            {
+              "title": "Show/Hide Keyword Editor",
+              "key": "cmd+k"
+            },
+            {
+              "title": "Show/Hide Libraries",
+              "key": "cmd+1"
+            },
+            {
+              "title": "Show/Hide Photos, Videos, and Audio",
+              "key": "shift+cmd+1"
+            },
+            {
+              "title": "Show/Hide Sidebar",
+              "key": "cmd+`"
+            },
+            {
+              "title": "Show/Hide 360° Viewer",
+              "key": "opt+cmd+7"
+            },
+            {
+              "title": "Show/Hide Timeline",
+              "key": "ctrl+cmd+2"
+            },
+            {
+              "title": "Show/Hide Timeline Index",
+              "key": "shift+cmd+2"
+            },
+            {
+              "title": "Show/Hide Titles and Generators",
+              "key": "opt+cmd+1"
+            },
+            {
+              "title": "Show/Hide Video Scopes",
+              "key": "cmd+7"
+            },
+            {
+              "title": "Superimpose",
+              "key": "ctrl+opt+cmd+6"
+            },
+            {
+              "title": "Toggle Inspector Height",
+              "key": "ctrl+cmd+4"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

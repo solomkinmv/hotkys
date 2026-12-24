@@ -62,6 +62,34 @@
             {
               "title": "Log out",
               "key": "shift+opt+q"
+            },
+            {
+              "title": "Search workspace",
+              "key": "/"
+            },
+            {
+              "title": "Find in current view",
+              "key": "cmd+f"
+            },
+            {
+              "title": "Open recent issues",
+              "key": "o i"
+            },
+            {
+              "title": "Select all issues",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Extend selection up",
+              "key": "shift+up"
+            },
+            {
+              "title": "Extend selection down",
+              "key": "shift+down"
+            },
+            {
+              "title": "Open display options",
+              "key": "shift+v"
             }
           ]
         },
@@ -83,6 +111,26 @@
             {
               "title": "Toggle list / board view",
               "key": "cmd+b"
+            },
+            {
+              "title": "Go to Inbox",
+              "key": "g i"
+            },
+            {
+              "title": "Go to My issues",
+              "key": "g m"
+            },
+            {
+              "title": "Go to active issues",
+              "key": "g a"
+            },
+            {
+              "title": "Go to backlog",
+              "key": "g b"
+            },
+            {
+              "title": "Go to archived issues",
+              "key": "g x"
             }
           ]
         },
@@ -187,7 +235,7 @@
             },
             {
               "title": "Copy issue URL",
-              "key": "shift+cmd"
+              "key": "shift+cmd+,"
             },
             {
               "title": "Create sub-issue",
@@ -208,6 +256,22 @@
             {
               "title": "Add to active cycle",
               "key": "shift+cmd+c"
+            },
+            {
+              "title": "Move issue up",
+              "key": "opt+up"
+            },
+            {
+              "title": "Move issue down",
+              "key": "opt+down"
+            },
+            {
+              "title": "Move issue to top",
+              "key": "shift+opt+up"
+            },
+            {
+              "title": "Move issue to bottom",
+              "key": "shift+opt+down"
             }
           ]
         },
@@ -228,7 +292,7 @@
             },
             {
               "title": "Strikethrough",
-              "key": "cmd+d"
+              "key": "shift+cmd+x"
             },
             {
               "title": "Blockquote",
@@ -260,11 +324,11 @@
             },
             {
               "title": "Attach image / file",
-              "key": "shift+cmd+a"
+              "key": "shift+cmd+u"
             },
             {
               "title": "Inline code",
-              "key": "shift+cmd+c"
+              "key": "cmd+e"
             },
             {
               "title": "Turn text into link",
@@ -277,6 +341,18 @@
             {
               "title": "Redo",
               "key": "shift+cmd+z"
+            },
+            {
+              "title": "Check or uncheck checklist item",
+              "key": "cmd+enter"
+            },
+            {
+              "title": "Code block",
+              "key": "shift+cmd+\\"
+            },
+            {
+              "title": "Insert line break",
+              "key": "shift+enter"
             }
           ]
         },
@@ -290,6 +366,56 @@
             {
               "title": "Blockquote",
               "key": "shift+."
+            }
+          ]
+        },
+        {
+          "title": "Inbox",
+          "shortcuts": [
+            {
+              "title": "Mark notification as read or unread",
+              "key": "u"
+            },
+            {
+              "title": "Mark all notifications as read",
+              "key": "opt+u"
+            },
+            {
+              "title": "Delete notification",
+              "key": "backspace"
+            },
+            {
+              "title": "Delete all read notifications",
+              "key": "shift+backspace"
+            },
+            {
+              "title": "Snooze notification",
+              "key": "h"
+            }
+          ]
+        },
+        {
+          "title": "Triage",
+          "shortcuts": [
+            {
+              "title": "Accept issue",
+              "key": "1"
+            },
+            {
+              "title": "Decline issue",
+              "key": "2"
+            },
+            {
+              "title": "Mark as duplicate",
+              "key": "3"
+            },
+            {
+              "title": "Mark as duplicate",
+              "key": "m m"
+            },
+            {
+              "title": "Snooze issue",
+              "key": "h"
             }
           ]
         }
@@ -351,6 +477,34 @@
             {
               "title": "Log out",
               "key": "shift+opt+q"
+            },
+            {
+              "title": "Search workspace",
+              "key": "/"
+            },
+            {
+              "title": "Find in current view",
+              "key": "ctrl+f"
+            },
+            {
+              "title": "Open recent issues",
+              "key": "o i"
+            },
+            {
+              "title": "Select all issues",
+              "key": "ctrl+a"
+            },
+            {
+              "title": "Extend selection up",
+              "key": "shift+up"
+            },
+            {
+              "title": "Extend selection down",
+              "key": "shift+down"
+            },
+            {
+              "title": "Open display options",
+              "key": "shift+v"
             }
           ]
         },
@@ -372,6 +526,26 @@
             {
               "title": "Toggle list / board view",
               "key": "ctrl+b"
+            },
+            {
+              "title": "Go to Inbox",
+              "key": "g i"
+            },
+            {
+              "title": "Go to My issues",
+              "key": "g m"
+            },
+            {
+              "title": "Go to active issues",
+              "key": "g a"
+            },
+            {
+              "title": "Go to backlog",
+              "key": "g b"
+            },
+            {
+              "title": "Go to archived issues",
+              "key": "g x"
             }
           ]
         },
@@ -497,6 +671,22 @@
             {
               "title": "Add to active cycle",
               "key": "ctrl+shift+c"
+            },
+            {
+              "title": "Move issue up",
+              "key": "alt+up"
+            },
+            {
+              "title": "Move issue down",
+              "key": "alt+down"
+            },
+            {
+              "title": "Move issue to top",
+              "key": "shift+alt+up"
+            },
+            {
+              "title": "Move issue to bottom",
+              "key": "shift+alt+down"
             }
           ]
         },
@@ -517,7 +707,7 @@
             },
             {
               "title": "Strikethrough",
-              "key": "ctrl+d"
+              "key": "ctrl+shift+x"
             },
             {
               "title": "Blockquote",
@@ -549,11 +739,11 @@
             },
             {
               "title": "Attach image / file",
-              "key": "ctrl+shift+a"
+              "key": "ctrl+shift+u"
             },
             {
               "title": "Inline code",
-              "key": "ctrl+shift+c"
+              "key": "ctrl+e"
             },
             {
               "title": "Turn text into link",
@@ -566,6 +756,18 @@
             {
               "title": "Redo",
               "key": "ctrl+shift+z"
+            },
+            {
+              "title": "Check or uncheck checklist item",
+              "key": "ctrl+enter"
+            },
+            {
+              "title": "Code block",
+              "key": "ctrl+shift+\\"
+            },
+            {
+              "title": "Insert line break",
+              "key": "shift+enter"
             }
           ]
         },
@@ -579,6 +781,56 @@
             {
               "title": "Blockquote",
               "key": "shift+."
+            }
+          ]
+        },
+        {
+          "title": "Inbox",
+          "shortcuts": [
+            {
+              "title": "Mark notification as read or unread",
+              "key": "u"
+            },
+            {
+              "title": "Mark all notifications as read",
+              "key": "alt+u"
+            },
+            {
+              "title": "Delete notification",
+              "key": "backspace"
+            },
+            {
+              "title": "Delete all read notifications",
+              "key": "shift+backspace"
+            },
+            {
+              "title": "Snooze notification",
+              "key": "h"
+            }
+          ]
+        },
+        {
+          "title": "Triage",
+          "shortcuts": [
+            {
+              "title": "Accept issue",
+              "key": "1"
+            },
+            {
+              "title": "Decline issue",
+              "key": "2"
+            },
+            {
+              "title": "Mark as duplicate",
+              "key": "3"
+            },
+            {
+              "title": "Mark as duplicate",
+              "key": "m m"
+            },
+            {
+              "title": "Snooze issue",
+              "key": "h"
             }
           ]
         }

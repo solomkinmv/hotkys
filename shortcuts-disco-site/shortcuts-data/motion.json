@@ -1,0 +1,954 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.apple.motionapp",
+  "name": "Apple Motion",
+  "slug": "motion",
+  "source": "https://support.apple.com/guide/motion/intro-to-keyboard-shortcuts-motnbd1da7fd/mac",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "General",
+          "shortcuts": [
+            {
+              "title": "New project",
+              "key": "cmd+n"
+            },
+            {
+              "title": "New project from Project Browser",
+              "key": "opt+cmd+n"
+            },
+            {
+              "title": "Open project",
+              "key": "cmd+o"
+            },
+            {
+              "title": "Close project or window",
+              "key": "cmd+w"
+            },
+            {
+              "title": "Close all open projects",
+              "key": "opt+cmd+w"
+            },
+            {
+              "title": "Save project",
+              "key": "cmd+s"
+            },
+            {
+              "title": "Save project as",
+              "key": "shift+cmd+s"
+            },
+            {
+              "title": "Import file",
+              "key": "cmd+i"
+            },
+            {
+              "title": "Import files as project",
+              "key": "shift+cmd+i"
+            },
+            {
+              "title": "Import from Image Playground",
+              "key": "shift+opt+p"
+            },
+            {
+              "title": "Generate image from text description",
+              "key": "shift+opt+g"
+            },
+            {
+              "title": "Export movie",
+              "key": "cmd+e"
+            },
+            {
+              "title": "Export selection as movie",
+              "key": "opt+cmd+e"
+            },
+            {
+              "title": "Page setup",
+              "key": "shift+cmd+p"
+            },
+            {
+              "title": "Print canvas view",
+              "key": "cmd+p"
+            },
+            {
+              "title": "Motion Settings",
+              "key": "cmd+,"
+            },
+            {
+              "title": "Hide Motion",
+              "key": "cmd+h"
+            },
+            {
+              "title": "Hide other applications",
+              "key": "opt+cmd+h"
+            },
+            {
+              "title": "Quit Motion",
+              "key": "cmd+q"
+            }
+          ]
+        },
+        {
+          "title": "Edit",
+          "shortcuts": [
+            {
+              "title": "Undo",
+              "key": "cmd+z"
+            },
+            {
+              "title": "Redo",
+              "key": "shift+cmd+z"
+            },
+            {
+              "title": "Cut",
+              "key": "cmd+x"
+            },
+            {
+              "title": "Copy",
+              "key": "cmd+c"
+            },
+            {
+              "title": "Paste",
+              "key": "cmd+v"
+            },
+            {
+              "title": "Paste special",
+              "key": "opt+cmd+v"
+            },
+            {
+              "title": "Duplicate",
+              "key": "cmd+d"
+            },
+            {
+              "title": "Delete",
+              "key": "backspace"
+            },
+            {
+              "title": "Ripple delete",
+              "key": "shift+backspace"
+            },
+            {
+              "title": "Select all",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Deselect all",
+              "key": "shift+cmd+a"
+            },
+            {
+              "title": "Transform control points",
+              "key": "shift+opt+cmd+t"
+            },
+            {
+              "title": "Project Properties Inspector",
+              "key": "cmd+j"
+            },
+            {
+              "title": "Show spelling and grammar",
+              "key": "shift+cmd+;"
+            },
+            {
+              "title": "Find and replace",
+              "key": "cmd+f"
+            },
+            {
+              "title": "Emoji and symbols",
+              "key": "ctrl+cmd+space"
+            },
+            {
+              "title": "Font dialog",
+              "key": "cmd+t"
+            },
+            {
+              "title": "MacOS Colors window",
+              "key": "shift+cmd+c"
+            }
+          ]
+        },
+        {
+          "title": "Tools",
+          "shortcuts": [
+            {
+              "title": "Activate current transform tool",
+              "key": "s"
+            },
+            {
+              "title": "Select/Transform tool",
+              "key": "shift+s"
+            },
+            {
+              "title": "Cycle through transform modes",
+              "key": "tab"
+            },
+            {
+              "title": "3D transform tool",
+              "key": "q"
+            },
+            {
+              "title": "Toggle position-only 3D transform",
+              "key": ","
+            },
+            {
+              "title": "Toggle rotate-only 3D transform",
+              "key": "."
+            },
+            {
+              "title": "Toggle scale-only 3D transform",
+              "key": "/"
+            },
+            {
+              "title": "Pan tool",
+              "key": "h"
+            },
+            {
+              "title": "Zoom tool",
+              "key": "z"
+            },
+            {
+              "title": "Rectangle Shape tool",
+              "key": "r"
+            },
+            {
+              "title": "Circle Shape tool",
+              "key": "c"
+            },
+            {
+              "title": "B-Spline Mask tool",
+              "key": "opt+b"
+            },
+            {
+              "title": "Close mask shape",
+              "key": "c"
+            },
+            {
+              "title": "Exit mask-drawing mode",
+              "key": "enter"
+            },
+            {
+              "title": "Cancel mask or spline drawing",
+              "key": "esc"
+            }
+          ]
+        },
+        {
+          "title": "Drawing and dragging",
+          "shortcuts": [
+            {
+              "title": "Draw shape proportionally",
+              "comment": "Shift+Drag in the canvas"
+            },
+            {
+              "title": "Draw shape from its center",
+              "comment": "Option+Drag in the canvas"
+            },
+            {
+              "title": "Constrain object movement to an axis",
+              "comment": "Shift+Drag the object"
+            },
+            {
+              "title": "Override snapping while moving",
+              "comment": "Command+Drag the object"
+            },
+            {
+              "title": "Duplicate selected object",
+              "comment": "Option+Drag the object"
+            },
+            {
+              "title": "Snap rotation to 45-degree increments",
+              "comment": "Shift+Drag a rotation handle"
+            },
+            {
+              "title": "Crop object proportionally",
+              "comment": "Shift+Drag the object handle"
+            },
+            {
+              "title": "Crop object from its center",
+              "comment": "Option+Drag the object handle"
+            },
+            {
+              "title": "Pan cropped object in bounding box",
+              "comment": "Command+Drag over the object"
+            },
+            {
+              "title": "Add point to path",
+              "comment": "Double-click"
+            },
+            {
+              "title": "Add point to path",
+              "comment": "Option-click the path"
+            },
+            {
+              "title": "Convert point to linear",
+              "comment": "Command-click the point"
+            },
+            {
+              "title": "Convert linear point to Bezier",
+              "comment": "Command+Drag the point"
+            },
+            {
+              "title": "Break or relink tangent handle",
+              "comment": "Option+Drag the tangent handle"
+            },
+            {
+              "title": "Zoom to region",
+              "comment": "Command+Drag in the canvas with the Zoom tool"
+            },
+            {
+              "title": "Zoom out with Zoom tool",
+              "comment": "Option-click in the canvas"
+            }
+          ]
+        },
+        {
+          "title": "Playback and navigation",
+          "shortcuts": [
+            {
+              "title": "Play or pause",
+              "key": "space"
+            },
+            {
+              "title": "Toggle animation recording",
+              "key": "a"
+            },
+            {
+              "title": "Recording Options",
+              "key": "opt+a"
+            },
+            {
+              "title": "Toggle loop playback",
+              "key": "shift+l"
+            },
+            {
+              "title": "Play selection",
+              "key": "\\"
+            },
+            {
+              "title": "Go to project start",
+              "key": "home"
+            },
+            {
+              "title": "Go to project end",
+              "key": "end"
+            },
+            {
+              "title": "Go to play range start",
+              "key": "shift+home"
+            },
+            {
+              "title": "Go to play range end",
+              "key": "shift+end"
+            },
+            {
+              "title": "Previous frame",
+              "key": "left"
+            },
+            {
+              "title": "Next frame",
+              "key": "right"
+            },
+            {
+              "title": "Back ten frames",
+              "key": "shift+left"
+            },
+            {
+              "title": "Forward ten frames",
+              "key": "shift+right"
+            },
+            {
+              "title": "Previous keyframe",
+              "key": "opt+k"
+            },
+            {
+              "title": "Next keyframe",
+              "key": "shift+k"
+            },
+            {
+              "title": "Previous marker",
+              "key": "opt+cmd+left"
+            },
+            {
+              "title": "Next marker",
+              "key": "opt+cmd+right"
+            },
+            {
+              "title": "Go to selection In point",
+              "key": "shift+i"
+            },
+            {
+              "title": "Go to selection Out point",
+              "key": "shift+o"
+            },
+            {
+              "title": "RAM preview of play range",
+              "key": "cmd+r"
+            },
+            {
+              "title": "RAM preview of selection",
+              "key": "opt+cmd+r"
+            },
+            {
+              "title": "RAM preview of project",
+              "key": "shift+opt+cmd+r"
+            }
+          ]
+        },
+        {
+          "title": "Mark",
+          "shortcuts": [
+            {
+              "title": "Mark In point",
+              "key": "i"
+            },
+            {
+              "title": "Mark Out point",
+              "key": "o"
+            },
+            {
+              "title": "Move selected object to In point",
+              "key": "shift+["
+            },
+            {
+              "title": "Move selected object to Out point",
+              "key": "shift+]"
+            },
+            {
+              "title": "Add marker",
+              "key": "m"
+            },
+            {
+              "title": "Add marker",
+              "key": "`"
+            },
+            {
+              "title": "Edit marker",
+              "key": "opt+cmd+m"
+            },
+            {
+              "title": "Mark play range In point",
+              "key": "opt+cmd+i"
+            },
+            {
+              "title": "Mark play range Out point",
+              "key": "opt+cmd+o"
+            },
+            {
+              "title": "Reset play range",
+              "key": "opt+x"
+            }
+          ]
+        },
+        {
+          "title": "Timeline",
+          "shortcuts": [
+            {
+              "title": "Nudge one frame forward",
+              "key": "cmd+right"
+            },
+            {
+              "title": "Nudge one frame backward",
+              "key": "cmd+left"
+            },
+            {
+              "title": "Nudge ten frames forward",
+              "key": "shift+cmd+right"
+            },
+            {
+              "title": "Nudge ten frames backward",
+              "key": "shift+cmd+left"
+            },
+            {
+              "title": "Zoom Timeline in",
+              "key": "opt+cmd+="
+            },
+            {
+              "title": "Zoom Timeline out",
+              "key": "opt+cmd+-"
+            },
+            {
+              "title": "Zoom Timeline to project duration",
+              "key": "opt+cmd+0"
+            },
+            {
+              "title": "Fit Timeline in window",
+              "key": "shift+z"
+            }
+          ]
+        },
+        {
+          "title": "Objects and layers",
+          "shortcuts": [
+            {
+              "title": "Add empty group",
+              "key": "shift+cmd+n"
+            },
+            {
+              "title": "Add camera",
+              "key": "opt+cmd+c"
+            },
+            {
+              "title": "Add light",
+              "key": "shift+cmd+l"
+            },
+            {
+              "title": "Add drop zone",
+              "key": "shift+cmd+d"
+            },
+            {
+              "title": "Add rig",
+              "key": "ctrl+cmd+r"
+            },
+            {
+              "title": "Add 360° environment",
+              "key": "shift+cmd+e"
+            },
+            {
+              "title": "Move to top of Layers list",
+              "key": "shift+cmd+]"
+            },
+            {
+              "title": "Move to bottom of Layers list",
+              "key": "shift+cmd+["
+            },
+            {
+              "title": "Move up in Layers list",
+              "key": "cmd+]"
+            },
+            {
+              "title": "Move down in Layers list",
+              "key": "cmd+["
+            },
+            {
+              "title": "Group selected objects",
+              "key": "shift+cmd+g"
+            },
+            {
+              "title": "Ungroup",
+              "key": "opt+cmd+g"
+            },
+            {
+              "title": "Activate or deactivate object",
+              "key": "ctrl+t"
+            },
+            {
+              "title": "Solo object or audio track",
+              "key": "ctrl+s"
+            },
+            {
+              "title": "Unsolo video only",
+              "key": "ctrl+shift+s"
+            },
+            {
+              "title": "Isolate group or layer",
+              "key": "ctrl+i"
+            },
+            {
+              "title": "Lock or unlock object",
+              "key": "ctrl+l"
+            },
+            {
+              "title": "Switch group between 2D and 3D",
+              "key": "ctrl+d"
+            },
+            {
+              "title": "Add image mask",
+              "key": "shift+cmd+m"
+            },
+            {
+              "title": "Add Magnetic Mask",
+              "key": "shift+opt+cmd+m"
+            },
+            {
+              "title": "Add keyframe to last modified parameter",
+              "key": "ctrl+k"
+            },
+            {
+              "title": "Convert behaviors to keyframes",
+              "key": "cmd+k"
+            },
+            {
+              "title": "Convert to editable control points",
+              "key": "opt+cmd+b"
+            },
+            {
+              "title": "Make particle emitter",
+              "key": "e"
+            },
+            {
+              "title": "Replicate object",
+              "key": "l"
+            },
+            {
+              "title": "Clone layer",
+              "key": "k"
+            },
+            {
+              "title": "Reveal source media",
+              "key": "shift+f"
+            },
+            {
+              "title": "Select object above",
+              "key": "up"
+            },
+            {
+              "title": "Select object below",
+              "key": "down"
+            },
+            {
+              "title": "Expand group in Layers list",
+              "key": "opt+left"
+            },
+            {
+              "title": "Collapse group in Layers list",
+              "key": "opt+right"
+            },
+            {
+              "title": "Nudge selected objects one pixel",
+              "comment": "Command+Arrow keys"
+            },
+            {
+              "title": "Nudge selected objects 10 pixels",
+              "comment": "Shift+Command+Arrow keys"
+            }
+          ]
+        },
+        {
+          "title": "View",
+          "shortcuts": [
+            {
+              "title": "Zoom in",
+              "key": "cmd+="
+            },
+            {
+              "title": "Zoom out",
+              "key": "cmd+-"
+            },
+            {
+              "title": "Zoom to 100%",
+              "key": "opt+z"
+            },
+            {
+              "title": "Zoom to fit",
+              "key": "shift+z"
+            },
+            {
+              "title": "Show full view area",
+              "key": "shift+v"
+            },
+            {
+              "title": "Expose active layers",
+              "key": "x"
+            },
+            {
+              "title": "Expose all layers",
+              "key": "shift+x"
+            },
+            {
+              "title": "Fit selected objects into view",
+              "key": "f"
+            },
+            {
+              "title": "Frame selected object",
+              "key": "shift+cmd+f"
+            },
+            {
+              "title": "Focus on selected object",
+              "key": "ctrl+f"
+            },
+            {
+              "title": "Canvas at full resolution",
+              "key": "shift+q"
+            },
+            {
+              "title": "Show overlays",
+              "key": "cmd+/"
+            },
+            {
+              "title": "Show rulers",
+              "key": "shift+cmd+r"
+            },
+            {
+              "title": "Show or hide grid",
+              "key": "cmd+'"
+            },
+            {
+              "title": "Show or hide guides",
+              "key": "cmd+;"
+            },
+            {
+              "title": "Show or hide dynamic guides",
+              "key": "shift+cmd+;"
+            },
+            {
+              "title": "Lock guides",
+              "key": "opt+cmd+;"
+            },
+            {
+              "title": "Toggle snapping to guides",
+              "key": "n"
+            },
+            {
+              "title": "Show or hide safe zones",
+              "key": "'"
+            },
+            {
+              "title": "Show or hide film zones",
+              "key": "shift+'"
+            },
+            {
+              "title": "Show 3D overlays",
+              "key": "opt+cmd+/"
+            },
+            {
+              "title": "Show 3D grid",
+              "key": "shift+cmd+'"
+            }
+          ]
+        },
+        {
+          "title": "3D cameras",
+          "shortcuts": [
+            {
+              "title": "Active camera",
+              "key": "ctrl+a"
+            },
+            {
+              "title": "Perspective camera",
+              "key": "ctrl+p"
+            },
+            {
+              "title": "360° Look Around",
+              "key": "ctrl+v"
+            },
+            {
+              "title": "360° Overview",
+              "key": "ctrl+o"
+            },
+            {
+              "title": "Mirror VR Headset",
+              "key": "ctrl+h"
+            },
+            {
+              "title": "Next camera",
+              "key": "ctrl+c"
+            },
+            {
+              "title": "Select current active camera",
+              "key": "ctrl+opt+c"
+            },
+            {
+              "title": "Reset 3D camera view",
+              "key": "ctrl+r"
+            }
+          ]
+        },
+        {
+          "title": "Channels and rendering",
+          "shortcuts": [
+            {
+              "title": "All color channels",
+              "key": "shift+c"
+            },
+            {
+              "title": "Transparent channel",
+              "key": "shift+t"
+            },
+            {
+              "title": "Alpha channel overlay",
+              "key": "shift+opt+t"
+            },
+            {
+              "title": "RGB channels only",
+              "key": "shift+opt+c"
+            },
+            {
+              "title": "Red channel",
+              "key": "shift+r"
+            },
+            {
+              "title": "Green channel",
+              "key": "shift+g"
+            },
+            {
+              "title": "Blue channel",
+              "key": "shift+b"
+            },
+            {
+              "title": "Alpha channel",
+              "key": "shift+a"
+            },
+            {
+              "title": "Inverted alpha channel",
+              "key": "shift+opt+a"
+            },
+            {
+              "title": "Switch between current and alpha channel",
+              "key": "v"
+            },
+            {
+              "title": "Out of gamut exposure overlay",
+              "key": "shift+opt+o"
+            },
+            {
+              "title": "Toggle lighting",
+              "key": "opt+l"
+            },
+            {
+              "title": "Toggle shadows",
+              "key": "ctrl+opt+s"
+            },
+            {
+              "title": "Toggle reflections",
+              "key": "ctrl+opt+r"
+            },
+            {
+              "title": "Toggle depth of field",
+              "key": "ctrl+opt+d"
+            },
+            {
+              "title": "Toggle motion blur",
+              "key": "opt+m"
+            },
+            {
+              "title": "Toggle field rendering",
+              "key": "opt+f"
+            },
+            {
+              "title": "Toggle frame blending",
+              "key": "ctrl+opt+b"
+            }
+          ]
+        },
+        {
+          "title": "Windows and panes",
+          "shortcuts": [
+            {
+              "title": "Minimize window",
+              "key": "cmd+m"
+            },
+            {
+              "title": "Full screen",
+              "key": "ctrl+cmd+f"
+            },
+            {
+              "title": "Show or hide toolbar",
+              "key": "opt+cmd+t"
+            },
+            {
+              "title": "Classic layout",
+              "key": "ctrl+u"
+            },
+            {
+              "title": "Cinema layout",
+              "key": "ctrl+opt+u"
+            },
+            {
+              "title": "Properties Inspector",
+              "key": "f1"
+            },
+            {
+              "title": "Behaviors Inspector",
+              "key": "f2"
+            },
+            {
+              "title": "Filters Inspector",
+              "key": "f3"
+            },
+            {
+              "title": "Object Inspector",
+              "key": "f4"
+            },
+            {
+              "title": "Project pane",
+              "key": "f5"
+            },
+            {
+              "title": "Timing pane",
+              "key": "f6"
+            },
+            {
+              "title": "HUD",
+              "key": "f7"
+            },
+            {
+              "title": "Next HUD",
+              "key": "d"
+            },
+            {
+              "title": "Previous HUD",
+              "key": "shift+d"
+            },
+            {
+              "title": "Player mode",
+              "key": "f8"
+            },
+            {
+              "title": "Background Task list",
+              "key": "f9"
+            },
+            {
+              "title": "Output to VR headset",
+              "key": "f10"
+            },
+            {
+              "title": "Library",
+              "key": "cmd+2"
+            },
+            {
+              "title": "Inspector",
+              "key": "cmd+3"
+            },
+            {
+              "title": "Layers list or Project pane",
+              "key": "cmd+4"
+            },
+            {
+              "title": "Media list",
+              "key": "cmd+5"
+            },
+            {
+              "title": "Audio list",
+              "key": "cmd+6"
+            },
+            {
+              "title": "Video Timeline",
+              "key": "cmd+7"
+            },
+            {
+              "title": "Keyframe Editor",
+              "key": "cmd+8"
+            },
+            {
+              "title": "Audio Timeline",
+              "key": "cmd+9"
+            }
+          ]
+        },
+        {
+          "title": "Inspector",
+          "shortcuts": [
+            {
+              "title": "Increase slider value by one",
+              "key": "up"
+            },
+            {
+              "title": "Decrease slider value by one",
+              "key": "down"
+            },
+            {
+              "title": "Increase slider value by ten",
+              "key": "shift+up"
+            },
+            {
+              "title": "Decrease slider value by ten",
+              "key": "shift+down"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -127,6 +127,14 @@
             {
               "title": "Open Calendar preferences",
               "key": "cmd"
+            },
+            {
+              "title": "Move selected event earlier",
+              "key": "ctrl+opt+up"
+            },
+            {
+              "title": "Move selected event later",
+              "key": "ctrl+opt+down"
             }
           ]
         }

@@ -66,10 +66,10 @@
     }
   ],
   "dependencies": {
-    "@raycast/api": "^2.16.2",
+    "@raycast/api": "^2.18.1",
     "@raycast/utils": "^2.3.3",
-    "@supabase/supabase-js": "^2.120.0",
-    "ws": "^8.23.2"
+    "@supabase/supabase-js": "^2.121.0",
+    "ws": "^8.23.4"
   },
   "devDependencies": {
     "@raycast/eslint-config": "^2.2.0",
@@ -77,12 +77,12 @@
     "@types/node": "26.6.5",
     "@types/react": "19.3.0",
     "@types/ws": "^8.18.2",
-    "eslint": "^9.39.5",
+    "eslint": "^10.17.0",
     "jest": "^30.5.2",
-    "prettier": "^3.10.2",
+    "prettier": "^3.10.3",
     "ts-jest": "^29.4.15",
     "ts-node": "^10.9.2",
-    "typescript": "^5.9.3"
+    "typescript": "^6.0.3"
   },
   "scripts": {
     "build": "node scripts/check-release-config.mjs && ray build -e dist",

@@ -1,0 +1,148 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.apple.ScriptEditor2",
+  "name": "Script Editor",
+  "slug": "script-editor",
+  "source": "https://support.apple.com/guide/script-editor/keyboard-shortcuts-scrptedshtcut/mac",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "Scripts",
+          "shortcuts": [
+            {
+              "title": "Run script",
+              "key": "cmd+r"
+            },
+            {
+              "title": "Stop script",
+              "key": "cmd+."
+            },
+            {
+              "title": "Record",
+              "key": "shift+cmd+r"
+            },
+            {
+              "title": "Compile script",
+              "key": "cmd+k"
+            },
+            {
+              "title": "Complete code",
+              "key": "opt+esc"
+            },
+            {
+              "title": "New script",
+              "key": "cmd+n"
+            },
+            {
+              "title": "Open file",
+              "key": "cmd+o"
+            },
+            {
+              "title": "Open dictionary",
+              "key": "shift+cmd+o"
+            }
+          ]
+        },
+        {
+          "title": "View",
+          "shortcuts": [
+            {
+              "title": "Show or hide description",
+              "key": "cmd+1"
+            },
+            {
+              "title": "Show or hide log",
+              "key": "cmd+2"
+            },
+            {
+              "title": "Show or hide result",
+              "key": "cmd+3"
+            },
+            {
+              "title": "Open Library window",
+              "key": "shift+cmd+l"
+            },
+            {
+              "title": "Open Result History",
+              "key": "opt+cmd+r"
+            },
+            {
+              "title": "Open Log History",
+              "key": "opt+cmd+l"
+            },
+            {
+              "title": "Open settings",
+              "key": "cmd+,"
+            },
+            {
+              "title": "Minimize window",
+              "key": "cmd+m"
+            },
+            {
+              "title": "Close window",
+              "key": "cmd+w"
+            }
+          ]
+        },
+        {
+          "title": "Edit and find",
+          "shortcuts": [
+            {
+              "title": "Find",
+              "key": "cmd+f"
+            },
+            {
+              "title": "Find next",
+              "key": "cmd+g"
+            },
+            {
+              "title": "Find previous",
+              "key": "shift+cmd+g"
+            },
+            {
+              "title": "Use selection for find",
+              "key": "cmd+e"
+            },
+            {
+              "title": "Jump to selection",
+              "key": "cmd+j"
+            },
+            {
+              "title": "Select all",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Undo",
+              "key": "cmd+z"
+            },
+            {
+              "title": "Redo",
+              "key": "shift+cmd+z"
+            },
+            {
+              "title": "Cut",
+              "key": "cmd+x"
+            },
+            {
+              "title": "Copy",
+              "key": "cmd+c"
+            },
+            {
+              "title": "Paste",
+              "key": "cmd+v"
+            },
+            {
+              "title": "Paste reference",
+              "key": "shift+cmd+v"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

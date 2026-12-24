@@ -1,0 +1,286 @@
+{
+  "$schema": "https://hotkys.com/schema/shortcut.schema.json",
+  "bundleId": "com.apple.iMovieApp",
+  "name": "iMovie",
+  "slug": "imovie",
+  "source": "https://support.apple.com/guide/imovie/keyboard-shortcuts-movd9d8f91e8/mac",
+  "keymaps": [
+    {
+      "title": "Default",
+      "platforms": [
+        "macos"
+      ],
+      "sections": [
+        {
+          "title": "Play video",
+          "shortcuts": [
+            {
+              "title": "Play from playhead or skimmer",
+              "key": "space"
+            },
+            {
+              "title": "Play selection",
+              "key": "/"
+            },
+            {
+              "title": "Play selected item from beginning",
+              "key": "\\"
+            },
+            {
+              "title": "Move playhead one frame forward",
+              "key": "right"
+            },
+            {
+              "title": "Move playhead one frame backward",
+              "key": "left"
+            },
+            {
+              "title": "Jump to next clip",
+              "key": "down"
+            },
+            {
+              "title": "Jump to start of clip or previous clip",
+              "key": "up"
+            },
+            {
+              "title": "Play selected item full screen",
+              "key": "shift+cmd+f"
+            },
+            {
+              "title": "Exit full screen",
+              "key": "esc"
+            },
+            {
+              "title": "Loop playback",
+              "key": "cmd+l"
+            },
+            {
+              "title": "Show or hide clip info while skimming",
+              "key": "ctrl+y"
+            }
+          ]
+        },
+        {
+          "title": "Projects and events",
+          "shortcuts": [
+            {
+              "title": "New movie",
+              "key": "cmd+n"
+            },
+            {
+              "title": "Import media",
+              "key": "cmd+i"
+            },
+            {
+              "title": "Move selected item to Trash",
+              "key": "cmd+backspace"
+            },
+            {
+              "title": "Open settings",
+              "key": "cmd+,"
+            },
+            {
+              "title": "Open iMovie help",
+              "key": "shift+cmd+/"
+            }
+          ]
+        },
+        {
+          "title": "Select and edit video",
+          "shortcuts": [
+            {
+              "title": "Select all clips",
+              "key": "cmd+a"
+            },
+            {
+              "title": "Select entire clip",
+              "key": "x"
+            },
+            {
+              "title": "Select part of a clip",
+              "comment": "Hold R and drag"
+            },
+            {
+              "title": "Deselect all clips",
+              "key": "shift+cmd+a"
+            },
+            {
+              "title": "Add selection to movie",
+              "key": "e"
+            },
+            {
+              "title": "Connect selection to clip at playhead",
+              "key": "q"
+            },
+            {
+              "title": "Insert selection at playhead",
+              "key": "w"
+            },
+            {
+              "title": "Enhance video and audio",
+              "key": "shift+cmd+e"
+            },
+            {
+              "title": "Cut",
+              "key": "cmd+x"
+            },
+            {
+              "title": "Copy",
+              "key": "cmd+c"
+            },
+            {
+              "title": "Paste",
+              "key": "cmd+v"
+            },
+            {
+              "title": "Trim clip to selected range",
+              "key": "opt+/"
+            },
+            {
+              "title": "Split clip at playhead",
+              "key": "cmd+b"
+            },
+            {
+              "title": "Reset speed adjustments",
+              "key": "shift+opt+r"
+            },
+            {
+              "title": "Paste all adjustments",
+              "key": "opt+cmd+v"
+            },
+            {
+              "title": "Paste color correction",
+              "key": "opt+cmd+c"
+            },
+            {
+              "title": "Paste crop adjustments",
+              "key": "opt+cmd+r"
+            },
+            {
+              "title": "Paste volume adjustments",
+              "key": "opt+cmd+a"
+            },
+            {
+              "title": "Paste video effect",
+              "key": "opt+cmd+l"
+            },
+            {
+              "title": "Paste audio effect",
+              "key": "opt+cmd+o"
+            },
+            {
+              "title": "Paste speed adjustments",
+              "key": "opt+cmd+s"
+            },
+            {
+              "title": "Paste video overlay settings",
+              "key": "opt+cmd+u"
+            },
+            {
+              "title": "Paste map style",
+              "key": "opt+cmd+m"
+            },
+            {
+              "title": "Mark selection as favorite",
+              "key": "f"
+            },
+            {
+              "title": "Unmark selected frames",
+              "key": "u"
+            },
+            {
+              "title": "Reject selection or delete from timeline",
+              "key": "backspace"
+            },
+            {
+              "title": "Open or close clip trimmer",
+              "key": "cmd+\\"
+            },
+            {
+              "title": "Open or close precision editor",
+              "key": "cmd+/"
+            },
+            {
+              "title": "Show Cinematic Editor",
+              "key": "opt+cmd+f"
+            },
+            {
+              "title": "Undo",
+              "key": "cmd+z"
+            },
+            {
+              "title": "Redo",
+              "key": "shift+cmd+z"
+            }
+          ]
+        },
+        {
+          "title": "Audio",
+          "shortcuts": [
+            {
+              "title": "Open voiceover controls",
+              "key": "v"
+            },
+            {
+              "title": "Turn audio skimming on or off",
+              "key": "shift+s"
+            },
+            {
+              "title": "Mute audio in clip",
+              "key": "shift+cmd+m"
+            },
+            {
+              "title": "Detach audio from clip",
+              "key": "opt+cmd+b"
+            }
+          ]
+        },
+        {
+          "title": "Window",
+          "shortcuts": [
+            {
+              "title": "Minimize window",
+              "key": "cmd+m"
+            },
+            {
+              "title": "Go to Library view",
+              "key": "1"
+            },
+            {
+              "title": "Go to Projects view",
+              "key": "2"
+            },
+            {
+              "title": "Show or hide Libraries list",
+              "key": "shift+cmd+1"
+            },
+            {
+              "title": "Show My Media",
+              "key": "cmd+1"
+            },
+            {
+              "title": "Show Audio",
+              "key": "cmd+2"
+            },
+            {
+              "title": "Show Titles",
+              "key": "cmd+3"
+            },
+            {
+              "title": "Show Maps and Backgrounds",
+              "key": "cmd+4"
+            },
+            {
+              "title": "Show Sound Effects",
+              "key": "cmd+5"
+            },
+            {
+              "title": "Show Transitions",
+              "key": "cmd+6"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
