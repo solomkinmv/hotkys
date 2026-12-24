@@ -33,15 +33,23 @@ const links = [
 
 export function Header() {
   const pathname = usePathname();
+  // These pages open with an orange band, and the header is part of it.
+  const onField =
+    ["/", "/about", "/raycast-extension"].includes(pathname) ||
+    pathname.startsWith("/categories/");
   return (
-    <header className="border-b bg-background">
+    <header
+      className={cn(
+        onField ? "bg-field text-field-foreground" : "border-b bg-background",
+      )}
+    >
       <a
         href="#main-content"
         className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-background focus:p-3"
       >
         Skip to content
       </a>
-      <div className="mx-auto flex h-[76px] max-w-6xl items-center justify-between gap-4 px-5 xl:px-0">
+      <div className="gutter flex h-18 items-center justify-between gap-4">
         <Link href="/" aria-label="Hotkys home" className="shrink-0">
           <img
             src={`/${getLogoVariantPath(1)}`}
@@ -54,7 +62,7 @@ export function Header() {
         </Link>
         <nav
           aria-label="Main navigation"
-          className="mr-auto ml-8 hidden items-center gap-7 md:flex"
+          className="mr-auto ml-8 hidden items-center gap-7 lg:flex"
         >
           {links.map((link) => {
             const NavLink =
@@ -73,10 +81,10 @@ export function Header() {
                     : undefined
                 }
                 className={cn(
-                  "text-sm font-medium text-muted-foreground transition-colors hover:text-foreground",
+                  "text-[15px] font-medium underline-offset-8 hover:underline",
                   (link.href === "/#applications"
                     ? pathname === "/" || pathname.startsWith("/apps/")
-                    : pathname === link.href) && "text-foreground",
+                    : pathname === link.href) && "underline decoration-2",
                 )}
               >
                 {link.label}
@@ -92,7 +100,7 @@ export function Header() {
               <Button
                 variant="ghost"
                 size="icon"
-                className="md:hidden"
+                className="lg:hidden"
                 aria-label="Open navigation"
               >
                 <Menu className="size-5" />

@@ -640,13 +640,11 @@ export const AppDetails = ({
         id={section.title}
         key={section.title}
         ref={sectionRefs.current[section.title]}
-        className="scroll-mt-8 rounded-2xl border bg-card p-2"
+        className="scroll-mt-24"
       >
-        <div className="mb-2 flex items-center justify-between gap-4 px-4 py-4">
-          <h2 className="text-lg font-semibold tracking-tight">
-            {section.title}
-          </h2>
-          <span className="shrink-0 font-mono text-xs text-muted-foreground">
+        <div className="flex items-baseline justify-between gap-4 border-b-2 border-foreground pb-2">
+          <h2 className="text-2xl font-bold tracking-tight">{section.title}</h2>
+          <span className="no-print shrink-0 text-sm text-muted-foreground tabular-nums">
             {section.hotkeys.length}
           </span>
         </div>
@@ -678,7 +676,7 @@ export const AppDetails = ({
               key={hotkey.title + currentIndex}
               selected={selectedIndex === currentIndex}
               className={cn(
-                "grid grid-cols-[minmax(0,1fr)_auto] items-start gap-x-5 gap-y-2 rounded-xl border-0 px-4 py-3 text-sm odd:bg-muted/40 sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_auto] sm:items-center",
+                "grid grid-cols-[minmax(0,1fr)_auto] items-start gap-x-5 gap-y-2 border-b px-0 py-2.5 text-[15px] last:border-b hover:bg-muted sm:min-h-13 sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_auto] sm:items-center print-row",
                 !canCustomize && "cursor-default",
               )}
               onClick={canCustomize ? openShortcutDialog : undefined}
@@ -739,15 +737,17 @@ export const AppDetails = ({
           <div
             id={section.title}
             ref={sectionRefs.current[section.title]}
-            className="scroll-mt-8 rounded-2xl border bg-card p-4"
+            className="scroll-mt-24 rounded-xl border bg-card p-4"
           >
-            <div className="mb-4 flex items-center justify-between gap-3">
-              <h2 className="font-semibold tracking-tight">{section.title}</h2>
-              <span className="font-mono text-xs text-muted-foreground">
+            <div className="mb-3 flex items-baseline justify-between gap-3 border-b-2 border-foreground pb-2">
+              <h2 className="text-lg leading-tight font-bold">
+                {section.title}
+              </h2>
+              <span className="no-print text-[13px] text-muted-foreground tabular-nums">
                 {section.hotkeys.length}
               </span>
             </div>
-            <div className="space-y-4">
+            <div className="space-y-2.5">
               {section.hotkeys.map((hotkey, idx) => {
                 const favoriteSectionTitle =
                   hotkey.favoriteSourceSectionTitle ?? section.title;
@@ -774,10 +774,10 @@ export const AppDetails = ({
                 return (
                   <div
                     key={hotkey.title + idx}
-                    className="grid grid-cols-[minmax(0,1fr)_auto] items-start gap-x-3 gap-y-2 text-sm"
+                    className="print-row flex flex-wrap items-center gap-x-2 gap-y-1.5 text-sm"
                     onClick={canCustomize ? openShortcutDialog : undefined}
                   >
-                    <div className="min-w-0">
+                    <div className="min-w-2/5 flex-1">
                       <span className="inline-flex items-center gap-1">
                         {canCustomize ? (
                           <button
@@ -799,9 +799,9 @@ export const AppDetails = ({
                       shortcut={hotkey}
                       platforms={displayKeymap.platforms}
                       compact
-                      className="col-span-2 row-start-2"
+                      className="max-w-full"
                     />
-                    <div className="col-start-2 row-start-1 flex items-center gap-1.5">
+                    <div className="flex items-center gap-1.5 empty:hidden">
                       <ShortcutStatusIndicator shortcut={hotkey} />
                       <FavoriteButton
                         itemType="shortcut"
@@ -825,12 +825,12 @@ export const AppDetails = ({
   );
 
   const emptySearchState = (
-    <div className="rounded-2xl border border-dashed px-6 py-16 text-center">
+    <div className="rounded-2xl bg-muted px-6 py-16 text-center">
       <Search
         className="mx-auto mb-4 size-6 text-muted-foreground"
         aria-hidden="true"
       />
-      <h2 className="text-lg font-semibold tracking-tight">
+      <h2 className="text-xl font-semibold">
         {searchTerm.trim() ? "No shortcuts found" : "No shortcuts yet"}
       </h2>
       <p className="mt-2 text-sm text-muted-foreground">
@@ -841,7 +841,7 @@ export const AppDetails = ({
       {searchTerm.trim() && (
         <Button
           variant="outline"
-          className="mt-5 rounded-xl"
+          className="mt-5"
           onClick={() => {
             setSearchTerm("");
             setSelectedIndex(-1);
@@ -854,123 +854,118 @@ export const AppDetails = ({
   );
 
   return (
-    <div className="mx-auto w-full max-w-6xl pb-8">
+    <div className="pt-6 pb-14">
       <Suspense fallback={null}>
         <SearchParamsListener onChange={setSearchParams} />
       </Suspense>
-      <div className="mb-8 rounded-2xl border bg-muted/40 p-3 sm:p-4">
-        <div className="grid grid-cols-1 gap-3 lg:grid-cols-[minmax(0,1fr)_280px]">
-          <div
-            role="search"
-            aria-label="Search shortcuts"
-            className="flex min-w-0 items-center gap-3"
-          >
-            <div className="min-w-0 flex-1">
-              <SearchBar
-                value={searchTerm}
-                onChange={handleSearch}
-                placeholder={`Search ${application.name} shortcuts…`}
-                className="h-12 rounded-xl bg-card text-base shadow-xs"
-              />
-            </div>
-            {user && defaultAddShortcutSectionTitle && (
-              <Button
-                variant="secondary"
-                className="h-12 shrink-0 gap-1.5 rounded-xl"
-                onClick={() =>
-                  openAddShortcutDialog(defaultAddShortcutSectionTitle)
-                }
-                aria-label="Add shortcut"
-              >
-                <Plus className="size-4" aria-hidden="true" />
-                <span className="hidden sm:inline">Add shortcut</span>
-              </Button>
-            )}
+      <KeymapSelector
+        keymaps={mergedApplication.keymaps}
+        baseKeymap={serializeKeymap(keymap)}
+        activeKeymap={displayKeymap.title}
+        urlPrefix={`/apps/${application.slug}`}
+      />
+      <div className="no-print full-band sticky top-0 z-20 bg-background/95 py-3">
+        <div
+          role="search"
+          aria-label="Search shortcuts"
+          className="flex min-w-0 items-center gap-3"
+        >
+          <div className="min-w-0 flex-1">
+            <SearchBar
+              value={searchTerm}
+              onChange={handleSearch}
+              placeholder={`Search ${application.name} shortcuts…`}
+              className="h-12 rounded-xl border-key-edge bg-card pr-3 sm:pr-20 text-base"
+            />
           </div>
-          <KeymapSelector
-            keymaps={mergedApplication.keymaps}
-            baseKeymap={serializeKeymap(keymap)}
-            activeKeymap={displayKeymap.title}
-            urlPrefix={`/apps/${application.slug}`}
-          />
+          {user && defaultAddShortcutSectionTitle && (
+            <Button
+              variant="secondary"
+              className="h-12 shrink-0 gap-1.5 rounded-xl"
+              onClick={() =>
+                openAddShortcutDialog(defaultAddShortcutSectionTitle)
+              }
+              aria-label="Add shortcut"
+            >
+              <Plus className="size-4" aria-hidden="true" />
+              <span className="hidden sm:inline">Add shortcut</span>
+            </Button>
+          )}
         </div>
-        <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
-          <p
-            role="status"
-            aria-live="polite"
-            className="font-mono text-xs text-muted-foreground"
-          >
-            {searchTerm.trim()
-              ? `${resultCount} matching ${resultCount === 1 ? "shortcut" : "shortcuts"}`
-              : `${shortcutCount} ${shortcutCount === 1 ? "shortcut" : "shortcuts"} / ${displayKeymap.sections.length} ${displayKeymap.sections.length === 1 ? "section" : "sections"}`}
-          </p>
-          <div className="flex w-full items-center justify-between gap-3 sm:w-auto">
-            {viewMode === "list" && (
-              <Button
-                variant="outline"
-                size="sm"
-                className="size-9 shrink-0 rounded-xl px-0 sm:w-auto sm:px-3 md:hidden"
-                onClick={() => setSectionSheetOpen(true)}
-              >
-                <Menu className="size-4" aria-hidden="true" />
-                <span className="sr-only sm:not-sr-only">Sections</span>
-              </Button>
-            )}
-            <div className="flex items-center gap-1 rounded-xl border bg-card p-1">
-              <Button
-                variant={viewMode === "list" ? "secondary" : "ghost"}
-                size="sm"
-                className="h-7 rounded-lg px-2.5 aria-pressed:text-brand"
-                onClick={() => setViewMode("list")}
-                aria-label="List view"
-                aria-pressed={viewMode === "list"}
-              >
-                <List className="size-3.5" aria-hidden="true" /> List
-              </Button>
-              <Button
-                variant={viewMode === "cheatsheet" ? "secondary" : "ghost"}
-                size="sm"
-                className="h-7 rounded-lg px-2.5 aria-pressed:text-brand"
-                onClick={() => setViewMode("cheatsheet")}
-                aria-label="Cheat sheet view"
-                aria-pressed={viewMode === "cheatsheet"}
-              >
-                <LayoutGrid className="size-3.5" aria-hidden="true" /> Cheat
-                sheet
-              </Button>
-              {viewMode === "cheatsheet" && (
-                <Popover>
-                  <PopoverTrigger asChild>
-                    <Button
-                      variant="ghost"
-                      size="icon"
-                      className="size-7 rounded-lg"
-                      aria-label="Column settings"
-                    >
-                      <Settings2 className="h-4 w-4" />
-                    </Button>
-                  </PopoverTrigger>
-                  <PopoverContent className="w-56 rounded-xl" align="end">
-                    <div className="space-y-3">
-                      <div className="flex items-center justify-between">
-                        <TypographySmall>Columns</TypographySmall>
-                        <TypographyMuted>
-                          {effectiveColumnCount}
-                        </TypographyMuted>
-                      </div>
-                      <Slider
-                        aria-label="Cheat sheet columns"
-                        min={MIN_COLUMNS}
-                        max={MAX_COLUMNS}
-                        step={1}
-                        value={[userColumnCount]}
-                        onValueChange={([value]) => setColumnCount(value)}
-                      />
+      </div>
+      <div className="no-print mt-1 mb-7 flex flex-wrap items-center justify-between gap-3">
+        <p
+          role="status"
+          aria-live="polite"
+          className="text-sm text-muted-foreground"
+        >
+          {searchTerm.trim()
+            ? `${resultCount} matching ${resultCount === 1 ? "shortcut" : "shortcuts"}`
+            : `${shortcutCount} ${shortcutCount === 1 ? "shortcut" : "shortcuts"} / ${displayKeymap.sections.length} ${displayKeymap.sections.length === 1 ? "section" : "sections"}`}
+        </p>
+        <div className="flex w-full items-center justify-between gap-3 sm:w-auto">
+          {viewMode === "list" && (
+            <Button
+              variant="outline"
+              size="sm"
+              className="h-10 shrink-0 md:hidden"
+              onClick={() => setSectionSheetOpen(true)}
+            >
+              <Menu className="size-4" aria-hidden="true" />
+              Sections
+            </Button>
+          )}
+          <div className="flex items-center gap-1 rounded-lg border bg-card p-1">
+            <Button
+              variant={viewMode === "list" ? "secondary" : "ghost"}
+              size="sm"
+              className="h-8 px-3"
+              onClick={() => setViewMode("list")}
+              aria-label="List view"
+              aria-pressed={viewMode === "list"}
+            >
+              <List className="size-3.5" aria-hidden="true" /> List
+            </Button>
+            <Button
+              variant={viewMode === "cheatsheet" ? "secondary" : "ghost"}
+              size="sm"
+              className="h-8 px-3"
+              onClick={() => setViewMode("cheatsheet")}
+              aria-label="Cheat sheet view"
+              aria-pressed={viewMode === "cheatsheet"}
+            >
+              <LayoutGrid className="size-3.5" aria-hidden="true" /> Cheat sheet
+            </Button>
+            {viewMode === "cheatsheet" && (
+              <Popover>
+                <PopoverTrigger asChild>
+                  <Button
+                    variant="ghost"
+                    size="icon"
+                    className="size-8"
+                    aria-label="Column settings"
+                  >
+                    <Settings2 className="h-4 w-4" />
+                  </Button>
+                </PopoverTrigger>
+                <PopoverContent className="w-56 rounded-xl" align="end">
+                  <div className="space-y-3">
+                    <div className="flex items-center justify-between">
+                      <TypographySmall>Columns</TypographySmall>
+                      <TypographyMuted>{effectiveColumnCount}</TypographyMuted>
                     </div>
-                  </PopoverContent>
-                </Popover>
-              )}
-            </div>
+                    <Slider
+                      aria-label="Cheat sheet columns"
+                      min={MIN_COLUMNS}
+                      max={MAX_COLUMNS}
+                      step={1}
+                      value={[userColumnCount]}
+                      onValueChange={([value]) => setColumnCount(value)}
+                    />
+                  </div>
+                </PopoverContent>
+              </Popover>
+            )}
           </div>
         </div>
       </div>
@@ -992,14 +987,14 @@ export const AppDetails = ({
           {resultCount === 0 ? (
             emptySearchState
           ) : (
-            <div className="grid grid-cols-1 gap-6 md:grid-cols-[200px_minmax(0,1fr)] lg:gap-8">
+            <div className="grid grid-cols-1 gap-6 md:grid-cols-[220px_minmax(0,1fr)] md:gap-10 lg:gap-14 print:block">
               <div className="hidden min-w-0 md:block">
                 <TableOfContents
                   sections={displaySections}
                   sectionRefs={sectionRefs}
                 />
               </div>
-              <div className="min-w-0 space-y-5">{appDetails}</div>
+              <div className="print-sheet min-w-0 space-y-12">{appDetails}</div>
             </div>
           )}
         </>

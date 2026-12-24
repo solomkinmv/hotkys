@@ -22,7 +22,7 @@ export default function LoginPage() {
         <p className="mb-4 text-sm font-medium text-brand">
           Your setup, saved.
         </p>
-        <h1 className="max-w-md text-4xl leading-[1.1] font-semibold tracking-[-0.055em] md:text-5xl">
+        <h1 className="max-w-md text-4xl leading-[1.1] font-bold tracking-tight md:text-5xl">
           Make Hotkys yours.
         </h1>
         <p className="mt-5 max-w-md text-base leading-relaxed text-muted-foreground">

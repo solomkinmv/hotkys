@@ -51,8 +51,7 @@ function speakBaseKey(base: string): string {
   return baseKeySpokenName[base] ?? formatBaseKey(base);
 }
 
-const kbdClassName =
-  "h-7 min-w-7 rounded-md border bg-background px-1.5 font-mono text-[13px] text-foreground shadow-[0_2px_0_hsl(var(--border))]";
+const kbdClassName = "keycap h-8 min-w-8 px-1.5 text-[15px] leading-none";
 
 interface AtomicShortcutDisplayProps {
   shortcut: AtomicShortcut;

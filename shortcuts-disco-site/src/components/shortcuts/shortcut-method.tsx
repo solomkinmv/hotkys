@@ -41,7 +41,7 @@ export function ShortcutMethod({
           className={cn(
             "max-w-full justify-start",
             compact &&
-              "[&_[data-slot=kbd]]:h-6 [&_[data-slot=kbd]]:min-w-6 [&_[data-slot=kbd]]:text-xs",
+              "[&_[data-slot=kbd]]:h-7 [&_[data-slot=kbd]]:min-w-7 [&_[data-slot=kbd]]:text-[13px]",
           )}
         />
       )}

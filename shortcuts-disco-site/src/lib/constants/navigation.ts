@@ -33,6 +33,6 @@ export const FOOTER_LINKS = [
   { href: "/all-apps", label: "All apps" },
   {
     href: "https://github.com/solomkinmv/hotkys/issues",
-    label: "Report issues or make a request",
+    label: "Report an issue",
   },
 ];

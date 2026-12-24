@@ -2,6 +2,7 @@ import { MetadataRoute } from "next";
 import { getAllShortcuts } from "@/lib/shortcuts";
 import { serializeKeymap } from "@/lib/model/keymap-utils";
 import { getAppLastModified } from "@/lib/content-dates";
+import { groupAppsByCategory } from "@/lib/app-categories";
 
 export const dynamic = "force-static";
 
@@ -37,6 +38,23 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }
   }
 
+  const categoryPages: MetadataRoute.Sitemap = groupAppsByCategory(
+    getAllShortcuts().applications,
+  ).flatMap(({ category, apps }) => {
+    if (!category) return [];
+    const dates = apps.flatMap((app) => getAppLastModified(app.slug) ?? []);
+    return [
+      {
+        url: `https://hotkys.com/categories/${category.slug}`,
+        ...(dates.length > 0 && {
+          lastModified: new Date(Math.max(...dates.map(Number))),
+        }),
+        changeFrequency: ChangeFrequency.WEEKLY,
+        priority: 0.6,
+      },
+    ];
+  });
+
   const catalogDate = catalogLastModified && {
     lastModified: catalogLastModified,
   };
@@ -64,6 +82,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: ChangeFrequency.YEARLY,
       priority: 0.5,
     },
+    ...categoryPages,
     ...appPages,
   ];
 }

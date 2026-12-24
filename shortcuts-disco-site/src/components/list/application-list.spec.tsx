@@ -37,6 +37,7 @@ jest.mock("@/lib/hooks/use-keyboard-navigation", () => ({
   useKeyboardNavigation: () => ({
     selectedIndex: -1,
     itemRefs: { current: [] },
+    scopeRef: { current: null },
   }),
 }));
 
@@ -150,7 +151,7 @@ describe("ApplicationList", () => {
     });
     render(<ApplicationList applications={baseApps} />);
     const panel = within(
-      screen.getByRole("region", { name: "Your favorites, within reach." }),
+      screen.getByRole("region", { name: "Your favorites" }),
     );
     expect(
       panel.getByRole("link", { name: /sample/i }).getAttribute("href"),
@@ -181,7 +182,7 @@ describe("ApplicationList", () => {
     });
     render(<ApplicationList applications={baseApps} />);
     const panel = within(
-      screen.getByRole("region", { name: "Your favorites, within reach." }),
+      screen.getByRole("region", { name: "Your favorites" }),
     );
     expect(
       panel.getByRole("link", { name: /renamed/i }).getAttribute("href"),
@@ -191,9 +192,7 @@ describe("ApplicationList", () => {
   it("shows a signed-out invitation and an authenticated empty state", () => {
     const { rerender } = render(<ApplicationList applications={baseApps} />);
     expect(
-      screen
-        .getByRole("link", { name: /sign in to save favorites/i })
-        .getAttribute("href"),
+      screen.getByRole("link", { name: "Sign in" }).getAttribute("href"),
     ).toBe("/auth/login");
     mockUseAuth.mockReturnValue({ user: { id: "user-1" }, isLoading: false });
     rerender(<ApplicationList applications={baseApps} />);
@@ -213,9 +212,7 @@ describe("ApplicationList", () => {
       isUnavailable: true,
     });
     rerender(<ApplicationList applications={baseApps} />);
-    expect(
-      screen.queryByRole("region", { name: "Your favorites, within reach." }),
-    ).toBeNull();
+    expect(screen.queryByRole("region", { name: "Your favorites" })).toBeNull();
   });
 
   it("announces a failed favorite mutation without navigating away", async () => {

@@ -531,7 +531,7 @@ export function MyShortcutAppContent({
               <LockKeyhole className="size-3" aria-hidden="true" />
               Private app
             </p>
-            <h1 className="break-words text-3xl font-semibold tracking-[-0.045em] md:text-4xl">
+            <h1 className="break-words text-3xl font-bold tracking-tight md:text-4xl">
               {app.name}
             </h1>
             <p className="mt-3 text-sm text-muted-foreground">

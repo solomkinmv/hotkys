@@ -41,9 +41,12 @@ function ColumnLayout<T>({
 }: MasonryGridProps<T> & { columnCount: number }) {
   const columns = distributeIntoColumns(items, columnCount, getItemHeight);
   return (
-    <div className="flex gap-4 justify-center">
+    <div className="flex justify-center gap-4 print:gap-2">
       {columns.map((column, colIndex) => (
-        <div key={colIndex} className={`flex flex-col gap-4 ${columnWidth}`}>
+        <div
+          key={colIndex}
+          className={`flex flex-1 flex-col gap-4 ${columnWidth}`}
+        >
           {column.map((item, itemIndex) => (
             <React.Fragment key={itemIndex}>{renderItem(item)}</React.Fragment>
           ))}

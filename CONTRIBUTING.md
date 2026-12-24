@@ -10,6 +10,7 @@ Hotkys accepts reviewed JSON contributions through pull requests. Creating a pri
 4. Export only the selected app with **Download JSON** or **Copy JSON**. Place it at `shortcuts-disco-site/shortcuts-data/<slug>.json`. For an existing public app, edit that source file directly: private overlays are not a public catalog export.
 5. Cite the app's official shortcut documentation in `source`. Mention the tested app/version/platform in the PR. Include only icons you have permission to contribute, under `shortcuts-disco-site/public/icons/`, and describe their source. Local icon paths must stay inside `public/`, including symlink resolution.
 6. Run the checks below, preview the website and extension, then open a PR using the template. The export's **Contribution text** tab provides read-only PR description text with **Copy Description**; **Report an Issue** is a separate issue-reporting action.
+6. For a new app, add a one-line description to `src/lib/app-descriptions.ts` and a category to `src/lib/app-categories.ts` in `shortcuts-disco-site`. The category places the app on the home page, its category page and the related-app links; without one it is listed under "More apps".
 
 ## Grammar and structure
 

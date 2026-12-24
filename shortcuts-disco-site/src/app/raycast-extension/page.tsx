@@ -31,25 +31,24 @@ export default function Page() {
       <JsonLd data={createRaycastExtensionJsonLd()} />
       <section
         aria-labelledby="raycast-title"
-        className="hero-enter grid items-center gap-8 pb-12 lg:grid-cols-[0.95fr_1.1fr] lg:gap-12"
+        className="full-band -mt-8 grid items-center gap-8 bg-field pt-4 pb-10 text-field-foreground md:-mt-10 md:pb-14 lg:grid-cols-[0.95fr_1.1fr] lg:gap-12"
       >
         <div className="py-4 md:py-6">
-          <p className="mb-5 text-sm font-medium text-muted-foreground">
+          <p className="mb-4 text-base font-medium">
             Hotkys for Raycast · macOS
           </p>
           <h1
             id="raycast-title"
-            className="text-[clamp(2.4rem,5.5vw,4.25rem)] leading-[1.06] font-semibold tracking-[-0.065em]"
+            className="text-[clamp(2.6rem,5.6vw,4.5rem)] leading-[0.98] font-bold tracking-[-0.025em] text-balance"
           >
-            Find it. Run it.{" "}
-            <span className="block text-brand">Stay in the flow.</span>
+            Find it. Run it. <span className="block">Stay in the flow.</span>
           </h1>
-          <p className="mt-6 max-w-md text-base leading-relaxed text-muted-foreground">
+          <p className="mt-5 max-w-md text-base leading-relaxed md:text-lg">
             Search the shortcuts for your current app, then run one without
             leaving Raycast.
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-3">
-            <Button asChild size="lg" className="rounded-xl">
+            <Button asChild size="lg">
               <a
                 href="https://www.raycast.com/solomkinmv/shortcuts-search"
                 target="_blank"
@@ -59,7 +58,12 @@ export default function Page() {
                 <ArrowUpRight className="size-4" aria-hidden="true" />
               </a>
             </Button>
-            <Button asChild variant="ghost" className="rounded-xl">
+            <Button
+              asChild
+              variant="ghost"
+              size="lg"
+              className="hover:bg-field-foreground/10 hover:text-field-foreground dark:hover:bg-field-foreground/10"
+            >
               <a href="#commands">
                 See the commands{" "}
                 <ArrowDown className="size-4" aria-hidden="true" />
@@ -74,24 +78,27 @@ export default function Page() {
           height={1250}
           preload
           sizes="(max-width: 1023px) 90vw, 600px"
-          className="w-full rounded-2xl border shadow-sm"
+          className="w-full rounded-2xl border border-key-edge"
         />
       </section>
 
       <section
         aria-labelledby="workflow-title"
-        className="border-y py-8 md:py-10"
+        className="border-b py-10 md:py-14"
       >
         <h2
           id="workflow-title"
-          className="text-2xl font-semibold tracking-[-0.035em] md:text-3xl"
+          className="text-3xl font-bold tracking-tight md:text-4xl"
         >
           From a search to a shortcut.
         </h2>
         <ol className="mt-7 grid grid-cols-1 gap-6 md:grid-cols-3 md:gap-8">
           <li>
-            <h3 className="flex items-center gap-3 text-sm font-semibold">
-              <span aria-hidden="true" className="font-mono text-brand">
+            <h3 className="flex items-center gap-3 text-lg font-semibold">
+              <span
+                aria-hidden="true"
+                className="keycap flex size-8 items-center justify-center text-base"
+              >
                 1
               </span>
               Open your app’s shortcuts
@@ -102,8 +109,11 @@ export default function Page() {
             </p>
           </li>
           <li>
-            <h3 className="flex items-center gap-3 text-sm font-semibold">
-              <span aria-hidden="true" className="font-mono text-brand">
+            <h3 className="flex items-center gap-3 text-lg font-semibold">
+              <span
+                aria-hidden="true"
+                className="keycap flex size-8 items-center justify-center text-base"
+              >
                 2
               </span>
               Find the action
@@ -114,8 +124,11 @@ export default function Page() {
             </p>
           </li>
           <li>
-            <h3 className="flex items-center gap-3 text-sm font-semibold">
-              <span aria-hidden="true" className="font-mono text-brand">
+            <h3 className="flex items-center gap-3 text-lg font-semibold">
+              <span
+                aria-hidden="true"
+                className="keycap flex size-8 items-center justify-center text-base"
+              >
                 3
               </span>
               Press <Kbd>Return</Kbd>
@@ -131,7 +144,7 @@ export default function Page() {
       <section aria-labelledby="screenshots-title" className="py-12 md:py-16">
         <h2
           id="screenshots-title"
-          className="text-2xl font-semibold tracking-[-0.035em] md:text-3xl"
+          className="text-3xl font-bold tracking-tight md:text-4xl"
         >
           Pick an app. Find an action.
         </h2>
@@ -180,12 +193,12 @@ export default function Page() {
       <section
         id="commands"
         aria-labelledby="commands-title"
-        className="grid grid-cols-1 gap-8 rounded-2xl border bg-card p-6 md:p-10 lg:grid-cols-[1fr_1.1fr] lg:gap-12"
+        className="grid grid-cols-1 gap-8 rounded-2xl bg-muted p-6 md:p-10 lg:grid-cols-[1fr_1.1fr] lg:gap-12"
       >
         <div>
           <h2
             id="commands-title"
-            className="max-w-sm text-2xl leading-tight font-semibold tracking-[-0.035em] md:text-3xl"
+            className="max-w-sm text-3xl leading-tight font-bold tracking-tight md:text-3xl"
           >
             A command for the way you work.
           </h2>

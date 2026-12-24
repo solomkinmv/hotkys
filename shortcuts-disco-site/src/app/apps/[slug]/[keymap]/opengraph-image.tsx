@@ -5,10 +5,12 @@ import { readFile } from "fs/promises";
 import { join } from "path";
 import {
   AtomicShortcut,
-  Section,
+  Platform,
   SectionShortcut,
 } from "@/lib/model/internal/internal-models";
-import { Modifiers } from "@/lib/model/internal/modifiers";
+import { getModifierSymbols } from "@/lib/model/internal/modifiers";
+import { keymapHeading } from "@/lib/seo-utils";
+import { getIconUrl } from "@/lib/utils/icon-helpers";
 
 export const dynamic = "force-static";
 
@@ -18,14 +20,6 @@ export const size = {
   height: 630,
 };
 export const contentType = "image/png";
-
-const modifierSymbols: Record<string, string> = {
-  [Modifiers.command]: "⌘",
-  [Modifiers.control]: "⌃",
-  [Modifiers.option]: "⌥",
-  [Modifiers.shift]: "⇧",
-  [Modifiers.win]: "Win",
-};
 
 const baseKeySymbols: Record<string, string> = {
   left: "←",
@@ -48,31 +42,33 @@ function formatBaseKey(base: string): string {
   return baseKeySymbols[base] ?? base.toUpperCase();
 }
 
-function formatModifier(modifier: Modifiers): string {
-  return modifierSymbols[modifier] ?? modifier;
-}
-
-function getShortcutKeys(shortcut: SectionShortcut): string[][] {
-  if (shortcut.sequence.length === 0) return [];
+function getShortcutKeys(
+  shortcut: SectionShortcut,
+  platforms?: Platform[],
+): string[][] {
+  const symbols = getModifierSymbols(platforms);
 
   return shortcut.sequence.map((atomic: AtomicShortcut) => {
-    const modifiers = atomic.modifiers.map(formatModifier);
+    const modifiers = atomic.modifiers.map((m) => symbols.get(m) ?? m);
     const base = formatBaseKey(atomic.base);
     return [...modifiers, base];
   });
 }
 
+// The site's palette as hex, because Satori can't read the CSS variables.
+const INK = "#200c2c";
+const FIELD = "#ff7033";
+
 const kbdStyle = {
-  backgroundColor: "#e2e8f0",
-  border: "1px solid #cbd5e0",
-  borderRadius: "4px",
-  padding: "0 5px",
-  fontSize: 12,
-  color: "#2d3748",
-  fontWeight: 500,
-  boxShadow: "0 1px 1px rgba(0,0,0,0.1)",
-  height: "18px",
-  minWidth: "18px",
+  backgroundColor: "white",
+  border: `2px solid ${INK}`,
+  borderBottomWidth: "4px",
+  borderRadius: "7px",
+  padding: "0 7px",
+  fontSize: 18,
+  color: INK,
+  height: "32px",
+  minWidth: "30px",
   display: "flex",
   alignItems: "center",
   justifyContent: "center",
@@ -89,9 +85,19 @@ export async function generateStaticParams() {
 
 // Load logo as base64 data URI
 async function loadLogo(): Promise<string> {
-  const logoPath = join(process.cwd(), "public", "hotkys-logo-300x166.png");
-  const logoBuffer = await readFile(logoPath);
-  return `data:image/png;base64,${logoBuffer.toString("base64")}`;
+  return loadPng("hotkys-logo-300x166.png");
+}
+
+async function loadPng(publicPath: string): Promise<string> {
+  const bytes = await readFile(join(process.cwd(), "public", publicPath));
+  return `data:image/png;base64,${bytes.toString("base64")}`;
+}
+
+/** The app's icon, when the catalog bundles it as a PNG. */
+async function loadAppIcon(icon?: string): Promise<string | undefined> {
+  const url = getIconUrl(icon);
+  if (!url || !/^\/icons\/[\w.-]+\.png$/.test(url)) return undefined;
+  return loadPng(url.slice(1)).catch(() => undefined);
 }
 
 const fontDefinitions = [
@@ -154,8 +160,8 @@ export default async function Image({
           justifyContent: "center",
           width: "100%",
           height: "100%",
-          backgroundColor: "#4a5568",
-          color: "white",
+          backgroundColor: FIELD,
+          color: INK,
           fontSize: 48,
         }}
       >
@@ -165,11 +171,18 @@ export default async function Image({
     );
   }
 
-  const [fonts, logoSrc] = await Promise.all([loadFonts(), loadLogo()]);
+  const [fonts, logoSrc, iconSrc] = await Promise.all([
+    loadFonts(),
+    loadLogo(),
+    loadAppIcon(app.icon),
+  ]);
   const keymap =
     app.keymaps.find((k) => keymapMatchesTitle(k, resolvedParams.keymap)) ??
     app.keymaps[0];
-  const sections = keymap.sections.slice(0, 4);
+  const shortcuts = keymap.sections
+    .flatMap((section) => section.hotkeys)
+    .filter((hotkey) => hotkey.sequence.length === 1)
+    .slice(0, 8);
 
   return new ImageResponse(
     <div
@@ -178,154 +191,90 @@ export default async function Image({
         flexDirection: "column",
         width: "100%",
         height: "100%",
-        backgroundColor: "#4a5568",
-        padding: "40px",
+        backgroundColor: FIELD,
+        color: INK,
+        padding: "52px 56px",
         fontFamily:
           "Noto Sans, Noto Sans Symbols, Noto Sans Symbols 2, Noto Sans Math",
       }}
     >
-      <div
-        style={{
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "space-between",
-          marginBottom: "24px",
-        }}
-      >
-        <div
-          style={{
-            display: "flex",
-            flexDirection: "column",
-          }}
-        >
+      <div style={{ display: "flex", alignItems: "center" }}>
+        {iconSrc && (
+          <img
+            alt=""
+            src={iconSrc}
+            width={120}
+            height={120}
+            style={{ objectFit: "contain", marginRight: "32px" }}
+          />
+        )}
+        <div style={{ display: "flex", flexDirection: "column", flex: 1 }}>
           <span
             style={{
-              fontSize: 56,
+              fontSize: app.name.length > 18 ? 52 : 68,
               fontWeight: 700,
-              color: "white",
+              lineHeight: 1.1,
+              letterSpacing: "-0.02em",
             }}
           >
             {app.name}
           </span>
-          <span
-            style={{
-              fontSize: 24,
-              color: "#cbd5e0",
-            }}
-          >
-            Keyboard Shortcuts Cheat Sheet
+          <span style={{ fontSize: 32, lineHeight: 1.3 }}>
+            {keymapHeading(keymap)}
           </span>
         </div>
         <img
           alt=""
           src={logoSrc}
-          width={120}
-          height={66}
-          style={{
-            objectFit: "contain",
-          }}
+          width={152}
+          height={84}
+          style={{ objectFit: "contain" }}
         />
       </div>
-
       <div
         style={{
           display: "flex",
           flexWrap: "wrap",
-          gap: "16px",
-          flex: 1,
+          justifyContent: "space-between",
+          marginTop: "auto",
+          backgroundColor: "white",
+          border: `3px solid ${INK}`,
+          borderBottomWidth: "10px",
+          borderRadius: "20px",
+          padding: "16px 32px",
         }}
       >
-        {sections.map((section: Section) => (
+        {shortcuts.map((shortcut, index) => (
           <div
-            key={section.title}
+            key={index}
             style={{
               display: "flex",
-              flexDirection: "column",
-              backgroundColor: "white",
-              borderRadius: "12px",
-              padding: "16px",
-              width: "544px",
-              overflow: "hidden",
+              justifyContent: "space-between",
+              alignItems: "center",
+              width: "488px",
+              height: "68px",
+              fontSize: 22,
             }}
           >
             <span
               style={{
-                fontSize: 16,
-                fontWeight: 700,
-                color: "#4a5568",
-                marginBottom: "10px",
+                flex: 1,
+                marginRight: "16px",
+                overflow: "hidden",
+                textOverflow: "ellipsis",
+                whiteSpace: "nowrap",
               }}
             >
-              {section.title}
+              {shortcut.title}
             </span>
-            <div
-              style={{
-                display: "flex",
-                flexDirection: "column",
-                gap: "5px",
-              }}
-            >
-              {section.hotkeys.slice(0, 6).map((hotkey, idx) => {
-                const keyGroups = getShortcutKeys(hotkey);
-                return (
-                  <div
-                    key={idx}
-                    style={{
-                      display: "flex",
-                      justifyContent: "space-between",
-                      alignItems: "center",
-                      fontSize: 13,
-                    }}
-                  >
-                    <span
-                      style={{
-                        color: "#2d3748",
-                        maxWidth: "55%",
-                        overflow: "hidden",
-                        textOverflow: "ellipsis",
-                        whiteSpace: "nowrap",
-                      }}
-                    >
-                      {hotkey.title}
-                    </span>
-                    <div
-                      style={{
-                        display: "flex",
-                        alignItems: "center",
-                        gap: "3px",
-                      }}
-                    >
-                      {keyGroups.map((keys, groupIdx) => (
-                        <div
-                          key={groupIdx}
-                          style={{
-                            display: "flex",
-                            alignItems: "center",
-                            gap: "2px",
-                          }}
-                        >
-                          {groupIdx > 0 && (
-                            <span
-                              style={{
-                                color: "#718096",
-                                fontSize: 10,
-                                margin: "0 2px",
-                              }}
-                            >
-                              then
-                            </span>
-                          )}
-                          {keys.map((key, keyIdx) => (
-                            <span key={keyIdx} style={kbdStyle}>
-                              {key}
-                            </span>
-                          ))}
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-                );
-              })}
+            <div style={{ display: "flex", gap: "5px" }}>
+              {getShortcutKeys(shortcut, keymap.platforms)[0].map(
+                (key, keyIndex) => (
+                  <span key={keyIndex} style={kbdStyle}>
+                    {key}
+                  </span>
+                ),
+              )}
             </div>
           </div>
         ))}

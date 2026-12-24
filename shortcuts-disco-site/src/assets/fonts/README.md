@@ -1,3 +1,17 @@
+# Site fonts
+
+National Park (headings and keycap legends), Geist (text) and Geist Mono are variable, Latin-subset WOFF2 files, self-hosted through `next/font/local` so a build never depends on a font service. All three are distributed under the SIL Open Font License; the license text is in `OFL.txt`.
+
+- National Park: Copyright 2024 The National Park Project Authors (https://github.com/benhoepner/National-Park)
+- Geist: Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font)
+- Geist Mono: Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)
+
+Taken from the `@fontsource-variable` 5.3.1 npm packages. SHA-256:
+
+- NationalPark-latin.woff2: `5c18a0c3a56045b5b2335a496b6ab860db066c2126576a02b6ac26cd84e00834`
+- Geist-latin.woff2: `19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1`
+- GeistMono-latin.woff2: `684ad5b531f81d43c1e8c7038262d5db7cdc1f68006e04d6c7769efa8d33c8cc`
+
 # Social-card fonts
 
 Noto Sans Regular/Bold, Noto Sans Symbols Regular, Noto Sans Symbols 2 Regular, and Noto Sans Math Regular are distributed under the SIL Open Font License in `OFL.txt`. Downloaded from the [Noto font repository](https://github.com/notofonts/noto-fonts/tree/main/hinted/ttf) on 2026-09-07. Build-time rendering loads these local bytes only.

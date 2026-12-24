@@ -8,6 +8,7 @@ import {
   createCanonical,
   createOpenGraph,
   DEFAULT_OG_IMAGE,
+  keymapLabel,
 } from "@/lib/seo-utils";
 
 const TITLE = "All Apps - Keyboard Shortcut Cheat Sheets";
@@ -25,36 +26,68 @@ export default function AllAppsPage() {
   const applications = [...getAllShortcuts().applications].sort((a, b) =>
     a.name.localeCompare(b.name),
   );
+  const byLetter = new Map<string, typeof applications>();
+  for (const app of applications) {
+    const first = app.name[0].toUpperCase();
+    const letter = /[A-Z]/.test(first) ? first : "#";
+    byLetter.set(letter, [...(byLetter.get(letter) ?? []), app]);
+  }
 
   return (
     <div className="mx-auto max-w-6xl">
       <JsonLd data={createAllAppsJsonLd(applications)} />
-      <h1 className="text-4xl font-semibold tracking-[-0.055em] md:text-5xl">
-        All apps
+      <h1 className="text-4xl leading-[1.02] font-bold tracking-tight md:text-6xl">
+        All apps, A to Z
       </h1>
       <p className="mt-4 max-w-xl text-base leading-relaxed text-muted-foreground">
-        Every app in the Hotkys catalog, with a cheat sheet for each of its
-        keymaps. Pick a platform or mode to see its keyboard shortcuts.
+        All {applications.length} apps in the Hotkys catalog, with a cheat sheet
+        for each platform or mode.
       </p>
-      <ul className="mt-10 grid gap-x-8 gap-y-5 sm:grid-cols-2 lg:grid-cols-3">
-        {applications.map((app) => (
-          <li key={app.slug}>
-            <h2 className="text-sm font-semibold">{app.name}</h2>
-            <ul className="mt-1 flex flex-wrap gap-x-3 gap-y-1 text-sm text-muted-foreground">
-              {app.keymaps.map((keymap) => (
-                <li key={keymap.title}>
-                  <Link
-                    href={`/apps/${app.slug}/${serializeKeymap(keymap)}`}
-                    className="underline-offset-4 hover:text-foreground hover:underline"
-                  >
-                    {keymap.title}
-                  </Link>
+      <div className="mt-10 gap-x-10 sm:columns-2 lg:columns-3">
+        {[...byLetter].map(([letter, apps]) => (
+          <section
+            key={letter}
+            aria-label={letter}
+            className="mb-8 break-inside-avoid"
+          >
+            <p
+              aria-hidden="true"
+              className="keycap mb-2 inline-flex size-10 items-center justify-center text-lg"
+            >
+              {letter}
+            </p>
+            <ul className="divide-y border-y">
+              {apps.map((app) => (
+                <li
+                  key={app.slug}
+                  className="flex min-h-11 flex-wrap items-center justify-between gap-x-4 py-2"
+                >
+                  <h2 className="font-semibold">
+                    <Link
+                      href={`/apps/${app.slug}/${serializeKeymap(app.keymaps[0])}`}
+                      className="underline-offset-4 hover:underline"
+                    >
+                      {app.name}
+                    </Link>
+                  </h2>
+                  <ul className="flex flex-wrap gap-x-3 text-sm text-muted-foreground">
+                    {app.keymaps.map((keymap) => (
+                      <li key={keymap.title}>
+                        <Link
+                          href={`/apps/${app.slug}/${serializeKeymap(keymap)}`}
+                          className="underline-offset-4 hover:text-foreground hover:underline"
+                        >
+                          {keymapLabel(keymap)}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
                 </li>
               ))}
             </ul>
-          </li>
+          </section>
         ))}
-      </ul>
+      </div>
     </div>
   );
 }
