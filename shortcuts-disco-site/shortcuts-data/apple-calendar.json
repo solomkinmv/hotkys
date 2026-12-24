@@ -126,7 +126,7 @@
             },
             {
               "title": "Open Calendar preferences",
-              "key": "cmd"
+              "key": "cmd+,"
             },
             {
               "title": "Move selected event earlier",

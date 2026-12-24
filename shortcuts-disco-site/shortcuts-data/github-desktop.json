@@ -17,7 +17,7 @@
           "shortcuts": [
             {
               "title": "Go to Preferences",
-              "key": "cmd"
+              "key": "cmd+,"
             }
           ]
         },
@@ -43,7 +43,7 @@
           "shortcuts": [
             {
               "title": "Go to Options",
-              "key": "ctrl"
+              "key": "ctrl+,"
             }
           ]
         },

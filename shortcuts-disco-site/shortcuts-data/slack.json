@@ -65,7 +65,7 @@
             },
             {
               "title": "Preferences",
-              "key": "cmd"
+              "key": "cmd+,"
             },
             {
               "title": "Open or close right pane",

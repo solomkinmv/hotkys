@@ -33,7 +33,7 @@
             },
             {
               "title": "Open settings",
-              "key": "cmd"
+              "key": "cmd+,"
             },
             {
               "title": "Reset Zoom level",
@@ -213,7 +213,7 @@
             },
             {
               "title": "Open settings",
-              "key": "ctrl"
+              "key": "ctrl+,"
             },
             {
               "title": "Reset Zoom level",
