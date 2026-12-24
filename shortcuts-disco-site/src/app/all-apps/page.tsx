@@ -60,12 +60,12 @@ export default function AllAppsPage() {
               {apps.map((app) => (
                 <li
                   key={app.slug}
-                  className="flex min-h-11 flex-wrap items-center justify-between gap-x-4 py-2"
+                  className="flex min-h-11 flex-wrap items-center justify-between gap-x-4"
                 >
                   <h2 className="font-semibold">
                     <Link
                       href={`/apps/${app.slug}/${serializeKeymap(app.keymaps[0])}`}
-                      className="underline-offset-4 hover:underline"
+                      className="block py-2.5 underline-offset-4 hover:underline"
                     >
                       {app.name}
                     </Link>
@@ -75,7 +75,7 @@ export default function AllAppsPage() {
                       <li key={keymap.title}>
                         <Link
                           href={`/apps/${app.slug}/${serializeKeymap(keymap)}`}
-                          className="underline-offset-4 hover:text-foreground hover:underline"
+                          className="block py-2.5 underline-offset-4 hover:text-foreground hover:underline"
                         >
                           {keymapLabel(keymap)}
                         </Link>

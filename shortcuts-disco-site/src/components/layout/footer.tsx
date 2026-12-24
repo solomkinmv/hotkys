@@ -7,7 +7,7 @@ import {
 import { APP_CATEGORIES } from "@/lib/app-categories";
 
 const linkClassName =
-  "underline-offset-4 hover:text-foreground hover:underline";
+  "block py-1.5 underline-offset-4 hover:text-foreground hover:underline";
 
 export function Footer() {
   return (
@@ -18,7 +18,7 @@ export function Footer() {
             <p className="font-display text-base font-semibold text-foreground">
               Shortcuts by category
             </p>
-            <ul className="mt-3 grid grid-cols-2 gap-x-6 gap-y-2.5 sm:grid-cols-3">
+            <ul className="mt-1.5 grid grid-cols-2 gap-x-6 sm:grid-cols-3">
               {APP_CATEGORIES.map((category) => (
                 <li key={category.slug}>
                   <Link
@@ -66,7 +66,7 @@ function FooterLinks({
       <p className="font-display text-base font-semibold text-foreground">
         {title}
       </p>
-      <ul className="mt-3 space-y-2.5">
+      <ul className="mt-1.5">
         {links.map((link) => (
           <li key={link.href}>
             <Link href={link.href} className={linkClassName}>

@@ -118,23 +118,23 @@ export default async function SingleApplicationPage({ params }: Props) {
         <Breadcrumbs
           items={createAppBreadcrumbs(appShortcuts, path, category)}
         />
-        <div className="mt-6 grid gap-x-7 gap-y-5 sm:grid-cols-[auto_minmax(0,1fr)] md:mt-8">
+        <div className="mt-6 grid grid-cols-[auto_minmax(0,1fr)] items-center gap-x-4 gap-y-4 sm:items-start sm:gap-x-7 md:mt-8">
           <AppIcon
             icon={appShortcuts.icon}
             appName={appShortcuts.name}
             size="lg"
             priority
-            className="size-18 rounded-2xl sm:size-24 [&_img]:object-contain"
+            className="size-16 rounded-2xl sm:size-24 [&_img]:object-contain"
           />
-          <div className="min-w-0">
-            <h1 className="text-[clamp(2.1rem,5vw,3.6rem)] leading-[1.02] font-bold tracking-[-0.02em] text-balance">
+          <div className="contents min-w-0 sm:block">
+            <h1 className="text-[clamp(1.75rem,5vw,3.6rem)] leading-[1.02] font-bold tracking-[-0.02em] text-balance">
               {keymapPageTitle(appShortcuts, keymap)}
             </h1>
-            <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
+            <p className="col-span-2 max-w-2xl leading-relaxed text-muted-foreground sm:mt-4">
               {appDescriptions[appShortcuts.slug]}{" "}
               {keymapSummary(appShortcuts, keymap)}
             </p>
-            <div className="no-print mt-5 flex flex-wrap items-center gap-2">
+            <div className="no-print col-span-2 flex flex-wrap items-center gap-2 sm:mt-5">
               <PrintButton />
               <FavoriteButton
                 itemType="app"
@@ -182,7 +182,7 @@ export default async function SingleApplicationPage({ params }: Props) {
             </h2>
             <Link
               href={`/categories/${category.slug}`}
-              className="shrink-0 text-sm font-medium underline underline-offset-4"
+              className="-my-2 shrink-0 py-2 text-sm font-medium underline underline-offset-4"
             >
               See all
             </Link>

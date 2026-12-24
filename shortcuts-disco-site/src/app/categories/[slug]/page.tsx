@@ -154,12 +154,12 @@ export default async function CategoryPage({ params }: Props) {
                   </li>
                 ))}
               </ul>
-              <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+              <p className="mt-1 flex flex-wrap gap-x-4 text-sm">
                 {app.keymaps.map((item) => (
                   <Link
                     key={item.title}
                     href={`/apps/${app.slug}/${serializeKeymap(item)}`}
-                    className="font-medium underline decoration-border underline-offset-4 hover:decoration-current"
+                    className="py-2 font-medium underline decoration-border underline-offset-4 hover:decoration-current"
                   >
                     {`All ${countShortcuts(item)} for ${keymapLabel(item)}`}
                   </Link>

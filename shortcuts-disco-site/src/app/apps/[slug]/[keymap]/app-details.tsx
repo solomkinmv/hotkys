@@ -678,7 +678,7 @@ export const AppDetails = ({
               key={hotkey.title + currentIndex}
               selected={selectedIndex === currentIndex}
               className={cn(
-                "grid grid-cols-[minmax(0,1fr)_auto] items-start gap-x-5 gap-y-2 border-b px-0 py-2.5 text-[15px] last:border-b hover:bg-muted sm:min-h-13 sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_auto] sm:items-center",
+                "flex min-h-13 flex-wrap items-center justify-start gap-x-4 gap-y-2 border-b px-0 py-2.5 text-[15px] last:border-b hover:bg-muted sm:grid sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_auto] sm:gap-x-5",
                 !canCustomize && "cursor-default",
               )}
               onClick={canCustomize ? openShortcutDialog : undefined}
@@ -686,7 +686,7 @@ export const AppDetails = ({
                 itemRefs.current[currentIndex] = el;
               }}
             >
-              <span className="col-start-1 row-start-1 min-w-0">
+              <span className="min-w-2/5 flex-1 sm:min-w-0">
                 {canCustomize ? (
                   <button
                     type="button"
@@ -705,9 +705,9 @@ export const AppDetails = ({
               <ShortcutMethod
                 shortcut={hotkey}
                 platforms={displayKeymap.platforms}
-                className="col-span-2 row-start-2 sm:col-span-1 sm:col-start-2 sm:row-start-1"
+                className="max-w-full"
               />
-              <span className="col-start-2 row-start-1 flex items-center justify-end gap-2 sm:col-start-3">
+              <span className="flex items-center justify-end gap-2 empty:hidden">
                 <ShortcutStatusIndicator shortcut={hotkey} />
                 <FavoriteButton
                   itemType="shortcut"
@@ -983,7 +983,7 @@ export const AppDetails = ({
             <Sheet open={sectionSheetOpen} onOpenChange={setSectionSheetOpen}>
               <SheetContent
                 side="left"
-                className="w-64 overflow-y-auto p-6 pt-12"
+                className="w-64 overflow-y-auto p-6 pt-12 [&_nav]:static [&_nav]:max-h-none"
               >
                 <SheetTitle className="sr-only">Sections</SheetTitle>
                 <TableOfContents
