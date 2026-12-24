@@ -298,20 +298,29 @@
   }
   .print-column {
     float: left;
-    width: 31%;
+    width: 30.5%;
   }
   .print-column + .print-column {
     margin-left: 3.5%;
   }
   .print-column section {
     margin-bottom: 5mm;
+    line-height: 0;
+  }
+  /* Safari cuts blocks in half at a page break, but never a line of text.
+     Inline blocks make each row, and a heading with its first row, one line. */
+  .print-line {
+    display: inline-block;
+    width: 100%;
+    vertical-align: top;
+    line-height: 1.25;
   }
   .print-column h2 {
     margin-bottom: 1mm;
     border-bottom: 1.5px solid;
     font-size: 11pt;
     font-weight: 700;
-    break-after: avoid;
+    line-height: 1.5;
   }
   .print-row {
     display: flex;
@@ -321,8 +330,6 @@
     border-bottom: 0.5px solid hsl(var(--border));
     padding: 2px 0;
     font-size: 8pt;
-    line-height: 1.25;
-    break-inside: avoid;
   }
   .print-row > span {
     flex: 1;
