@@ -224,13 +224,13 @@ export function ApplicationList({
         {!isSearching && (
           <nav
             aria-label="App categories"
-            className="-mx-5 mt-2 flex gap-1 overflow-x-auto px-5 [scrollbar-width:none]"
+            className="-mx-5 mt-2 flex overflow-x-auto px-5 [scrollbar-width:none]"
           >
             {groups.map(({ category }) => (
               <a
                 key={category?.slug ?? "more"}
                 href={`#${category?.slug ?? "more"}`}
-                className="shrink-0 rounded-lg px-2.5 py-2 text-sm font-medium text-muted-foreground first:-ml-2.5 hover:bg-accent hover:text-foreground focus-visible:outline-offset-[-2px]"
+                className="shrink-0 rounded-lg px-2 py-2 text-sm font-medium text-muted-foreground first:-ml-2 hover:bg-accent hover:text-foreground focus-visible:outline-offset-[-2px]"
               >
                 {category?.name ?? "More apps"}
               </a>
